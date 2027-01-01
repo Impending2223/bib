@@ -466,9 +466,9 @@ entries:
         - 'w.macfarquhar-maos-last-revolution 32: 1, 2'
         - 'w.yang-jisheng-tiandi-fanfu I, 124: 3'
         - 'via w.yang-jisheng-tiandi-fanfu I, 124 n.43: 3'
-        - 'w.jian-zhou-enlai 537: ?'
         - 'w.pu-weihua-zalan-jiu-shijie 68: 1, 3'
         - 'w.peng-zhen-nianpu-1902 IV, 478: 1, 2, 3, 4'
+        - 'w.jian-zhou-enlai 537: 1, 2, 3'
     tags: [name:zhou-enlai, name:mao-zedong, name:kang-sheng, name:peng-zhen, polity:prc, vis:only:prc, a:place:shanghai, a:place:peking]
     time_range:
       - 1966-04-02T11:00Z
@@ -991,16 +991,19 @@ entries:
     time: 1966-04-05T00:10Z
     place: washington
     thread: vietnam-struggle
-    c: 'Johnson with Humphrey, Rusk, McNamara, Rostow, Taylor, William Bundy and Fortas, 7:10 to 8:35 p.m. Westmoreland sees "prospect of success in Danang"; Johnson, McNamara and Rusk do not. Johnson: "appeasement never wins";{1} "rather have someone we can control"; "Ky is gone, the last gasp";{2} "We need a Garcia-Godoy type—with an advisor by his side." McNamara: "We need a Bunker in Vietnam."{3}'
+    c: 'Johnson with Humphrey, Rusk, McNamara, Rostow, Taylor, William Bundy and Fortas, 7:10 to 8:35 p.m.{4} Westmoreland sees "prospect of success in Danang"; Johnson, McNamara and Rusk do not. Johnson: "appeasement never wins";{5} "rather have someone we can control"; "Ky is gone, the last gasp";{2} "We need a Garcia-Godoy type—with an advisor by his side." McNamara: "We need a Bunker in Vietnam."{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: '[FRUS 1964–68, IV, doc. 112](https://history.state.gov/historicaldocuments/frus1964-68v04/d112) (Valenti''s notes). [[w.gibbons-u-s-government-and]], IV, 279–81; [[w.dallek-flawed-giant]], 360 (the meeting two days later: Johnson "rather have someone we can control... than a communist takeover"; Taylor against "a Tri Quang government"; "Ky is gone, the last gasp. ... Let''s get a government we can appoint and support"; not the hours or who was present); [[w.valenti-very-human-president]], 248 (Valenti''s memorandum of 10:20 p.m. after "tonight''s meeting on Vietnam"; no hour or names). Made public: FRUS 1964–68, IV (1998). Names: Johnson, Humphrey, Rusk, McNamara, Rostow, Taylor, William Bundy, Fortas, Westmoreland, Nguyễn Cao Kỳ.'
     src:
       c: 2ee377c9
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v04/d112: 1, 2, 3'
-        - 'w.gibbons-u-s-government-and IV, 279–81: 1, 2, 3'
-        - 'via w.gibbons-u-s-government-and IV, 279 n.44: 1, 2, 3'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v04/d112: 4, 5, 2, 3'
+        - 'w.gibbons-u-s-government-and IV, 279–81: 4, 5, 2, 3'
+        - 'via w.gibbons-u-s-government-and IV, 279 n.44: 4, 5, 2, 3'
         - 'w.dallek-flawed-giant 360: 2'
-        - 'w.valenti-very-human-president 248: ?'
+        - 'w.valenti-very-human-president 248: 4'
     tags: [name:johnson-lyndon-b, name:humphrey-hubert-h, name:rusk-dean, name:mcnamara-robert-s, name:rostow-walt-w, name:taylor-maxwell, name:bundy-william, name:fortas-abe, name:westmoreland-william, name:nguyen-cao-ky, a:place:da-nang]
   - id: cal.1966-04-04.vietnam-struggle-4
     when: Apr. 4
@@ -3707,13 +3710,13 @@ entries:
         - 'via w.mao-zedong-zhuan VI, ch.74 n.34: 5'
         - 'w.yang-jisheng-tiandi-fanfu I, 125: 1, 2, 3'
         - 'via w.yang-jisheng-tiandi-fanfu I, 125 n.44: 1, 2, 3'
-        - 'w.jian-zhou-enlai 539: ?'
-        - 'w.dikotter-cultural-revolution 49 n.17: ?'
         - 'w.pu-weihua-zalan-jiu-shijie 68–69: 2, 3'
         - 'w.dikotter-cultural-revolution 49: 6'
         - 'w.deng-xiaoping-nianpu-1904 III, 1908: 7'
         - 'w.pu-weihua-zalan-jiu-shijie 77: 2, 9, 10'
         - 'w.peng-zhen-nianpu-1902 IV, 480: 1, 2, 3, 4, 5, 7, 10'
+        - 'w.jian-zhou-enlai 539: 1, 2'
+        - 'w.dikotter-cultural-revolution 49 n.17: 2, 6'
     tags: [name:deng-xiaoping, name:zhou-enlai, name:kang-sheng, name:peng-zhen, name:chen-boda, name:jiang-qing, name:zhang-chunqiao, polity:prc, vis:only:prc, name:chen-yading, name:guan-feng, name:liu-zhijian, name:mu-xin, name:qi-benyu, name:wang-li, name:wu-lengxi, name:yang-yongzhi, name:yin-da, name:deng-tuo, name:wu-han, ok:note-substance, name:mao-zedong]
   - id: cal.1966-04-09.china
     when: Apr. 9
@@ -3961,7 +3964,10 @@ entries:
     also: [china-army, china-propaganda, china-mao-cr]
     follows:
       - cal.1966-04-10.china-leadership-6
-    c: 'The Center issues the army forum summary with its note (Mao, early April, on the Apr. 1 draft: "read, agree"): the summary rightly treats the basic questions of class struggle on the art front, for the army and for the whole front.{1} Its note drafted Mar. 31, at Peng Zhen''s office''s request, by Liu Zhijian with Li Manchun, Xie Tangzhong and Chen Yading; issued as Zhongfa (66) 211 to Party committees down to county and regiment level.{4} The title is "Summary of the forum on literature and art work in the forces that Comrade Lin Biao entrusted Comrade Jiang Qing to hold."{3} (The Center withdrew it May 3, 1979.){2}'
+    c: 'The Center issues the army forum summary with its note (Mao, early April, on the Apr. 1 draft: "read, agree"): the summary rightly treats the basic questions of class struggle on the art front, for the army and for the whole front.{1} Its note drafted Mar. 31, at Peng Zhen''s office''s request, by Liu Zhijian with Li Manchun, Xie Tangzhong and Chen Yading;{5} issued as Zhongfa (66) 211 to Party committees down to county and regiment level.{6} The title is "Summary of the forum on literature and art work in the forces that Comrade Lin Biao entrusted Comrade Jiang Qing to hold."{3} (The Center withdrew it May 3, 1979.){2}'
+    cut_from:
+      '5': '4'
+      '6': '4'
     n: '[[w.zedong-mao-zedong-nianpu]], V, early Apr. 1966 (the entry "4月上旬", which gives the issue, Apr. 10) and note 22. [[w.macfarquhar-maos-last-revolution]], 30–31 (issued Apr. 10 as Zhongfa [1966] 211); [[w.jianguo-yilai-mao-zedong]], XVIII, 230, 234 (Apr. 1966; Mao''s note, "Read, agreed. Back to Peng Zhen," on Peng''s draft of the Center''s instruction forwarding the summary, sent Apr. 1; note 1: the Center forwarded the summary Apr. 10; withdrawn May 3, 1979, at the General Political Department''s request; not the wording of the Center''s note); [[w.macfarquhar-origins-of-the-cultural]], III, 451–52 (the summary: a sharp struggle in the arts, a black line since 1949, ten points for the General Political Department); [[w.mao-zedong-zhuan]], VI, ch. 74 (on Mao''s approval the Center transmits the forum summary Apr. 10, asking every committee to study it closely and carry it out). [[w.yang-jisheng-tiandi-fanfu]], I, 128 (Apr. 10, the summary issued as a Central Committee document, Zhongfa [66] no. 211 中發〔66〕211號, down to county and regiment level 縣團級); [[w.pu-weihua-zalan-jiu-shijie]], 47–48 (the comment as Liu Zhijian''s men drafted it Mar. 31, quoted, 47; issued Apr. 10 as Zhongfa (66) 211 中發(66)211號, to Party committees down to county and regiment level, 48); [[w.liu-jixian-ye-jianying-nianpu]], II, 935–36 (Apr. 10, 1966; the Center approves the summary of the forum on army literary and artistic work that Lin Biao 林彪 entrusted to Jiang Qing 江青: a "black line" opposed to Chairman Mao''s thought has held dictatorship over literature and art since 1949, to be wiped out); [[w.zhu-de-nianpu-xinbian]], III, 1950 (Apr. 10, 1966; the Center 中共中央 approves the "Lin Biao tongzhi weituo Jiang Qing tongzhi zhaokai de budui wenyi gongzuo zuotanhui jiyao" 林彪同志委托江青同志召开的部队文艺工作座谈会纪要 ("Summary of the forum on literature and art in the forces that Comrade Lin Biao entrusted Comrade Jiang Qing to hold"), which says a black line against Chairman Mao''s thought has held sway over literature and art since 1949, and calls for a great socialist revolution on the cultural front to root it out); [[w.zhu-de-nianpu-xinbian]], III, 1950; [[w.pu-weihua-zalan-jiu-shijie]], 47–48. Made public: abroad, [[w.macfarquhar-maos-last-revolution]], 30 (2006); in China, [[w.liu-jixian-ye-jianying-nianpu]], II, 935–36 (2007; copyright page seen: no 内部 mark). Printed for internal circulation: Zhongfa [1966] 211 itself, as the Center issued it to county and regiment level, Apr. 10, 1966 ([[w.macfarquhar-maos-last-revolution]], 30; [[w.pu-weihua-zalan-jiu-shijie]], 48); the Summary of the army forum and the Center''s note (Zhongfa [1966] 211), in [[w.zhonggong-dangshi-jiaoxue-cankao]], XXIV, 604–10 (1986; cited by [[w.macfarquhar-maos-last-revolution]], 31 n.69, and [[w.macfarquhar-origins-of-the-cultural]], III, 451 n.123). Check: whether the first edition of the *Mao Zedong zhuan* ([[w.xianzhi-mao-zedong-zhuan-1949]], 2003; marking not seen) prints the issue; if so, Made public: that edition (2003), before any printing abroad. MacFarquhar (III, 451–52) gives the summary''s making and content, not its issue. The order: after [[cal.1966-04-10.china-leadership-6]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1950, its order on the page). To check: Summary of the Army Forum on Literature and Art Work called by Jiang Qing at the behest of Lin Biao (Zhongfa [1966] 211), in [[w.zhonggong-dangshi-jiaoxue-cankao]], XXIV, 604–10 (cited by [[w.macfarquhar-maos-last-revolution]], 31 n.69); Peng Zhen, submission to Mao Zedong of the draft Central Committee instruction forwarding the army forum summary, Apr. 1, 1966 (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 234 n.1b); Summary of the forum on army literary and art work, in [[w.zhonggong-dangshi-jiaoxue-cankao]], 24, 604–10 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 451 n.123); Summary of the forum on army literary and art work, in [[w.zhonggong-dangshi-jiaoxue-cankao]], 24, 607 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 452 n.124); Summary of the forum on army literary and art work, in [[w.zhonggong-dangshi-jiaoxue-cankao]], 24, 610 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 452 n.125). Names: Mao Zedong, Jiang Qing, Lin Biao, Liu Zhijian, Li Manchun, Xie Tangzhong, Chen Yading, Peng Zhen.'
     src:
       c: 8b50183a
@@ -3974,11 +3980,11 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 451 n.123: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 452 n.124: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 452 n.125: 1'
-        - 'w.mao-zedong-zhuan VI, ch. 74: ?'
-        - 'w.yang-jisheng-tiandi-fanfu I, 128: ?'
-        - 'w.liu-jixian-ye-jianying-nianpu II, 935–36: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1950: 3'
-        - 'w.pu-weihua-zalan-jiu-shijie 47–48: 1, 4'
+        - 'w.pu-weihua-zalan-jiu-shijie 47–48: 1, 5, 6'
+        - 'w.mao-zedong-zhuan VI, ch. 74: 1'
+        - 'w.yang-jisheng-tiandi-fanfu I, 128: 1, 6'
+        - 'w.liu-jixian-ye-jianying-nianpu II, 935–36: 1, 3'
     tags: [name:mao-zedong, name:jiang-qing, name:lin-biao, polity:prc, vis:only:prc, name:liu-zhijian, name:li-manchun, name:xie-tangzhong, name:chen-yading, ok:note-substance, name:peng-zhen]
   - id: cal.1966-04-10.china-leadership-2
     when: Apr. 10
@@ -4380,8 +4386,8 @@ entries:
     src:
       c: 3a0700bb
       rows:
-        - 'w.brezhnev-rabochie-i-dnevnikovye II, 119: ?'
         - 'w.luthi-sino-soviet-split 337 n.239: 2'
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 119: date'
     tags: [polity:ussr, name:brezhnev-leonid, vis:only:ussr, name:le-duan, name:mao-zedong]
     time_zone: Europe/Moscow
   - id: cal.1966-04-11.soviet-union-leadership-2
@@ -4503,8 +4509,8 @@ entries:
         - 'w.frankum-like-rolling-thunder 47: 1, 2'
         - 'via w.staaveren-gradual-failure 260 n.38: 1, 2, 3'
         - 'w.cosmas-joint-chiefs-of-staff-2012 478: 1'
-        - 'w.zaroulis-who-spoke-up 81: ?'
         - 'w.lich-su-khang-chien-chong-my IV, 389: 1'
+        - 'w.zaroulis-who-spoke-up 81: 1'
     tags: [place:mu-gia-pass, a:polity:drv, a:place:mu-gia-pass, a:polity:la, a:place:guam]
     variants:
       - unit: '1'
@@ -4616,7 +4622,11 @@ entries:
     date: '1966-04-12'
     thread: china-may-sixteenth
     also: [china-zhou-cr]
-    c: Zhou Enlai, with Deng Xiaoping and Peng Zhen, writes Mao on the Secretariat meeting;{1} proposes that Deng, Li Fuchun, Yu Qiuli, Bo Yibo and Gu Mu report to Mao on the trip to the Northwest, chiefly on thoughts for the Five-Year Plan.{2} Deng drafts it. It sends the "Report on Comrade Luo Ruiqing's errors" and the draft notice withdrawing the Outline, and reports the Secretariat's decision on the "February Outline"; the three propose to go to Mao on the 15th, with Ye Jianying and Xiao Hua for Luo's problem and Chen Boda and Kang Sheng for the academic criticism.{3} Peng and the leaders there "have all made a first examination of this great error" and "all agree with the Chairman's criticism and instructions."{4} The letter charges Luo with having "opposed Mao and Mao Thought," "forced Lin to step down" and "managing his own independent kingdom."{5}
+    c: Zhou Enlai, with Deng Xiaoping and Peng Zhen, writes Mao on the Secretariat meeting;{1} proposes that Deng, Li Fuchun, Yu Qiuli, Bo Yibo and Gu Mu report to Mao on the trip to the Northwest, chiefly on thoughts for the Five-Year Plan.{2} Deng drafts it.{6} It sends the "Report on Comrade Luo Ruiqing's errors" and the draft notice withdrawing the Outline, and reports the Secretariat's decision on the "February Outline";{7} the three propose to go to Mao on the 15th, with Ye Jianying and Xiao Hua for Luo's problem and Chen Boda and Kang Sheng for the academic criticism.{8} Peng and the leaders there "have all made a first examination of this great error" and "all agree with the Chairman's criticism and instructions."{4} The letter charges Luo with having "opposed Mao and Mao Thought," "forced Lin to step down" and "managing his own independent kingdom."{5}
+    cut_from:
+      '6': '3'
+      '7': '3'
+      '8': '3'
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 27 (Apr. 12, 1966); [[w.macfarquhar-maos-last-revolution]], 27 (the letter to Mao); [[w.deng-xiaoping-nianpu-1904]], III, 1908 (Apr. 12, 1966; Deng drafts the report he, Zhou Enlai and Peng Zhen send to Mao, then at Hangzhou, sending the ''Report on Comrade Luo Ruiqing''s errors'' and a draft of the Central Committee''s comment, and reporting the Secretariat''s decision on the ''February Outline''; with a letter: to report in person the three of them propose to go to the Chairman, with Jianying and Jinghua (Xiao Hua) for Luo''s problem, Boda and Kang Sheng for the academic criticism; they hope to go on the 15th, Lê Duẩn leaving Peking that day; after both are discussed Deng, Li Fuchun, Qiuli, Yibo and Gu Mu are to report on the Northwest trip, chiefly the Five-Year Plan; Mao replies on the 14th, asking Kang Sheng, Boda and other drafting-group members to go to Shanghai that day or the next to settle the document with the Shanghai comrades, then come to him the night of the 16th or morning of the 17th, the three of them to come on the 16th; he has some changes); [[w.mao-zedong-zhuan]], VI, ch. 74 n.34 (Zhou Enlai, Deng Xiaoping and Peng Zhen''s report to Mao of Apr. 12 on the current academic criticism and other questions, n.34). [[w.peng-zhen-nianpu-1902]], IV, 480 (Apr. 12, 1966; Peng Zhen joins Zhou and Deng (Deng writing) in reporting to Mao at Hangzhou the meeting, with Chen Boda''s draft notice withdrawing the outline and the report on Luo Ruiqing: Peng and the leaders there "have all made a first examination of this great error," "all agree with the Chairman''s criticism and instructions"; hearings asked on Luo, the third front and the Five-Year Plan); [[w.jian-zhou-enlai]], 539 (Zhou, with Deng and Peng Zhen, writes Mao reporting the decision to brand Luo as having "opposed Mao and Mao Thought," "forced Lin to step down," "managing his own independent kingdom"; Peng signs, though already "a Luo accomplice" to Mao); [[w.pu-weihua-zalan-jiu-shijie]], 38 (the letter quoted on Luo Ruiqing: the group meetings ended Apr. 8; the work group''s draft report put to those present, not voted; the report and a draft comment of the Center sent for Mao''s review, to be settled after Mao, the Standing Committee and Lin Biao read it); [[w.deng-xiaoping-nianpu-1904]], III, 1908; [[w.peng-zhen-nianpu-1902]], IV, 480; [[w.jian-zhou-enlai]], 539. Made public: abroad, [[w.macfarquhar-maos-last-revolution]], 27 (2006); in Hong Kong, [[w.pu-weihua-zalan-jiu-shijie]], 38 (2008); on the mainland, [[w.deng-xiaoping-nianpu-1904]], III, 1908 (2009). Check: MacFarquhar (27) has the letter tell Mao the struggle against Luo Ruiqing is concluded and a report on his errors drafted. Check: Made public: the *Mao Zedong zhuan* prints the act in its 2011 text ([[w.mao-zedong-zhuan]], VI, ch. 74), by its postscript first in 2003 ([[w.xianzhi-mao-zedong-zhuan-1949]]), earlier than the year given; earlier still if the 1997 edition of the Zhou chronology ([[w.zhou-enlai-nianpu-1949]]), cited here, prints it. To check: Zhongyang gongzuo xiaozu guanyu Luo Ruiqing cuowu wentide baogao, Apr. 30, 1966, translated in Chinese Law and Government, 4, nos. 3–4 (Fall–Winter 1971–72), 287–314 (cited by [[w.macfarquhar-maos-last-revolution]], 27 n.59); Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and Peng Zhen 彭真, report to Mao Zedong 毛泽东 on the current academic criticism and other questions 《关于当前学术批判等问题给毛泽东的报告》, Apr. 12, 1966 (cited by [[w.mao-zedong-zhuan]], VI, ch. 74 n.34); [[w.zhou-enlai-nianpu-1949]], III, 27 (cited by [[w.jian-zhou-enlai]], 539 n.80). See [[cal.1966-04-09.china-leadership]]. Names: Zhou Enlai, Deng Xiaoping, Peng Zhen, Mao Zedong, Li Fuchun, Yu Qiuli, Bo Yibo, Gu Mu, Luo Ruiqing, Ye Jianying, Xiao Hua, Chen Boda, Kang Sheng, Lin Biao.'
     src:
       c: 7e491109
@@ -4626,10 +4636,10 @@ entries:
         - 'via w.macfarquhar-maos-last-revolution 27 n.59: 1'
         - 'w.mao-zedong-zhuan VI, ch. 74 n.34: 1'
         - 'via w.mao-zedong-zhuan VI, ch.74 n.34: 1'
-        - 'w.pu-weihua-zalan-jiu-shijie 38: ?'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1908: 1, 2, 3'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1908: 1, 2, 6, 7, 8'
         - 'w.peng-zhen-nianpu-1902 IV, 480: 4'
         - 'w.jian-zhou-enlai 539: 5'
+        - 'w.pu-weihua-zalan-jiu-shijie 38: 1, 7'
     tags: [name:zhou-enlai, name:deng-xiaoping, name:peng-zhen, name:mao-zedong, name:li-fuchun, name:bo-yibo, polity:prc, vis:only:prc, name:gu-mu, name:yu-qiuli, name:luo-ruiqing, name:ye-jianying, name:xiao-hua, name:chen-boda, name:kang-sheng, name:lin-biao, ok:note-substance]
   - id: cal.1966-04-12.china-leadership-2
     when: Apr. 12
@@ -5088,18 +5098,24 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [vietnam-hanoi, china-foreign]
-    c: 'Zhou Enlai and Deng Xiaoping receive and give a dinner for the Vietnam Workers'' Party delegation under Lê Duẩn, and exchange views on relations between the two parties.{1} In the talk (Zhou, Deng and Kang Sheng; Lê Duẩn and Nguyễn Duy Trinh), Deng: Mao told the Chinese they were too enthusiastic on Vietnam; with 130,000 Chinese in the country, does Vietnam suspect China of wanting control? If so, the military men will go home at once; and a Chinese ship kept four days off Hon Gai. Lê Duẩn: no concern about the men, Chinese aid the most direct, 500,000 not too many in a crisis; the two parties differ in judging the Soviets, whom Vietnam does not attack in public.{2}'
+    c: 'Zhou Enlai and Deng Xiaoping receive and give a dinner for the Vietnam Workers'' Party delegation under Lê Duẩn, and exchange views on relations between the two parties.{1} In the talk (Zhou, Deng and Kang Sheng; Lê Duẩn and Nguyễn Duy Trinh), Deng: Mao told the Chinese they were too enthusiastic on Vietnam; with 130,000 Chinese in the country, does Vietnam suspect China of wanting control?{5} If so, the military men will go home at once;{6} and a Chinese ship kept four days off Hon Gai. Lê Duẩn: no concern about the men, Chinese aid the most direct, 500,000 not too many in a crisis;{7} the two parties differ in judging the Soviets, whom Vietnam does not attack in public.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
+      '5': '3'
+      '6': '3'
+      '7': '3'
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 28 (Apr. 13, 1966); [[w.zhou-enlai-waijiao-huodong]], 492 (Apr. 13, 1966; Zhou and Deng Xiaoping receive and give a banquet for the Vietnam Workers'' Party delegation under First Secretary Lê Duẩn); [[w.77-conversations-between-chinese]], [91–96](https://www.wilsoncenter.org/sites/default/files/media/documents/publication/ACFB39.pdf#page=89) (doc. 19; Beijing, Apr. 13, 1966, no hour: Deng on ''too much enthusiasm'', the northeast islands'' works and the coastal ones, 45 artillery sites near the Soviet missile positions, the Chinese ship at Hon Gai and Cam Pha; Lê Duẩn on the Soviets, reformists and the united front; 91 n.142, Kang Sheng; 92 n.143, Beidaihe; 93 n.144, Văn Tiến Dũng; the editors'' note 140 to doc. 18 has the delegation''s visit as Mar. 22–25). [[w.deng-xiaoping-nianpu-1904]], III, 1909 (Apr. 13, 1966; afternoon, 下午; Deng with Zhou Enlai meets the delegation of the Vietnam Workers'' Party Central Committee under Lê Duẩn 黎笋, its first secretary, exchanging views on the relations of the two parties and other matters); [[w.khoo-collateral-damage]], 34–35 (Zhou, Deng and Lê Duẩn, Apr. 13, 1966: Deng asks why Hanoi fears to displease the Soviets; Lê Duẩn: the main problem is how to judge the Soviet Union); [[w.friedman-shadow-cold-war]], 168 (Liu Shaoqi and Deng, meeting the Vietnamese on their way to and from the Twenty-third Congress: break with the CPSU, "a renegade from Marxism-Leninism"; Deng threatens to withdraw the Chinese troops; Lê Duẩn: "You are saying that the Soviets are selling out Vietnam, but we don''t say so"). Made public: 1993. To check: [[w.77-conversations-between-chinese]], 94 (cited by [[w.khoo-collateral-damage]], 35 n.180); Report of Soviet embassy PRC "On the Relations of the PRC to the Vietnam Question," June 2, 1966, AVPRF f.079 o.21 papka 55 d.29, 137 (cited by [[w.friedman-shadow-cold-war]], 168 n.89). Names: Zhou Enlai, Deng Xiaoping, Lê Duẩn, Kang Sheng, Nguyễn Duy Trinh, Mao Zedong.'
     src:
       c: 9b5b83b0
       rows:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 28: 1'
         - 'w.zhou-enlai-waijiao-huodong 492: 1'
-        - 'https://www.wilsoncenter.org/sites/default/files/media/documents/publication/ACFB39.pdf#page=89: 2'
+        - 'https://www.wilsoncenter.org/sites/default/files/media/documents/publication/ACFB39.pdf#page=89: 5, 6, 7, 4'
         - 'w.deng-xiaoping-nianpu-1904 III, 1909: 1'
-        - 'w.khoo-collateral-damage 34–35: ?'
-        - 'w.friedman-shadow-cold-war 168: ?'
         - 'via x.1966-06-02.soviet-embassy-prc-relations-prc-vietnam-question-june: ?'
+        - 'w.khoo-collateral-damage 34–35: 1, 4'
+        - 'w.friedman-shadow-cold-war 168: 6, 4'
     tags: [name:zhou-enlai, name:deng-xiaoping, name:le-duan, polity:prc, vis:only:prc+drv, name:kang-sheng, name:nguyen-duy-trinh, name:mao-zedong, polity:drv, a:polity:prc, a:polity:ussr]
   - id: cal.1966-04-13.china-leadership-2
     when: Apr. 13
@@ -5484,7 +5500,6 @@ entries:
     src:
       c: 1c7d9c45
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, Apr. 14, 17–30, 1966: ?'
         - 'w.jianguo-yilai-mao-zedong XVIII, 246–53: 1'
         - 'via w.jianguo-yilai-mao-zedong XVIII, 251 n.1a: 1, 3'
         - 'via w.jianguo-yilai-mao-zedong XVIII, 252 n.1b: 1, 3'
@@ -5496,6 +5511,7 @@ entries:
         - 'w.pu-weihua-zalan-jiu-shijie 69: 4'
         - 'w.jianguo-yilai-mao-zedong XVIII, 246–47: 5'
         - 'w.peng-zhen-nianpu-1902 IV, 481: 1, 5'
+        - 'w.zedong-mao-zedong-nianpu V, Apr. 14, 17–30, 1966: date'
     tags: [name:mao-zedong, name:zhou-enlai, name:deng-xiaoping, name:peng-zhen, name:jiang-qing, name:kang-sheng, name:chen-boda, polity:prc, vis:only:prc, name:zhang-chunqiao, name:wang-li, name:guan-feng, name:qi-benyu, name:wu-lengxi, name:yin-da, name:mu-xin, name:chen-yading, ok:note-substance, a:place:hangzhou]
     variants:
       - unit: '1'
@@ -5987,7 +6003,7 @@ entries:
         - 'w.zhonghua-renmin-gongheguo-waijiao 96: 1, 2'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 635: 1'
         - 'w.macfarquhar-origins-of-the-cultural III, 457: 1'
-        - 'w.chen-yi-nianpu 1143: ?'
+        - 'w.chen-yi-nianpu 1143: 1'
     tags: [polity:prc, polity:pk, name:liu-shaoqi, name:chen-yi, name:khan-abdul-monem, a:place:dacca, a:polity:pk]
     time_range:
       - 1966-04-14T21:00Z
@@ -6251,22 +6267,22 @@ entries:
       c: 66f0f2a5
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Apr. 16, 1966: 1, 2, 3, 4'
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 28: ?'
         - 'w.macfarquhar-maos-last-revolution 33–34: 3'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 636–37: 2, 4'
         - 'w.deng-xiaoping-nianpu-1904 III, 1909: 2, 3'
         - 'w.mao-zedong-zhuan VI, ch. 74: 1'
         - 'w.yang-jisheng-tiandi-fanfu I, 125–27: 2, 3'
-        - 'w.yang-jisheng-tiandi-fanfu II, 1143: ?'
-        - 'w.teiwes-tragedy-of-lin-biao 61: ?'
-        - 'w.chen-yi-nianpu 1144: ?'
         - 'w.pu-weihua-zalan-jiu-shijie 70–71: 1, 2, 3'
-        - 'w.liu-jixian-ye-jianying-nianpu II, 936: ?'
         - 'w.yang-jisheng-tiandi-fanfu I, 125–26: 8, 9'
         - 'w.jian-zhou-enlai 539: 6'
         - 'w.zhu-de-nianpu-xinbian III, 1951: 7'
         - 'w.zhisui-private-life-of-chairman 455: 2, 3'
         - 'w.peng-zhen-nianpu-1902 IV, 482–83: 1, 2, 3, 4, 8'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 28: 2, 4'
+        - 'w.yang-jisheng-tiandi-fanfu II, 1143: 2'
+        - 'w.teiwes-tragedy-of-lin-biao 61: 2'
+        - 'w.chen-yi-nianpu 1144: 2, 4'
+        - 'w.liu-jixian-ye-jianying-nianpu II, 936: 2, 4'
     gloss:
       title: Commentary
       text:
@@ -7986,20 +8002,23 @@ entries:
     when: Apr. 21
     date: '1966-04-21'
     thread: vietnam
-    c: 'Fulbright at the Johns Hopkins School of Advanced International Studies, the first of three Christian A. Herter lectures: the "arrogance of power," great nations taking power for virtue; the United States showing the signs.{1} The others Apr. 27 and 28 (Check).{2} Published as *The Arrogance of Power*.{3}'
+    c: 'Fulbright at the Johns Hopkins School of Advanced International Studies, the first of three Christian A. Herter lectures: the "arrogance of power," great nations taking power for virtue;{4} the United States showing the signs.{5} The others Apr. 27 and 28 (Check).{2} Published as *The Arrogance of Power*.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: '[112 Cong. Rec. 8869](https://www.govinfo.gov/content/pkg/GPO-CRECB-1966-pt7/pdf/GPO-CRECB-1966-pt7-4-2.pdf#page=20) (1966) (the first lecture). [[w.gibbons-u-s-government-and]], IV, 306–09; [[w.branch-at-canaans-edge]], 451 (Saigon "an American brothel"); [[w.woods-fulbright]], 414, 417–19 (the Herter lectures; "tolerance and freedom of discussion will give way to a false and strident patriotism"); [[w.zaroulis-who-spoke-up]], 82 (Fulbright''s "arrogance of power" in a series of speeches at Johns Hopkins; Athens and the Sicilian expedition; the day not given). [[w.mann-grand-delusion]], 506–08 (the lectures). To check: [[w.fulbright-arrogance-of-power]]; "Fulbright Warns of Peril in Power," [*New York Times*, April 22, 1966](https://timesmachine.nytimes.com/timesmachine/1966/04/22/issue.html), at 16 (cited by [[w.branch-at-canaans-edge]], 451); "Fulbright Warns of ''Fatal'' Course by U.S. in Vietnam," [*New York Times*, April 29, 1966](https://timesmachine.nytimes.com/timesmachine/1966/04/29/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 451); "Hyperbole on Vietnam," editorial, [*New York Times*, May 1, 1966](https://timesmachine.nytimes.com/timesmachine/1966/05/01/issue.html), p. IV-10 (cited by [[w.branch-at-canaans-edge]], 451). See [[cal.1966-02-04.vietnam]]. Names: Fulbright.'
     src:
       c: fd36840e
       rows:
-        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1966-pt7/pdf/GPO-CRECB-1966-pt7-4-2.pdf#page=20: 1, 2, 3'
-        - 'w.gibbons-u-s-government-and IV, 306–09: 1, 3'
-        - 'w.mann-grand-delusion 506–08: 1, 3'
-        - 'w.branch-at-canaans-edge 451: 1'
-        - 'via x.1966-04-22.fulbright-warns-of-peril-in-power: 1'
-        - 'via x.1966-04-29.fulbright-warns-of-fatal-course-by: 1'
-        - 'via x.1966-05-01.hyperbole-on-vietnam-editorial-nyt-may: 1'
-        - 'w.woods-fulbright 414, 417–19: ?'
-        - 'w.zaroulis-who-spoke-up 82: ?'
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1966-pt7/pdf/GPO-CRECB-1966-pt7-4-2.pdf#page=20: 4, 5, 2, 3'
+        - 'w.gibbons-u-s-government-and IV, 306–09: 4, 5, 3'
+        - 'w.mann-grand-delusion 506–08: 4, 5, 3'
+        - 'w.branch-at-canaans-edge 451: 4, 5'
+        - 'via x.1966-04-22.fulbright-warns-of-peril-in-power: 4, 5'
+        - 'via x.1966-04-29.fulbright-warns-of-fatal-course-by: 4, 5'
+        - 'via x.1966-05-01.hyperbole-on-vietnam-editorial-nyt-may: 4, 5'
+        - 'w.woods-fulbright 414, 417–19: 4'
+        - 'w.zaroulis-who-spoke-up 82: 4'
     tags: [name:fulbright-j-william, a:polity:us]
   - id: cal.1966-04-21.vietnam-2
     when: Apr. 21
@@ -8278,8 +8297,8 @@ entries:
         - 'w.mao-zedong-zhuan VI, ch. 74 nn.35, 36: 7, 8, 3, 5'
         - 'via w.mao-zedong-zhuan VI, ch.74 n.35: 7, 8, 3, 5'
         - 'w.pu-weihua-zalan-jiu-shijie 70: 7, 8, 6'
-        - 'w.liu-jixian-ye-jianying-nianpu II, 936: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 483: 8, 2, 3'
+        - 'w.liu-jixian-ye-jianying-nianpu II, 936: 8, 6'
     tags: [name:mao-zedong, polity:prc, vis:only:prc, name:wu-han, a:place:hangzhou, a:place:wuhan, a:polity:prc]
     time_range:
       - 1966-04-22T04:00Z
@@ -9087,7 +9106,7 @@ entries:
         - 'w.mao-zedong-zhuan VI, ch. 74: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 483: 2'
         - 'w.pu-weihua-zalan-jiu-shijie 71: 1'
-        - 'w.zhisui-private-life-of-chairman 457: ?'
+        - 'w.zhisui-private-life-of-chairman 457: 2'
     tags: [name:mao-zedong, polity:prc, vis:only:prc, a:place:hangzhou]
   - id: cal.1966-04-24.china-leadership-2
     when: Apr. 24
@@ -11006,9 +11025,9 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 493–94: 2'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 637: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1911: 1'
-        - 'w.chen-yi-nianpu 1145: ?'
-        - 'w.liu-jixian-ye-jianying-nianpu II, 936: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1952: ?'
+        - 'w.chen-yi-nianpu 1145: 1, 2'
+        - 'w.liu-jixian-ye-jianying-nianpu II, 936: 1'
+        - 'w.zhu-de-nianpu-xinbian III, 1952: 1'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc+al, name:mehmet-shehu, a:polity:al, a:polity:prc]
     time_range:
       - 1966-04-28T04:00Z

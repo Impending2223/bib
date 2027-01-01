@@ -101,18 +101,21 @@ entries:
     place: washington
     thread: congress
     also: [rules, democratic-party]
-    c: 'The 91st Congress convenes. Senate 57 D–43 R; House 243 D–192 R. Jan. 2, the House Democratic caucus: McCormack over Udall for Speaker, 178–58.{1} McCormack Speaker over Ford, [241–187](https://voteview.com/rollcall/RH0910001).{2} Powell, re-elected in November: the previous question on seating him without conditions refused, [176–248](https://voteview.com/rollcall/RH0910002);{3} a special committee refused, [131–291](https://voteview.com/rollcall/RH0910004);{4} H. Res. 2 adopted, [254–158](https://voteview.com/rollcall/RH0910006): sworn, fined $25,000, $1,150 a month taken from his salary until it is paid, his seniority from the oath.{5}'
+    c: 'The 91st Congress convenes. Senate 57 D–43 R;{6} House 243 D–192 R. Jan. 2, the House Democratic caucus: McCormack over Udall for Speaker, 178–58.{7} McCormack Speaker over Ford, [241–187](https://voteview.com/rollcall/RH0910001).{2} Powell, re-elected in November: the previous question on seating him without conditions refused, [176–248](https://voteview.com/rollcall/RH0910002);{3} a special committee refused, [131–291](https://voteview.com/rollcall/RH0910004);{4} H. Res. 2 adopted, [254–158](https://voteview.com/rollcall/RH0910006): sworn, fined $25,000, $1,150 a month taken from his salary until it is paid, his seniority from the oath.{5}'
+    cut_from:
+      '6': '1'
+      '7': '1'
     n: '[115 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1969-pt1/pdf/GPO-CRECB-1969-pt1-1-2.pdf) (1969); [115 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1969-pt1/pdf/GPO-CRECB-1969-pt1-1-1.pdf) (1969). [[w.albert-little-giant-1990]], 310 (at the organizational caucus Udall challenges McCormack''s reelection as Speaker; McCormack wins 178 to 58; the page has only "In 1969"). To check: [[w.nelson-john-william-mccormack]]; [[w.udall-too-funny-to-be]]; [[w.hamilton-adam-clayton-powell-jr]]; [[w.haygood-king-of-the-cats]]. See [[cal.1967-01-10.congress-4]]; [[cal.1967-04-11.specials]]. Names: McCormack, Udall, Ford, Powell. Check: the pages.'
     src:
       c: 7402c8bc
       rows:
-        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1969-pt1/pdf/GPO-CRECB-1969-pt1-1-2.pdf: 1, 2, 3, 4, 5'
-        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1969-pt1/pdf/GPO-CRECB-1969-pt1-1-1.pdf: 1, 2, 3, 4, 5'
-        - 'w.albert-little-giant-1990 310: ?'
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1969-pt1/pdf/GPO-CRECB-1969-pt1-1-2.pdf: 6, 7, 2, 3, 4, 5'
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1969-pt1/pdf/GPO-CRECB-1969-pt1-1-1.pdf: 6, 7, 2, 3, 4, 5'
         - 'https://voteview.com/rollcall/RH0910001: 2'
         - 'https://voteview.com/rollcall/RH0910002: 3'
         - 'https://voteview.com/rollcall/RH0910004: 4'
         - 'https://voteview.com/rollcall/RH0910006: 5'
+        - 'w.albert-little-giant-1990 310: 7'
     tags: [congress:91, name:mccormack-john-w, name:udall-morris-k, name:ford-gerald-r, name:powell-adam-clayton-jr, committees:91]
     time_range:
       - 1969-01-03T17:00Z
@@ -161,9 +164,14 @@ entries:
         - 'via w.jianguo-yilai-mao-zedong XIX, 391 n.1: 1, 2, 3'
         - 'w.mao-zedong-zhuan VI, ch. 77 n.58: 3'
         - 'via w.mao-zedong-zhuan VI, ch.77 n.58: 3'
-        - 'w.chen-yi-nianpu 1212: ?'
-        - 'w.liu-jixian-ye-jianying-nianpu II, 980: ?'
+        - 'w.chen-yi-nianpu 1212: 2, 3'
+        - 'w.liu-jixian-ye-jianying-nianpu II, 980: 2, 3'
     tags: [polity:prc, name:mao-zedong, name:xu-xiangqian, name:huang-yongsheng, vis:only:prc, a:place:peking]
+    variants:
+      - unit: '2'
+        witness: w.chen-yi-nianpu
+        reads: marked to Lin Biao and Zhou Enlai
+        at: '1212'
   - id: cal.1969-01-03.china
     when: Jan. 3
     date: '1969-01-03'
@@ -1034,12 +1042,12 @@ entries:
         - 'w.mann-walls-of-jericho 498–99: 9'
         - 'w.bernstein-guns-or-butter 305: 1'
         - 'w.graham-uncertain-triumph 200–01: 1, 3, 4, 6'
-        - 'w.schwartz-lyndon-johnson-and-europe 223: ?'
         - 'w.johnson-white-house-diary 764–68: 8'
-        - 'w.schlesinger-journals 305: ?'
         - 'w.obrien-no-final-victories 210: 4'
         - 'w.califano-triumph-and-tragedy-of 333–34: 10'
         - 'w.longley-lbjs-1968 259–60: 1, 8, 10'
+        - 'w.schwartz-lyndon-johnson-and-europe 223: 1, 8'
+        - 'w.schlesinger-journals 305: 1'
     tags: [name:johnson-lyndon-b, name:kappel-frederick-r, name:nixon-richard-m, name:russell-richard-b, name:christian-george, ok:note-substance]
     short: State of the Union
     to:
@@ -1047,6 +1055,11 @@ entries:
       - vietnam-paris
       - congress
       - cities-and-housing
+    variants:
+      - unit: '8'
+        witness: w.schwartz-lyndon-johnson-and-europe
+        reads: '"I believe", not "At least"'
+        at: '223'
   - id: cal.1969-01-14.transition-and-staff
     when: Jan. 14
     date: '1969-01-14'
@@ -2058,10 +2071,10 @@ entries:
         - 'https://www.presidency.ucsb.edu/documents/proclamation-3888-enlarging-the-capitol-reef-national-monument-utah: 1, 2, 3'
         - 'https://www.presidency.ucsb.edu/documents/proclamation-3890-enlarging-the-katmai-national-monument-alaska: 1, 2, 3'
         - 'w.longley-lbjs-1968 260–62: 1, 3'
-        - 'w.shesol-mutual-contempt 463: ?'
         - 'w.bernstein-guns-or-butter 305: 3'
         - 'w.dallek-flawed-giant 599: ?'
-        - 'w.johnson-white-house-diary 771–72: ?'
+        - 'w.shesol-mutual-contempt 463: 3'
+        - 'w.johnson-white-house-diary 771–72: 3'
     tags: [name:johnson-lyndon-b, name:udall-stewart-l, state:az, state:ut, state:ak, a:place:arizona, a:place:utah, a:place:alaska]
     short: Johnson's last proclamations
     time_range:
@@ -2176,8 +2189,8 @@ entries:
         - 'w.longley-lbjs-1968 267–69: 1, 2, 3'
         - 'w.clifford-counsel-to-the-president-2 606–07: 1, 2, 3'
         - 'w.mcpherson-political-education 452: 3'
-        - 'w.dallek-flawed-giant 599: ?'
         - 'w.johnson-white-house-diary 776, 779–81: 4, 5'
+        - 'w.dallek-flawed-giant 599: 1, 2, 3'
     tags: [name:johnson-lyndon-b, name:clifford-clark, name:rusk-dean, name:harriman-w-averell, name:rostow-walt-w, ok:note-substance, a:place:bethesda, a:place:andrews, a:place:washington, name:william-s-white, name:ray-scherer]
     time_range:
       - 1969-01-20T16:00Z
@@ -4692,9 +4705,9 @@ entries:
     src:
       c: d9571f0b
       rows:
-        - 'w.zhisui-private-life-of-chairman 23: ?'
         - 'w.zhisui-private-life-of-chairman 514: 3, 4'
         - 'w.luthi-sino-soviet-split 344 n.47: 2, 3, 4'
+        - 'w.zhisui-private-life-of-chairman 23: 2, 3'
     tags: [polity:prc, vis:only:prc, a:polity:prc, a:place:peking, a:polity:ussr]
   - id: cal.1969.china-mao
     when: '1969'

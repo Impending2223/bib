@@ -139,11 +139,16 @@ entries:
         - 'w.ddf-1960 I, no. 146, 371 and 371 n.1: 2'
         - 'w.gaulle-discours-et-messages-3 chronology, 1960: 1, 2'
         - 'w.ddf-1960 I, no. 113, 274 n.1: 1, 2'
-        - 'w.ddf-1960 I, no. 143, 347 n.2: ?'
         - 'w.ddf-1962 II, no. 122, 336 n.4: 1'
         - 'w.ddf-1961 I, no. 194, 483 n.2: 1'
+        - 'w.ddf-1960 I, no. 143, 347 n.2: 1, 2'
     tags: [a:polity:fr, a:place:sahara, a:place:reggane]
     time_zone: Africa/Algiers
+    variants:
+      - unit: '2'
+        witness: w.ddf-1960
+        reads: fired at 6:15
+        at: I, no. 143, 347 n.2
   - id: cal.1960-04-01.elections-1960-nixon
     when: Apr. 1
     date: '1960-04-01'
@@ -2126,7 +2131,6 @@ entries:
     src:
       c: 1732cf8b
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 301: ?'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 483: 1'
         - 'w.yang-shangkun-riji I, 495–96: 1'
         - 'w.yang-shangkun-riji I, 495: 2'
@@ -2137,6 +2141,7 @@ entries:
         - 'w.peng-zhen-nianpu-1902 IV, 13: 1, 6'
         - 'w.peng-zhen-nianpu-1902 IV, 14: 1, 6'
         - 'w.peng-zhen-nianpu-1902 IV, 15: 1, 6, 7'
+        - 'w.zhou-enlai-nianpu-1949 II, 301: date'
     tags: [polity:prc, name:zhou-enlai, name:tan-zhenlin, vis:only:prc, name:deng-xiaoping, name:li-fuchun, name:liu-shaoqi, name:zhu-de, name:peng-zhen]
     time_range:
       - 1960-04-01T22:00Z
@@ -2230,8 +2235,8 @@ entries:
     src:
       c: 7a85c613
       rows:
-        - 'w.jianguo-yilai-zhongyao-wenxian XIII, 214–16: ?'
         - 'w.zhonggong-zhongyang-wenjian-xuanji XXXIII, 416–17: 2, 4'
+        - 'w.jianguo-yilai-zhongyao-wenxian XIII, 214–16: 2'
     tags: [polity:prc, vis:only:prc]
   - id: cal.1960-04-02.china-agriculture
     when: Apr. 2
@@ -2959,20 +2964,23 @@ entries:
     place: paris
     thread: africa
     also: [france]
-    c: France and Mali conclude agreements giving Mali full independence, unqualified, with a seat at the United Nations and membership kept in the Community. Mali is to consult France on important questions of foreign policy and defense and to have a national army of about 4,000, paid for by France; France keeps or uses key strategic bases, and Mali stays in the franc zone with French development, budget and technical aid.{1} The transfer accords are signed by Debré, Modibo Keita and Mamadou Dia.{2} The accords include transitional provisions; the cooperation agreements are only initialed.{3} The signing at the Presidency is on Monday morning; Keïta, the Federation's and Sudan's premier, and Dia, its vice premier and Senegal's premier, sign for Mali.{4}
+    c: France and Mali conclude agreements giving Mali full independence, unqualified, with a seat at the United Nations and membership kept in the Community.{5} Mali is to consult France on important questions of foreign policy and defense and to have a national army of about 4,000, paid for by France; France keeps or uses key strategic bases, and Mali stays in the franc zone with French development, budget and technical aid.{6} The transfer accords are signed by Debré, Modibo Keita and Mamadou Dia.{2} The accords include transitional provisions; the cooperation agreements are only initialed.{3} The signing at the Presidency is on Monday morning; Keïta, the Federation's and Sudan's premier, and Dia, its vice premier and Senegal's premier, sign for Mali.{4}
+    cut_from:
+      '5': '1'
+      '6': '1'
     n: '[FRUS 1958–60, XIV, doc. 29](https://history.state.gov/historicaldocuments/frus1958-60v14/d29) (Couve de Murville''s account to Herter, Apr. 15, of the terms of both agreements; n.2 the days). [[w.ddf-1960]], I, no. 206, 582 n.1. [[w.ddf-1960]], I, no. 208, 595 (the Mali accords signed Apr. 4). [[w.gaulle-discours-et-messages-3]], 239 (the editors'' headnote); [[w.ddf-1960]], I, no. 257, 784. [[w.ddf-1960]], I, no. 35, 92 n.1 (the editors: the transfer accords and independence). [[w.ddf-1960]], I, no. 154, 426–31. [[w.ddf-1960]], II, no. 83, 238 n.4 (the editors); [[w.cankao-xiaoxi]], [Apr. 7, 1960, 4](https://cn.govopendata.com/cankaoxiaoxi/1960/04/07/4/) (AFP, Paris, Apr. 4). To check: the agreements. Names: Debré, Modibo Keita, Mamadou Dia.'
     src:
       c: 67c4a099
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v14/d29: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v14/d29: 5, 6'
         - 'w.ddf-1960 I, no. 206, 582 n.1: 2'
-        - 'w.ddf-1960 I, no. 208, 595: ?'
-        - 'w.gaulle-discours-et-messages-3 239: 1, 2'
-        - 'w.ddf-1960 I, no. 257, 784: 1, 2'
-        - 'w.ddf-1960 I, no. 35, 92 n.1: 1'
-        - 'w.ddf-1960 I, no. 154, 426–31: 1, 2'
+        - 'w.gaulle-discours-et-messages-3 239: 5, 6, 2'
+        - 'w.ddf-1960 I, no. 257, 784: 5, 6, 2'
+        - 'w.ddf-1960 I, no. 35, 92 n.1: 5, 6'
+        - 'w.ddf-1960 I, no. 154, 426–31: 5, 6, 2'
         - 'w.ddf-1960 II, no. 83, 238 n.4: 3'
         - 'https://cn.govopendata.com/cankaoxiaoxi/1960/04/07/4/ (AFP, Paris, Apr. 4): 4'
+        - 'w.ddf-1960 I, no. 208, 595: 5, 2'
     tags: [polity:ml, polity:sn, ok:polity-tag, a:polity:fr, a:polity:ml, name:debre-michel, name:keita-modibo, name:mamadou-dia, a:polity:sd, a:polity:sn]
     time_range:
       - 1960-04-04T05:00Z
@@ -3402,9 +3410,9 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d122: 3, 4'
         - 'w.prezidium-tsk-kpss-1954 I, 1073 n.2: 3'
         - 'w.ddf-1960 I, no. 146, 396–98: 5'
-        - 'w.ddf-1960 I, no. 144, 351 n.5: ?'
         - 'w.taubman-khrushchev 452: 7'
         - 'https://cn.govopendata.com/cankaoxiaoxi/1960/04/03/3/ (AFP, Paris, Apr. 1): 6'
+        - 'w.ddf-1960 I, no. 144, 351 n.5: date'
     gloss:
       title: Commentary
       text:
@@ -3548,9 +3556,9 @@ entries:
         - 'w.cq-weekly-report July 29, 1960, 1356: 3, 4'
         - 'w.cq-weekly-report Sept. 30, 1960, 1628: 3, 5, 7, 8'
         - 'w.cq-weekly-report Oct. 7, 1960, 1662: 7'
-        - 'w.cq-weekly-report July 15, 1960, 1235: ?'
         - 'w.cq-weekly-report May 6, 1960, 772, 777: 3, 4'
         - 'w.cq-weekly-report May 6, 1960, 771: 10'
+        - 'w.cq-weekly-report July 15, 1960, 1235: 3'
     gloss: 'Tabling Keating, 61–30. Nays: Anderson (D N.M.), Bartlett (D Alaska), Beall (R Md.), Bush (R Conn.), Carroll (D Colo.), Case (R N.J.), Douglas (D Ill.), Engle (D Calif.), Fong (R Hawaii), Gruening (D Alaska), Hart (D Mich.), Hartke (D Ind.), Hennings (D Mo.), Jackson (D Wash.), Javits (R N.Y.), Keating (R N.Y.), Kuchel (R Calif.), Long (D Hawaii), Magnuson (D Wash.), McNamara (D Mich.), Morse (D Ore.), Pastore (D R.I.), Proxmire (D Wis.), Randolph (D W.Va.), Saltonstall (R Mass.), Scott (R Pa.), Smith (R Maine), Symington (D Mo.), Williams (D N.J.), Young (D Ohio). Paired or announced against: Clark (D Pa.), Dodd (D Conn.), Humphrey (D Minn.), Kennedy (D Mass.), McCarthy (D Minn.), Moss (D Utah), Muskie (D Maine). Every other Senator voting was yea (Voteview, [RS0860273](https://voteview.com/rollcall/RS0860273)).'
     tags: [name:mansfield-mike, name:keating-kenneth-b, name:cooper-john-sherman, name:dirksen-everett, name:javits-jacob-k, name:mcnamara-patrick-v, name:hart-philip-a, name:hennings-thomas-c-jr]
     aliases: [cal.1960.voting-rights]
@@ -4197,9 +4205,9 @@ entries:
     src:
       c: 108ec233
       rows:
-        - 'w.cq-weekly-report Apr. 8, 1960, 604, 625: ?'
         - 'w.cq-weekly-report May 6, 1960, 771: 2'
         - 'w.cq-weekly-report May 6, 1960, 771, 772: 3'
+        - 'w.cq-weekly-report Apr. 8, 1960, 604, 625: 3, 4'
     gloss: 'Tabling Javits and McNamara, 56–34. Nays: Allott (R Colo.), Bartlett (D Alaska), Beall (R Md.), Bush (R Conn.), Cannon (D Nev.), Carroll (D Colo.), Case (R N.J.), Church (D Idaho), Clark (D Pa.), Cooper (R Ky.), Douglas (D Ill.), Engle (D Calif.), Fong (R Hawaii), Green (D R.I.), Gruening (D Alaska), Hart (D Mich.), Hartke (D Ind.), Hennings (D Mo.), Jackson (D Wash.), Javits (R N.Y.), Keating (R N.Y.), Kuchel (R Calif.), Lausche (D Ohio), Long (D Hawaii), Lusk (D Ore.), Magnuson (D Wash.), McNamara (D Mich.), Pastore (D R.I.), Randolph (D W.Va.), Scott (R Pa.), Smith (R Maine), Symington (D Mo.), Williams (D N.J.), Young (D Ohio). Paired or announced against: Dodd (D Conn.), Humphrey (D Minn.), Kennedy (D Mass.), McCarthy (D Minn.), Morse (D Ore.), Moss (D Utah), Muskie (D Maine), Proxmire (D Wis.). Every other Senator voting was yea (Voteview, [RS0860274](https://voteview.com/rollcall/RS0860274)).
 
 
@@ -5285,15 +5293,18 @@ entries:
     also: [elections-1960-primaries]
     follows:
       - cal.1960-04-05.elections-1960
-    c: 'Wisconsin''s primary night. One of his sisters asks Kennedy what the returns mean.{1} Kennedy: they will have to go through every primary again and win every one.{2}'
+    c: 'Wisconsin''s primary night.{3} One of his sisters asks Kennedy what the returns mean.{4} Kennedy: they will have to go through every primary again and win every one.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.kallina-kennedy-v-nixon]], 61; [[w.odonnell-johnny-we-hardly-knew]], 179–80 (Eunice Kennedy: "What does it all mean, Johnny?"; the reply as the page gives it: "we''ve got to go to West Virginia in the morning and do it all over again," then Maryland, Indiana and Oregon, "and win all of them"; the hotel room at Milwaukee); [[w.goodwin-remembering-america]], 83 (the third-floor suite at the Pfister Hotel, Milwaukee; Kennedy, sipping chicken noodle soup, sees from the split of the districts that the result will be read in religious terms; one of his sisters: "What does it mean?" Kennedy: "that we have to do it all over again. We have to go through every primary and win every one of them — West Virginia and Maryland and Indiana and Oregon, all the way to the convention"); [[w.obrien-no-final-victories]], 65 (primary night, the gloom at the Kennedy headquarters: Kennedy pacing, shaking his head, biting his fingers; Humphrey on television claiming a moral victory; not the sister''s question or Kennedy''s answer). To check: [[w.white-making-of-the-president]], 96 (cited by [[w.kallina-kennedy-v-nixon]], 61 n.35). See [[cal.1960-04-05.elections-1960]]. Names: Kennedy.'
     src:
       c: 60ce3e80
       rows:
-        - 'w.kallina-kennedy-v-nixon 61: 1, 2'
-        - 'w.odonnell-johnny-we-hardly-knew 179–80: 1'
-        - 'w.goodwin-remembering-america 83: 1, 2'
-        - 'w.obrien-no-final-victories 65: ?'
+        - 'w.kallina-kennedy-v-nixon 61: 3, 4, 2'
+        - 'w.odonnell-johnny-we-hardly-knew 179–80: 3, 4'
+        - 'w.goodwin-remembering-america 83: 3, 4, 2'
+        - 'w.obrien-no-final-victories 65: 3'
     tags: [name:kennedy-john-f, a:place:wisconsin]
     time_range:
       - 1960-04-06T02:00Z
@@ -7316,15 +7327,21 @@ entries:
     when: Apr. 6
     date: '1960-04-06'
     thread: china-agriculture
-    c: 'The Shanxi committee 山西省委 to the Center 中共中央 and Mao 毛泽东, a report on its six-level cadre conference 《关于六级干部会议情况的报告》: the documents studied from the 24th to the 28th; on the passage to commune ownership the commune cadres in three camps, the steady, those rushing ahead and those waiting.{1} About 30 percent of communes had no "levelling and transfers," 50 percent a mild form, 15 percent a severe one; 70 percent of the communes'' 1960 plans for commune-level economy meant it. In 1959 farm and sideline output rose 23.5 percent and members'' average income 21 percent, the commune taking 61.6 percent of the districts'' accumulation, which the report would bring to about half. In 102 communes, 11 percent, waste is serious. Rural mess halls number over 88,000 with 11.29 million diners, 83.3 percent of the rural population.{2}'
+    c: 'The Shanxi committee 山西省委 to the Center 中共中央 and Mao 毛泽东, a report on its six-level cadre conference 《关于六级干部会议情况的报告》: the documents studied from the 24th to the 28th;{3} on the passage to commune ownership the commune cadres in three camps, the steady, those rushing ahead and those waiting.{4} About 30 percent of communes had no "levelling and transfers," 50 percent a mild form, 15 percent a severe one;{5} 70 percent of the communes'' 1960 plans for commune-level economy meant it.{6} In 1959 farm and sideline output rose 23.5 percent and members'' average income 21 percent, the commune taking 61.6 percent of the districts'' accumulation, which the report would bring to about half. In 102 communes, 11 percent, waste is serious. Rural mess halls number over 88,000 with 11.29 million diners, 83.3 percent of the rural population.{7}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '2'
+      '6': '2'
+      '7': '2'
     n: '[[w.jianguo-yilai-zhongyao-wenxian]], XIII, 238–51 (printed with the Center''s comment of Apr. 10, 1960; printed from the Center''s document); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXIII, 458–69 (the report, dated Apr. 6, 1960, printed with the Center''s forwarding of Apr. 10; printed from the Central Archives'' holdings); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXIII, 460–68; [[w.lin-yunhui-wutuobang-yundong]], 542–43 n.65 (the Shanxi committee''s report of Apr. 6 on its six-level conference: seventy percent of the communes planned levelling and transfers). Made public: 1996. Names: Mao Zedong.'
     src:
       c: f81ba0ae
       rows:
-        - 'w.jianguo-yilai-zhongyao-wenxian XIII, 238–51: 1'
-        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXIII, 458–69: 1'
-        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXIII, 460–68: 2'
-        - 'w.lin-yunhui-wutuobang-yundong 542–43 n.65: ?'
+        - 'w.jianguo-yilai-zhongyao-wenxian XIII, 238–51: 3, 4'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXIII, 458–69: 3, 4'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXIII, 460–68: 5, 6, 7'
+        - 'w.lin-yunhui-wutuobang-yundong 542–43 n.65: 3, 6'
     tags: [polity:prc, vis:only:prc, name:mao-zedong, a:place:shanxi]
   - id: cal.1960-04-06.comecon
     when: Apr. 6
@@ -9266,18 +9283,21 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     also: [defense]
-    c: 'The Presidium, its first session since Khrushchev''s return from France. At his order an anonymous letter of Mar. 5, apparently a commander''s, against the troop cuts, read aloud. Khrushchev attacks the political education of the commanders: to be improved;{1} a system of reporting what they say to be considered.{2} Present, by the editors'' list: Aristov, Brezhnev, Voroshilov, Ignatov, Kozlov, Kuusinen, Mikoyan, Mukhitdinov, Suslov, Furtseva, Shvernik, Kosygin, Korotchenko, Polyansky and Pospelov; Khrushchev in the chair.{3} Criticism of Khrushchev''s policy is said to have been voiced, and Brezhnev reportedly questions the January troop cuts.{4}'
+    c: 'The Presidium, its first session since Khrushchev''s return from France. At his order an anonymous letter of Mar. 5, apparently a commander''s, against the troop cuts, read aloud.{5} Khrushchev attacks the political education of the commanders: to be improved;{6} a system of reporting what they say to be considered.{2} Present, by the editors'' list: Aristov, Brezhnev, Voroshilov, Ignatov, Kozlov, Kuusinen, Mikoyan, Mukhitdinov, Suslov, Furtseva, Shvernik, Kosygin, Korotchenko, Polyansky and Pospelov; Khrushchev in the chair.{3} Criticism of Khrushchev''s policy is said to have been voiced, and Brezhnev reportedly questions the January troop cuts.{4}'
+    cut_from:
+      '5': '1'
+      '6': '1'
     n: '[[w.fursenko-khrushchevs-cold-war]], 270; [[w.prezidium-tsk-kpss-1954]], I, 437–38 (Protocol 274); [[w.prezidium-tsk-kpss-1954]], III, 116–17 (P 274/I: Khrushchev''s work in France approved, the Secretariat to draft a resolution on the trip; P 274/XIII, the same session: the drafts abolishing the income tax adopted with amendments, Kozlov to edit them; out of the protocol, the heading only of the unsigned letter of Mar. 5 on the troop cuts, nothing of who had it read); [[w.prezidium-tsk-kpss-1954]], III, 981 n.1 (of no. 214); [[w.taubman-khrushchev]], 454. Made public: [[w.prezidium-tsk-kpss-1954]], I, 437–38 (2003). Check: the protocol (I, 438) has the letter read at the session, the political education of the commanders weak, perhaps lectures for the officers; no order of Khrushchev''s, no system of reporting what they say. Its item I (437): Khrushchev on France, the draft resolution "too hurrah," the failure to agree to be said too. Check: the protocol (I, 438) has the unsigned letter of Mar. 5 read at the session, Khrushchev, Suslov, Mikoyan and Ignatov speaking, on weak political-educational work among the command staff and "reports among officers," perhaps; the order to improve it and the system of reporting what the commanders say are Fursenko and Naftali''s (270). To check: A. M. Aleksandrov-Agentov, "Brezhnev i Khrushchev", 39; Grinevskii, *Tysyacha i odin den''*, 162–63; Lebow and Stein, *We All Lost the Cold War* (1994), 55–56 (cited by [[w.taubman-khrushchev]], 454 nn.46–47). See [[cal.1960-01-14.soviet-union]]. Names: Khrushchev, Aristov, Brezhnev, Voroshilov, Ignatov, Kozlov, Kuusinen, Mikoyan, Mukhitdinov, Suslov, Furtseva, Shvernik, Kosygin, Korotchenko, Polyansky, Pospelov, Brezhnev..'
     src:
       c: a07b7e36
       rows:
-        - 'w.fursenko-khrushchevs-cold-war 270: 1, 2'
-        - 'via w.fursenko-khrushchevs-cold-war 270 n.25: 1, 2'
-        - 'w.prezidium-tsk-kpss-1954 I, 437–38: 1'
-        - 'via x.1960-04-07.presidium-protocol-274: 1'
-        - 'w.prezidium-tsk-kpss-1954 III, 116–17: ?'
+        - 'w.fursenko-khrushchevs-cold-war 270: 5, 6, 2'
+        - 'via w.fursenko-khrushchevs-cold-war 270 n.25: 5, 6, 2'
+        - 'w.prezidium-tsk-kpss-1954 I, 437–38: 5, 6'
+        - 'via x.1960-04-07.presidium-protocol-274: 5, 6'
         - 'w.prezidium-tsk-kpss-1954 III, 981 n.1: 3'
         - 'w.taubman-khrushchev 454: 4'
+        - 'w.prezidium-tsk-kpss-1954 III, 116–17: 5'
     tags: [name:khrushchev-nikita-s, name:aristov-averky-b, name:brezhnev-leonid, name:voroshilov-kliment-e, name:ignatov-nikolai-g, name:kozlov-frol-r, name:kuusinen-otto-v, name:mikoyan-anastas, name:mukhitdinov-nuritdin-a, name:suslov-mikhail-a, name:furtseva-yekaterina-a, name:shvernik-nikolai-m, name:kosygin-aleksei, name:demyan-korotchenko, name:polyansky-dmitri-s, name:pospelov, a:polity:fr]
     time_range:
       - 1960-04-07T06:00Z
@@ -10193,9 +10213,9 @@ entries:
     src:
       c: 027ec584
       rows:
-        - 'w.cq-weekly-report Apr. 8, 1960, 603: ?'
         - 'w.cq-weekly-report May 6, 1960, 770: 4'
         - 'w.cq-weekly-report May 6, 1960, 769, 770: 6'
+        - 'w.cq-weekly-report Apr. 8, 1960, 603: 4'
     tags: [name:clark-joseph-s, name:carroll-john-a, name:dirksen-everett, name:ervin-sam-j-jr, name:russell-richard-b, name:ohara-james-g]
   - id: cal.1960-04-07.voting-rights-3
     when: Apr. 7
@@ -10496,13 +10516,16 @@ entries:
     thread: soviet-union-leadership
     also: [france]
     part_of: cal.1960-04-07.soviet-union
-    c: 'On Khrushchev''s report of the France trip: say not only the good but that no agreement was reached; give a Marxist assessment, of France and of the present and future; the draft unfit, too much "hurrah"; approve, and the Secretariat to draft a resolution on the trip''s results.{1} The resolution was prepared and brought in by Khrushchev, Mikoyan, Voroshilov, Kozlov, Suslov, Furtseva, Brezhnev, Gromyko and Kosygin.{2}'
+    c: 'On Khrushchev''s report of the France trip: say not only the good but that no agreement was reached; give a Marxist assessment, of France and of the present and future; the draft unfit, too much "hurrah";{3} approve, and the Secretariat to draft a resolution on the trip''s results.{4} The resolution was prepared and brought in by Khrushchev, Mikoyan, Voroshilov, Kozlov, Suslov, Furtseva, Brezhnev, Gromyko and Kosygin.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 437, 1073 n.2, III, 116, 981 n.4 (I, 437: Malin''s notes; I, 1073 n.2: the visit Mar. 23–Apr. 3; III, 116, 981 n.4: P 274/I; the draft resolution on the results and political significance of the trip to France; III, 116: note). Made public: 2003. Names: Khrushchev, Mikoyan, Voroshilov, Kozlov, Suslov, Furtseva, Brezhnev, Gromyko, Kosygin. Check: the place.'
     src:
       c: 8b33ab8d
       rows:
-        - 'w.prezidium-tsk-kpss-1954 III, 116, 981 n.4: ?'
         - 'w.prezidium-tsk-kpss-1954 III, 116: 2'
+        - 'w.prezidium-tsk-kpss-1954 III, 116, 981 n.4: 4'
     tags: [name:khrushchev-nikita-s, name:mikoyan-anastas, polity:ussr, name:voroshilov-kliment-e, name:kozlov-frol-r, name:suslov-mikhail-a, name:furtseva-yekaterina-a, name:brezhnev-leonid, name:gromyko-andrei, name:kosygin-aleksei, a:polity:fr]
   - id: cal.1960-04-07.soviet-union-2
     when: Apr. 7
@@ -11090,8 +11113,8 @@ entries:
         - 'w.yang-shangkun-riji I, 497: 1, 3'
         - 'w.deng-xiaoping-nianpu-1904 III, 1539: 2'
         - 'w.peng-zhen-nianpu-1902 IV, 16: 2'
-        - 'w.zhu-de-nianpu-xinbian III, 1771: ?'
         - 'w.chen-yun-nianpu-xiuding III, 33: 2'
+        - 'w.zhu-de-nianpu-xinbian III, 1771: 1, 2'
     tags: [polity:prc, polity:in, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:nehru-jawaharlal, name:zhu-de, name:chen-yun, name:deng-xiaoping, name:peng-zhen, name:chen-yi, name:lu-dingyi, name:peng-dehuai, vis:only:prc, name:yang-shangkun]
     time_zone: Asia/Shanghai
   - id: cal.1960-04-08.china-leadership-3
@@ -13291,7 +13314,6 @@ entries:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 137: 2'
         - 'w.yang-shangkun-riji I, 498: 2'
         - 'w.deng-xiaoping-nianpu-1904 III, 1540: 2'
-        - 'w.guan-vietnamese-communists-relations-with 141: ?'
         - 'via x.1960-04-12.fo-150407-fc-1016-18a: ?'
         - 'via x.1960-04-22.fo-150408-fc-1016-21: ?'
         - 'via x.1960-04-10.zhou-enlai-report-published-swb-fe-308: ?'
@@ -13300,7 +13322,8 @@ entries:
         - 'w.chen-yun-nianpu-xiuding III, 34: 6'
         - 'w.jianguo-yilai-zhongyao-wenxian XIII, 190 n.1, 213 n.1: 7'
         - 'w.nongye-jitihua-zhongyao-wenjian 298: 9'
-        - 'w.lin-yunhui-wutuobang-yundong 541 n.61–62: ?'
+        - 'w.guan-vietnamese-communists-relations-with 141: 1, 2'
+        - 'w.lin-yunhui-wutuobang-yundong 541 n.61–62: 2, 8, 9, 11'
     tags: [polity:prc, name:mao-zedong, name:zhou-enlai, name:zhu-de, name:peng-zhen, name:chen-yun, name:li-fuchun, name:li-xiannian, a:polity:prc]
     variants:
       - unit: '2'
@@ -13388,13 +13411,16 @@ entries:
     thread: china-industry
     follows:
       - cal.1960-04-10.china-economy
-    c: 'The Center forwards the Shanghai municipal committee''s 上海市委 report of Mar. 28 on the technical innovation and technical revolution movement in industry 《中共中央批转上海市委〈关于工业战线技术革新、技术革命运动的情况报告〉》: a good summing-up, its problems general, its tasks fit for every region; to go on to every city and enterprise committee.{1} The Center calls the report very exciting: 600 million people can master the world''s most advanced science and make new techniques, and the movement is wide except in under 10 percent of enterprises. Committees are to strengthen leadership, criticize right-deviant thinking and the complacency of some cadres, and choose a time for a comprehensive, deep, mass inspection, appraisal and summing-up; Shanghai''s proposed tasks may be followed elsewhere.{2}'
+    c: 'The Center forwards the Shanghai municipal committee''s 上海市委 report of Mar. 28 on the technical innovation and technical revolution movement in industry 《中共中央批转上海市委〈关于工业战线技术革新、技术革命运动的情况报告〉》: a good summing-up, its problems general, its tasks fit for every region;{3} to go on to every city and enterprise committee.{4} The Center calls the report very exciting: 600 million people can master the world''s most advanced science and make new techniques, and the movement is wide except in under 10 percent of enterprises. Committees are to strengthen leadership, criticize right-deviant thinking and the complacency of some cadres, and choose a time for a comprehensive, deep, mass inspection, appraisal and summing-up; Shanghai''s proposed tasks may be followed elsewhere.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.jianguo-yilai-zhongyao-wenxian]], XIII, 217–37 (the comment, 217–18; the report, 219–37; printed from the Center''s document); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXIII, 437–39 (《中共中央批转上海市委关于工业战线技术革新、技术革命运动的情况报告》, Apr. 10, 1960; printed from the Central Archives'' holdings); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXIII, 437–39. Made public: 1996. The order: after [[cal.1960-04-10.china-economy]], the printed order alone ([[w.zhonggong-zhongyang-wenjian-xuanji]], XXXIII, 436, 437). See [[cal.1960-03-28.china-leadership-10]].'
     src:
       c: 2102d416
       rows:
-        - 'w.jianguo-yilai-zhongyao-wenxian XIII, 217–37: ?'
         - 'w.zhonggong-zhongyang-wenjian-xuanji XXXIII, 437–39: 2'
+        - 'w.jianguo-yilai-zhongyao-wenxian XIII, 217–37: 3'
     tags: [polity:prc, vis:only:prc, ok:fields-place, a:place:shanghai]
   - id: cal.1960-04-10.china-economy
     when: Apr. 10
@@ -16566,11 +16592,11 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 273: 4, 5, 2'
         - 'w.yang-shangkun-riji I, 498: 4, 5'
         - 'w.chen-yi-nianpu 809: 4, 5'
-        - 'w.zhu-de-nianpu-xinbian III, 1772: ?'
         - 'w.chen-yun-nianpu-xiuding III, 34: 2'
         - 'w.kang-sheng-nianpu 272: 3'
         - 'via w.kang-sheng-nianpu 272 n.1129: 3'
         - 'w.peng-zhen-nianpu-1902 IV, 18: 5, 2'
+        - 'w.zhu-de-nianpu-xinbian III, 1772: 5, 2'
     tags: [polity:prc, polity:bu, polity:in, polity:np, name:zhou-enlai, name:chen-yi, name:dong-biwu, name:zhu-de, name:chen-yun, name:lin-biao, name:deng-xiaoping, name:song-qingling, name:kang-sheng, a:place:peking, a:polity:bu, a:polity:in, a:polity:np]
     aliases: [cal.1960-04-13.china-leadership-2]
     time_range:
@@ -20515,8 +20541,8 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 304: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 273: 1'
         - 'w.chen-yi-nianpu 810: 1'
-        - 'w.jian-zhou-enlai 447: ?'
         - 'via x.1960-04-13.waishi-dongtai-22: ?'
+        - 'w.jian-zhou-enlai 447: 1'
     tags: [polity:prc, polity:bu, name:zhou-enlai, name:u-nu, vis:only:prc+bu, a:polity:prc]
     time_zone: Asia/Yangon
   - id: cal.1960-04-17.china-leadership-2
@@ -20532,7 +20558,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 304: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 273: 1'
-        - 'w.chen-yi-nianpu 810: ?'
+        - 'w.chen-yi-nianpu 810: 1'
     tags: [polity:prc, polity:ussr, name:zhou-enlai, vis:only:prc+ussr, a:polity:bu, a:polity:prc, a:polity:in]
     time_zone: Asia/Yangon
   - id: cal.1960-04-17.china-leadership-3
@@ -20542,16 +20568,19 @@ entries:
     place: rangoon
     thread: china-zhou-foreign
     also: [china-foreign, india]
-    c: 'Zhou Enlai''s second talk with U Nu.{1} U Nu asks that the Sino-Indian boundary be treated on the principle of the Sino-Burmese one, forces withdrawn first. Zhou: China does not recognize the McMahon line but its administration and army have never crossed it; withdrawal is India''s to make, who have advanced north of it at Khinzemane; China can settle the Indian boundary on the Burmese principles, the difficulty being India''s refusal; it has grounds to doubt India now wants a settlement but will do all to keep talks from breaking.{2}'
+    c: 'Zhou Enlai''s second talk with U Nu.{1} U Nu asks that the Sino-Indian boundary be treated on the principle of the Sino-Burmese one, forces withdrawn first.{3} Zhou: China does not recognize the McMahon line but its administration and army have never crossed it; withdrawal is India''s to make, who have advanced north of it at Khinzemane; China can settle the Indian boundary on the Burmese principles, the difficulty being India''s refusal; it has grounds to doubt India now wants a settlement but will do all to keep talks from breaking.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 304 (Apr. 17, 1960); [[w.zhou-enlai-waijiao-huodong]], 273–74 (Apr. 17, 1960; 下午4时30分, 仰光吴努私人住宅; Zhou on going to Delhi at Nehru''s proposal and on being called a "negotiator" (谈判者)); [[w.jian-zhou-enlai]], 447 (Rangoon: U Nu proposes the Sino-Burmese example for the Indian border; Zhou: what he "absolutely" wants; U Nu may share the talk with Nehru). Made public: 1993. To check: Second meeting between Zhou and U Nu (n.d.) (cited by [[w.jian-zhou-enlai]], 447 n.23a); U Nu''s inquiry about Chinese-Indian border problems, *Waishi dongtai*, no. 25 (April 25, 1960), 2–4 (cited by [[w.jian-zhou-enlai]], 447 n.23b). Names: Zhou Enlai, U Nu.'
     src:
       c: 3b354c44
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 304: 1, 2'
+        - 'w.zhou-enlai-nianpu-1949 II, 304: 1, 3, 4'
         - 'w.zhou-enlai-waijiao-huodong 273–74: 1'
-        - 'w.jian-zhou-enlai 447: ?'
         - 'via x.1960-04.second-meeting-zhou-u-nu: ?'
         - 'via x.1960-04-25.waishi-dongtai-25: ?'
+        - 'w.jian-zhou-enlai 447: 3'
     tags: [polity:prc, polity:bu, name:zhou-enlai, name:u-nu, vis:only:prc+bu, a:polity:prc, a:polity:in]
     time_zone: Asia/Yangon
   - id: cal.1960-04-17.china-leadership-4
@@ -20835,7 +20864,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 306: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 274: 1'
-        - 'w.chen-yi-nianpu 810: ?'
+        - 'w.chen-yi-nianpu 810: 1'
     tags: [polity:prc, polity:bu, name:zhou-enlai, name:ba-swe, vis:only:prc+bu, name:kyaw-nyein-u, a:polity:bu, a:place:tibet, a:polity:prc]
     time_zone: Asia/Yangon
   - id: cal.1960-04-18.china-leadership-4
@@ -20892,8 +20921,8 @@ entries:
       rows:
         - 'w.jianguo-yilai-mao-zedong XV, 161: 1, 2'
         - 'w.yang-shangkun-riji I, 500: 1'
-        - 'w.zhu-de-nianpu-xinbian III, 1772: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 19: 1'
+        - 'w.zhu-de-nianpu-xinbian III, 1772: 1'
     tags: [polity:prc, name:luo-ruiqing, name:luo-ronghuan, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1960-04-18.china-leadership-7
@@ -23082,9 +23111,9 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 307: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 274: 1'
-        - 'w.chen-yi-nianpu 811: ?'
-        - 'w.jian-zhou-enlai 447: ?'
         - 'via x.1960-04-20.first-talk-nehru-zhou-haksar: ?'
+        - 'w.chen-yi-nianpu 811: 1'
+        - 'w.jian-zhou-enlai 447: 1, 2'
     tags: [polity:prc, polity:in, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+in, a:polity:in, a:polity:prc]
     time_zone: Asia/Kolkata
   - id: cal.1960-04-20.china-leadership-4
@@ -23100,7 +23129,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 307: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 274: 1'
-        - 'w.chen-yi-nianpu 811: ?'
+        - 'w.chen-yi-nianpu 811: 1'
     tags: [polity:prc, polity:in, name:zhou-enlai, name:menon-v-k-krishna, vis:only:prc+in, a:polity:in, a:place:tibet, a:polity:prc, name:dalai-lama]
     time_zone: Asia/Kolkata
   - id: cal.1960-04-20.china-leadership-5
@@ -23117,8 +23146,8 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 308: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 274: 1'
-        - 'w.jian-zhou-enlai 447–48: ?'
         - 'via x.1960-04-20.talks-pm-premier-chou-5-to-7-pm: ?'
+        - 'w.jian-zhou-enlai 447–48: 1, 2'
     tags: [polity:prc, polity:in, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+in, a:polity:prc, a:place:tibet, a:polity:in]
     time_zone: Asia/Kolkata
   - id: cal.1960-04-20.china-leadership-6
@@ -24053,13 +24082,13 @@ entries:
       rows:
         - 'https://voteview.com/rollcall/RH0860106: 1'
         - 'w.mann-walls-of-jericho 260: 1, 2'
-        - 'w.civil-rights-rules-hearing-h-res-789 12: ?'
         - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 17: 1'
         - 'w.cq-weekly-report Dec. 2, 1960, 1933: 1'
         - 'w.cq-weekly-report Apr. 22, 1960, 657: 1'
         - 'w.cq-weekly-report Apr. 22, 1960, 700: 3'
         - 'w.cq-weekly-report May 6, 1960, 765, 771, 778–79: 1'
         - 'w.cq-weekly-report May 13, 1960, 865: date'
+        - 'w.civil-rights-rules-hearing-h-res-789 12: 1'
     time_range:
       - 1960-04-21T17:00Z
       - 1960-04-21T23:47Z
@@ -24428,7 +24457,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 308: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 275: 1'
-        - 'w.chen-yi-nianpu 811: ?'
+        - 'w.chen-yi-nianpu 811: 1'
     tags: [polity:prc, polity:in, name:zhou-enlai, vis:only:prc+in, a:place:tibet, a:polity:uk, name:govind-ballabh-pant]
     time_zone: Asia/Kolkata
   - id: cal.1960-04-21.china-leadership-3
@@ -24445,8 +24474,8 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 309: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 275: 1'
-        - 'w.jian-zhou-enlai 448–49: ?'
         - 'via x.1960-04-21.talks-pm-premier-chou-4-to-6-30-pm: ?'
+        - 'w.jian-zhou-enlai 448–49: 1'
     tags: [polity:prc, polity:in, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+in, a:polity:in]
     time_zone: Asia/Kolkata
   - id: cal.1960-04-21.china-leadership-4
@@ -25741,8 +25770,8 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 310: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 275: 1'
-        - 'w.jian-zhou-enlai 448–49: ?'
         - 'via x.1960-04-22.talks-pm-premier-chou-to-1-10-pm: ?'
+        - 'w.jian-zhou-enlai 448–49: 1'
     tags: [polity:prc, polity:in, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+in, a:polity:prc, a:polity:in]
     time_zone: Asia/Kolkata
   - id: cal.1960-04-22.china-leadership-3
@@ -25782,7 +25811,6 @@ entries:
         - 'w.lengxi-shinian-lunzhan-1956-1966 262–64: 1, 2, 3'
         - 'w.deng-xiaoping-nianpu-1904 III, 1543: 2'
         - 'w.yang-jisheng-mubei II, 1150: 2'
-        - 'w.jianguo-yilai-zhongyao-wenxian XIII, 335–54: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 20: 4'
         - 'w.yang-shangkun-riji I, 501: 1, 2, 5'
         - 'w.zhu-de-nianpu-xinbian III, 1772–73: 6'
@@ -25790,6 +25818,7 @@ entries:
         - 'w.kang-sheng-nianpu 272: 7'
         - 'via w.kang-sheng-nianpu 272 n.1130: 7'
         - 'w.luthi-sino-soviet-split 163: 2'
+        - 'w.jianguo-yilai-zhongyao-wenxian XIII, 335–54: 2'
     tags: [polity:prc, name:lu-dingyi, name:peng-zhen, name:zhu-de, name:lin-biao, name:deng-xiaoping, name:song-qingling, name:lin-boqu, name:dong-biwu, name:yang-shangkun, name:li-bozhao, name:luo-ronghuan, name:li-fuchun, name:he-long, name:kang-sheng, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1960-04-22.china-leadership-9
@@ -26429,16 +26458,19 @@ entries:
     date: '1960-04-22'
     place: washington
     thread: france
-    c: Eisenhower greets de Gaulle at Washington National Airport, at the start of his State visit; the two exchange greetings.{1} De Gaulle answers that he agrees entirely with Eisenhower; he has not been in the United States for fifteen years; a grave debate opens in three weeks, before which he needed to talk with him; America is the country on which the free world's fate depends very largely.{2}
+    c: Eisenhower greets de Gaulle at Washington National Airport, at the start of his State visit;{3} the two exchange greetings.{4} De Gaulle answers that he agrees entirely with Eisenhower; he has not been in the United States for fifteen years; a grave debate opens in three weeks, before which he needed to talk with him; America is the country on which the free world's fate depends very largely.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[FRUS 1958–60, VII, pt. 2, doc. 165](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d165) (editorial note; Department of State Bulletin, May 16, 1960, pp. 771–75; Conference Files: Lot 64 D 559, CF 1631–36). [[w.gaulle-discours-et-messages-3]], 201; [[w.black-richard-m-nixon]], 392 (the visit); [[w.ddf-1961]], I, no. 60, 178. [[w.ddf-1961]], I, no. 113, 291 n.1. To check: the exchange of greetings, Department of State Bulletin, May 16, 1960, pp. 771–75. Names: Eisenhower, de Gaulle.'
     src:
       c: e6453dd5
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v07p2/d165: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v07p2/d165: 3, 4'
         - 'w.gaulle-discours-et-messages-3 201: 2'
-        - 'w.black-richard-m-nixon 392: ?'
-        - 'w.ddf-1961 I, no. 60, 178: 1, 2'
-        - 'w.ddf-1961 I, no. 113, 291 n.1: 1, 2'
+        - 'w.ddf-1961 I, no. 60, 178: 3, 4, 2'
+        - 'w.ddf-1961 I, no. 113, 291 n.1: 3, 4, 2'
+        - 'w.black-richard-m-nixon 392: 3'
     tags: [name:eisenhower-dwight-d, name:de-gaulle-charles, a:place:washington, a:polity:us]
   - id: cal.1960-04-22.europe-and-the-alliance-france-5
     when: Apr. 22
@@ -27332,8 +27364,8 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 311: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 275: 1'
-        - 'w.jian-zhou-enlai 448–49: ?'
         - 'via x.1960-04-23.talks-pm-premier-chou-4-30-to-7-45-pm: ?'
+        - 'w.jian-zhou-enlai 448–49: 1'
     tags: [polity:prc, polity:in, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+in, a:polity:prc, a:place:xinjiang, a:polity:in]
     time_zone: Asia/Kolkata
   - id: cal.1960-04-23.china-leadership-2
@@ -28175,17 +28207,17 @@ entries:
       c: 2daceb08
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v16/d334: 10, 11, 7, 8, 4'
-        - 'w.guan-vietnamese-communists-relations-with 138–39: ?'
-        - 'w.dommen-conflict-in-laos-1964 129–33: ?'
-        - 'w.rust-before-the-quagmire 162–64: ?'
         - 'w.dommen-conflict-in-laos-1964 132: 5'
         - 'w.toye-laos 135: 7'
-        - 'w.urquhart-hammarskjold 359: ?'
         - 'w.rust-before-the-quagmire 163–64: 10, 11, 7, 8, 5, 4'
         - 'w.rust-before-the-quagmire 164: 9'
         - 'w.ddf-1960 I, no. 261, 796 n.1: 10, 11, 7, 8, 5, 4, 9'
         - 'w.ddf-1960 I, no. 215, 614 n.3: 10, 11, 7, 8, 5, 4, 9'
         - 'w.ddf-1961 I, no. 49, 141 and n.6: 10'
+        - 'w.guan-vietnamese-communists-relations-with 138–39: 11, 7, 8'
+        - 'w.dommen-conflict-in-laos-1964 129–33: 11, 7'
+        - 'w.rust-before-the-quagmire 162–64: 10, 11'
+        - 'w.urquhart-hammarskjold 359: 7'
     tags: [a:polity:la, a:place:sam-neua]
     short: the Assembly election
   - id: cal.1960-04-24.mississippi-biloxi
@@ -28215,16 +28247,21 @@ entries:
     place: new-delhi
     thread: china-zhou-foreign
     also: [china-foreign, india]
-    c: Zhou Enlai's sixth talk with Nehru.{1} China proposes a commission to fix the boundary; meanwhile each side keeps the line its administration now reaches (China recognizes India's in the east, India should recognize China's in the west); a stop to the argument; a joint statement. Nehru agrees to officials of both sides examining the materials and reporting where they agree and differ. Zhou proposes a joint communiqué showing progress, forces kept off the line with patrols stopped at least, and invites Nehru to Peking for the next meeting.{2}
+    c: Zhou Enlai's sixth talk with Nehru.{1} China proposes a commission to fix the boundary; meanwhile each side keeps the line its administration now reaches (China recognizes India's in the east, India should recognize China's in the west);{3} a stop to the argument; a joint statement.{5} Nehru agrees to officials of both sides examining the materials and reporting where they agree and differ. Zhou proposes a joint communiqué showing progress, forces kept off the line with patrols stopped at least, and invites Nehru to Peking for the next meeting.{6}
+    cut_from:
+      '3': '2'
+      '4': '2'
+      '5': '4'
+      '6': '4'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 312 (Apr. 24, 1960); [[w.zhou-enlai-waijiao-huodong]], 275 (Apr. 24, 1960; 上午10时30分, 总理官邸); [[w.jian-zhou-enlai]], 449 (New Delhi, the sixth meeting: a joint committee to identify the disputes, the line of actual control kept until demarcation, a communiqué that the meetings "made progress"; Nehru agrees reluctantly). Made public: 1993. To check: Talks between PM and Premier Chou Enlai held on 24th April 1960, from 10:30 a.m. to 2:40 p.m., n.d. (cited by [[w.jian-zhou-enlai]], 449 n.28a); Talks between PM. and Premier Chou Enlai held on 24th April 1960, from 10:30 a.m. to 1:45 p.m. (cited by [[w.jian-zhou-enlai]], 449 n.27c). Names: Zhou Enlai, Nehru.'
     src:
       c: 822d3aac
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 312: 1, 2'
+        - 'w.zhou-enlai-nianpu-1949 II, 312: 1, 3, 5, 6'
         - 'w.zhou-enlai-waijiao-huodong 275: 1'
-        - 'w.jian-zhou-enlai 449: ?'
         - 'via x.1960-04-24.talks-pm-premier-chou-10-30-am-to-2-40-pm: ?'
         - 'via x.1960-04-24.talks-pm-premier-chou-10-30-am-to-1-45-pm: ?'
+        - 'w.jian-zhou-enlai 449: 1, 3, 6'
     tags: [polity:prc, polity:in, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+in, a:polity:prc, a:polity:in, a:place:peking]
     time_zone: Asia/Kolkata
   - id: cal.1960-04-24.china-leadership-2
@@ -28792,8 +28829,8 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 313: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 276: 1'
-        - 'w.jian-zhou-enlai 449: ?'
         - 'via x.1960-04-25.talks-pm-premier-chou-11-am-to-2-40-pm: ?'
+        - 'w.jian-zhou-enlai 449: 1'
     tags: [polity:prc, polity:in, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+in, a:polity:in]
     time_zone: Asia/Kolkata
   - id: cal.1960-04-25.china-leadership-2
@@ -30115,21 +30152,23 @@ entries:
     date: '1960-04-26'
     place: seoul
     thread: japan-and-korea-rhee
-    c: 'Seoul, Apr. 26: crowds in the streets; McConaughy and Magruder call on Rhee; he says he will step down if the people wish. The Assembly, unanimous, asks his resignation and new elections.{1} Rhee orders new elections shortly before resigning.{6} Apr. 27: Rhee resigns;{2} Huh Chung acting President.{4} Apr. 28: Yi Ki-pung and his family dead by their own hands.{5}'
+    c: 'Seoul, Apr. 26: crowds in the streets;{7} McConaughy and Magruder call on Rhee; he says he will step down if the people wish. The Assembly, unanimous, asks his resignation and new elections.{8} Rhee orders new elections shortly before resigning.{6} Apr. 27: Rhee resigns;{2} Huh Chung acting President.{4} Apr. 28: Yi Ki-pung and his family dead by their own hands.{5}'
     cut_from:
       '4': '3'
       '5': '3'
+      '7': '1'
+      '8': '1'
     n: '[FRUS 1958–60, XVIII, doc. 312](https://history.state.gov/historicaldocuments/frus1958-60v18/d312) n.2 (the Embassy''s telegram 1011, Apr. 28: the capital in shock at the news that morning of the mass suicide of Yi Ki-pung and his entire family). FRUS 1958–60, XVIII, docs. [308](https://history.state.gov/historicaldocuments/frus1958-60v18/d308), [309](https://history.state.gov/historicaldocuments/frus1958-60v18/d309), [310](https://history.state.gov/historicaldocuments/frus1958-60v18/d310), [313](https://history.state.gov/historicaldocuments/frus1958-60v18/d313). The President''s News Conference, [1960–61 Pub. Papers 360](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=412) (Apr. 27, 1960). [[w.kallina-kennedy-v-nixon]], 89 (rioting in South Korea "produced the overthrow of Syngman Rhee"; no day, nor Huh Chung); [[w.watson-into-the-missile-age]], 629 (Rhee "resigned on 27 April 1960," after the March election "marked by fraud and violence," widespread protests and martial law; not Huh Chung or the other days); [[w.ddf-1960]], I, no. 258, 790 n.2; [[w.cq-weekly-report]], Apr. 29, 1960, 706. [[w.cq-weekly-report]], Apr. 29, 1960, 706. See [[cal.1960-03-15.japan-and-korea]]. Names: McConaughy, Magruder, Rhee, Huh Chung, Yi Ki-pung.'
     src:
       c: 4fcd1eda
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v18/d308: 1, 2, 4, 5'
-        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=412: 1, 2, 4, 5'
-        - 'w.kallina-kennedy-v-nixon 89: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v18/d308: 7, 8, 2, 4, 5'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=412: 7, 8, 2, 4, 5'
         - 'w.watson-into-the-missile-age 629: 2'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v18/d312: 5'
-        - 'w.ddf-1960 I, no. 258, 790 n.2: 1, 2, 4, 5'
+        - 'w.ddf-1960 I, no. 258, 790 n.2: 7, 8, 2, 4, 5'
         - 'w.cq-weekly-report Apr. 29, 1960, 706: 6, 2, 5'
+        - 'w.kallina-kennedy-v-nixon 89: 7, 2'
     tags: [name:mcconaughy-walter-p-jr, name:magruder-carter-b, name:rhee-syngman, name:huh-chung, name:yi-ki-pung, a:place:seoul]
     short: Rhee's fall
   - id: cal.1960-04-26.vietnam
@@ -30137,21 +30176,24 @@ entries:
     date: '1960-04-26'
     place: saigon
     thread: vietnam
-    c: 'Eighteen former ministers and notables, Trần Văn Văn and Phan Khắc Sửu among them, meet at the Caravelle Hotel in Saigon and petition Diệm: corruption, one-party rule, liberties denied; reform asked.{1} About half of the eighteen sat in Bảo Đại''s cabinets; three were briefly Diệm''s ministers.{3} Released to the press days later.{2}'
+    c: 'Eighteen former ministers and notables, Trần Văn Văn and Phan Khắc Sửu among them, meet at the Caravelle Hotel in Saigon and petition Diệm: corruption, one-party rule, liberties denied;{4} reform asked.{5} About half of the eighteen sat in Bảo Đại''s cabinets; three were briefly Diệm''s ministers.{3} Released to the press days later.{2}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: '[FRUS 1958–60, I, doc. 152](https://history.state.gov/historicaldocuments/frus1958-60v01/d152) (INR note, May 3: the "Liberty and Progress Party" petition of Apr. 26, 18 signers). FRUS 1958–60, I, docs. [142](https://history.state.gov/historicaldocuments/frus1958-60v01/d142), [149](https://history.state.gov/historicaldocuments/frus1958-60v01/d149) (Fishel to Diệm), [150](https://history.state.gov/historicaldocuments/frus1958-60v01/d150). [[w.miller-misalliance]], 206 (the eighteen, the Caravelle, the letter''s complaints; not the day); [[w.gibbons-u-s-government-and]], I, 339–40 (the eighteen, the Caravelle, the manifesto''s complaints and demands; not the names, the day or the release); [[w.mann-grand-delusion]], 219 (a group of noncommunist leaders, some former ministers, meet in Saigon in April 1960 and issue a manifesto against Diệm''s repression; not the number, the Caravelle, the names, the day or the other complaints). Miller, 206, dates the letter Apr. 19, the day of doc. 142, which reports a draft to be handed Diệm at a meeting set for Apr. 25; FRUS''s editors date the statement Apr. 26, after the meeting at the Caravelle (doc. 142 n. 3); [[w.moyar-triumph-forsaken]], 105 (the eighteen at the Caravelle, Apr. 26; the manifesto''s complaints and demands). To check: [[w.catton-diems-final-failure]]; [[w.jacobs-cold-war-mandarin]]; *Bách Khoa*, no. 165, Nov. 15, 1963, 93, the letter''s Vietnamese text (cited by [[w.miller-misalliance]], 206 n.64); the manifesto''s text, Pentagon Papers, Gravel ed., I, 316–21 (cited by [[w.gibbons-u-s-government-and]], I, 339 n.162); Durbrow, oral history interview, LBJ Library (cited by [[w.moyar-triumph-forsaken]], 105 n.50, for an American hand in the manifesto); the Caravelle manifesto, The Pentagon Papers, vol. 1, 316–21 (cited by [[w.moyar-triumph-forsaken]], 105 n.49). Names: Trần Văn Văn, Phan Khắc Sửu, Ngô Đình Diệm, Bảo Đại. Check: Moyar, 105, by Durbrow''s later account, has Americans help write the manifesto.'
     src:
       c: 9f77ece9
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v01/d142: 1, 2'
-        - 'w.miller-misalliance 206: 1'
-        - 'via w.miller-misalliance 206 n.64a: 1'
-        - 'via w.miller-misalliance 206 n.64b: 1'
-        - 'w.gibbons-u-s-government-and I, 339–40: 1'
-        - 'via w.gibbons-u-s-government-and I, 339 n.162: 1'
-        - 'w.moyar-triumph-forsaken 105: 1'
-        - 'via w.moyar-triumph-forsaken 105 n.49: 1'
-        - 'w.mann-grand-delusion 219: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v01/d142: 4, 5, 2'
+        - 'w.miller-misalliance 206: 4, 5'
+        - 'via w.miller-misalliance 206 n.64a: 4, 5'
+        - 'via w.miller-misalliance 206 n.64b: 4, 5'
+        - 'w.gibbons-u-s-government-and I, 339–40: 4, 5'
+        - 'via w.gibbons-u-s-government-and I, 339 n.162: 4, 5'
+        - 'w.moyar-triumph-forsaken 105: 4, 5'
+        - 'via w.moyar-triumph-forsaken 105 n.49: 4, 5'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v01/d152: 3'
+        - 'w.mann-grand-delusion 219: 4'
     tags: [name:tran-van-van, name:phan-khac-suu, name:ngo-dinh-diem, place:saigon, a:place:saigon, name:bao-dai]
     short: the Caravelle petition
     time_range:
@@ -30164,7 +30206,7 @@ entries:
     when: Apr. 26
     date: '1960-04-26'
     thread: elections-1960-primaries
-    c: 'Primaries in Massachusetts and Pennsylvania.{13} Republican: Nixon (write-in) in Massachusetts;{15} Nixon in Pennsylvania.{17} Democratic: Kennedy (write-in) in Massachusetts and Pennsylvania.{18} Near-complete returns: Pennsylvania, Nixon 943,794, near Eisenhower''s 951,932 of 1956, and Kennedy 170,969 (78 percent); Massachusetts, Kennedy 95,914 (93 percent), Nixon 54,438, about 6 percent voting, Kennedy slates beating individual challengers in four of 14 districts. Pennsylvania''s preference does not bind delegates. Write-ins: Pennsylvania, Stevenson 26,606, Humphrey 12,872, Symington 6,179, Johnson 2,649 and, among Republicans, Rockefeller 10,255; Massachusetts, Stevenson 4,505, Republicans writing in Rockefeller 4,235 and Kennedy 3,413.{3} CQ: in neither State do the delegate elections contest the choice between possible nominees; the Massachusetts preference poll binds no delegate.{4} By CQ''s official returns: Massachusetts, Kennedy 91,607 of 99,163 Democratic write-ins (92.4 percent), Stevenson 4,684, Humphrey 794, Nixon 646, Symington 443, Johnson 268, scattered 721, 63,566 voters naming none; Nixon 53,164 of 61,845 Republican (86.0 percent), Rockefeller 4,068, Kennedy 2,989, Lodge 373, Stevenson 266, Goldwater 221, Eisenhower 172, scattered 592, 27,670 naming none. Pennsylvania, Kennedy (write-in) 183,073 of 256,813 (71.3 percent), Stevenson 29,660, Nixon 15,136, Humphrey 13,860, Symington 6,791, Johnson 2,918, Rockefeller 1,078, scattered 4,297; Nixon 968,538 of 986,831 (98.1 percent), Rockefeller 12,491, Kennedy 3,886, Stevenson 428, Goldwater 286, scattered 1,202.{5} In Pennsylvania''s 24th District Chester C. Hampton of Titusville wins the Democratic nomination for the House.{7} Richard S. Schweiker beats Representative John A. Lafore Jr. by 5,600 votes for the Republican nomination in Pennsylvania''s 13th District, a rebuff to the district''s regular organization.{8} Hampton''s win is CQ''s correction of an earlier list.{9} Kennedy is unopposed in Massachusetts.{10} Nixon is unopposed in the April primaries of Wisconsin, Illinois, New Jersey, Massachusetts and Pennsylvania. In Pennsylvania, where Senator Hugh Scott manages the campaign, his vote is above Eisenhower''s total of four years before.{11} His allies have put his name on every primary ballot, though he does not campaign.{12}'
+    c: 'Primaries in Massachusetts and Pennsylvania.{13} Republican: Nixon (write-in) in Massachusetts;{15} Nixon in Pennsylvania.{17} Democratic: Kennedy (write-in) in Massachusetts and Pennsylvania.{18} Near-complete returns: Pennsylvania, Nixon 943,794, near Eisenhower''s 951,932 of 1956, and Kennedy 170,969 (78 percent); Massachusetts, Kennedy 95,914 (93 percent), Nixon 54,438, about 6 percent voting, Kennedy slates beating individual challengers in four of 14 districts. Pennsylvania''s preference does not bind delegates. Write-ins: Pennsylvania, Stevenson 26,606, Humphrey 12,872, Symington 6,179, Johnson 2,649 and, among Republicans, Rockefeller 10,255; Massachusetts, Stevenson 4,505, Republicans writing in Rockefeller 4,235 and Kennedy 3,413.{3} CQ: in neither State do the delegate elections contest the choice between possible nominees; the Massachusetts preference poll binds no delegate.{4} By CQ''s official returns: Massachusetts, Kennedy 91,607 of 99,163 Democratic write-ins (92.4 percent), Stevenson 4,684, Humphrey 794, Nixon 646, Symington 443, Johnson 268, scattered 721, 63,566 voters naming none; Nixon 53,164 of 61,845 Republican (86.0 percent), Rockefeller 4,068, Kennedy 2,989, Lodge 373, Stevenson 266, Goldwater 221, Eisenhower 172, scattered 592, 27,670 naming none. Pennsylvania, Kennedy (write-in) 183,073 of 256,813 (71.3 percent), Stevenson 29,660, Nixon 15,136, Humphrey 13,860, Symington 6,791, Johnson 2,918, Rockefeller 1,078, scattered 4,297;{19} Nixon 968,538 of 986,831 (98.1 percent), Rockefeller 12,491, Kennedy 3,886, Stevenson 428, Goldwater 286, scattered 1,202.{20} In Pennsylvania''s 24th District Chester C. Hampton of Titusville wins the Democratic nomination for the House.{7} Richard S. Schweiker beats Representative John A. Lafore Jr. by 5,600 votes for the Republican nomination in Pennsylvania''s 13th District, a rebuff to the district''s regular organization.{8} Hampton''s win is CQ''s correction of an earlier list.{9} Kennedy is unopposed in Massachusetts.{10} Nixon is unopposed in the April primaries of Wisconsin, Illinois, New Jersey, Massachusetts and Pennsylvania. In Pennsylvania, where Senator Hugh Scott manages the campaign, his vote is above Eisenhower''s total of four years before.{11} His allies have put his name on every primary ballot, though he does not campaign.{12}'
     cut_from:
       '13': '1'
       '14': '1'
@@ -30172,11 +30214,13 @@ entries:
       '16': '14'
       '17': '16'
       '18': '16'
+      '19': '5'
+      '20': '5'
     n: 'Mass. *Election Statistics*, 1960 (P.D. 43), pp. [43](https://archive.org/details/electionstatisti19591960mass/page/n110), [97](https://archive.org/details/electionstatisti19591960mass/page/n164). CQ Guide 6th (2010) 404. [[w.obrien-no-final-victories]], 78 (Pennsylvania: Lawrence a favorite son, Kennedy''s men kept out of the State; the write-in for Kennedy, 183,073 votes; O''Brien wakes Kennedy by telephone with the first returns; not Massachusetts or the Republican side); [[w.cq-weekly-report]], Jan. 8, 1960, 53 (the day set for the State''s Congressional primary). [[w.cq-weekly-report]], Feb. 12, 1960, 225. [[w.cq-weekly-report]], Nov. 15, 1963, ii, 1958, 1959. [[w.gellman-campaign-of-the-century]], 68, 101. [[w.cq-weekly-report]], Oct. 7, 1960, 1679. [[w.cq-weekly-report]], Dec. 9, 1960, 1949–50. [[w.cq-weekly-report]], Dec. 16, 1960, 1976. [[w.cq-weekly-report]], Mar. 25, 1960, iii. [[w.cq-weekly-report]], Apr. 1, 1960, 564. [[w.cq-weekly-report]], Apr. 29, 1960, 717. [[w.cq-weekly-report]], May 13, 1960, 845; [[w.cq-weekly-report]], June 24, 1960, 12–13. Check: CQ Weekly Report, June 24, 1960, 14, says Kennedy took 93 percent of the Massachusetts write-ins (its table, 12, gives 92.4). To check: Congressional Quarterly, Guide to U.S. Elections (cited by [[w.gellman-campaign-of-the-century]], 68 n.38a); USNWR, April 25, 1960 (cited by [[w.gellman-campaign-of-the-century]], 68 n.38b); USNWR, May 23, 1960 (cited by [[w.gellman-campaign-of-the-century]], 68 n.38c); Newsweek, May 9, 1960 (cited by [[w.gellman-campaign-of-the-century]], 68 n.38d); Newsweek, May 16, 1960 (cited by [[w.gellman-campaign-of-the-century]], 68 n.38e); Time, Feb. 15, 1960 (cited by [[w.gellman-campaign-of-the-century]], 68 n.38f); Time, May 9, 1960, www.time.com (cited by [[w.gellman-campaign-of-the-century]], 68 n.38g); O’Brien, No Final Victories (cited by [[w.gellman-campaign-of-the-century]], 68 n.38h). See [[cal.1960-03-08.elections-1960]]. Names: Kennedy, Nixon, Stevenson, Rockefeller, Scott, Eisenhower, Hampton, Schweiker, Lafore, Lodge, Goldwater, Eisenhower, Humphrey, Symington.'
     src:
       c: df282197
       rows:
-        - 'w.obrien-no-final-victories 78: 13, 15, 17, 18, 5'
+        - 'w.obrien-no-final-victories 78: 13, 15, 17, 18, 19, 20'
         - 'w.cq-weekly-report Jan. 8, 1960, 53: date'
         - 'w.cq-weekly-report Feb. 12, 1960, 225: date'
         - 'https://archive.org/details/electionstatisti19591960mass/page/n110: 13, 15, 17, 18'
@@ -30184,17 +30228,16 @@ entries:
         - 'w.cq-weekly-report Apr. 1, 1960, 564: date'
         - 'w.cq-weekly-report Apr. 29, 1960, 717: 3'
         - 'w.cq-weekly-report May 13, 1960, 845: 13, 15, 17, 18'
-        - 'w.cq-weekly-report June 24, 1960, 12–13: 13, 15, 17, 18, 4, 5'
+        - 'w.cq-weekly-report June 24, 1960, 12–13: 13, 15, 17, 18, 4, 19, 20'
         - 'w.cq-weekly-report Oct. 7, 1960, 1679: 7'
         - 'w.cq-weekly-report Dec. 9, 1960, 1949–50: 8'
         - 'w.cq-weekly-report Dec. 16, 1960, 1976: 9'
-        - 'w.cq-weekly-report Nov. 15, 1963, ii, 1958, 1959: 13, 15, 17, 18, 5'
+        - 'w.cq-weekly-report Nov. 15, 1963, ii, 1958, 1959: 13, 15, 17, 18, 19, 20'
         - 'w.gellman-campaign-of-the-century 68, 101: 13, 15, 17, 18, 10, 11, 12'
         - 'via w.gellman-campaign-of-the-century 101 n.43a: 13, 10, 11'
         - 'via w.gellman-campaign-of-the-century 101 n.43b: 13, 10, 11'
         - 'via w.gellman-campaign-of-the-century 101 n.43d: 13, 10, 11'
         - 'via w.gellman-campaign-of-the-century 101 n.43e: 13, 10, 11'
-        - 'via w.gellman-campaign-of-the-century 101 n.43f: A, O, T, U'
         - 'via w.gellman-campaign-of-the-century 101 n.42b: 15, 12'
         - 'via w.gellman-campaign-of-the-century 101 n.42f: 15, 12'
         - 'via w.gellman-campaign-of-the-century 68 n.38a: 18'
@@ -30203,6 +30246,7 @@ entries:
         - 'via w.gellman-campaign-of-the-century 68 n.38e: 18'
         - 'via w.gellman-campaign-of-the-century 68 n.38g: 18'
         - 'via w.gellman-campaign-of-the-century 68 n.38h: 18'
+        - 'via w.gellman-campaign-of-the-century 101 n.43f: 13, 20, 11'
     tags: [primary:1960-04-26, name:kennedy-john-f, name:nixon-richard-m, name:chester-c-hampton, name:stevenson-adlai-e, name:rockefeller-nelson, name:schweiker-richard-s, name:john-a-lafore-jr, state:pa, name:scott-hugh-d-jr, name:eisenhower-dwight-d, name:lodge-henry-cabot, name:goldwater-barry-m, a:place:massachusetts, a:place:pennsylvania, a:place:wisconsin, a:place:illinois, a:place:new-jersey, name:humphrey-hubert-h, name:symington-william-s]
     time_range:
       - 1960-04-27T00:00Z
@@ -30265,9 +30309,9 @@ entries:
         - 'w.zedong-mao-zedong-nianpu IV, Apr. 26, 1960: 1, 2'
         - 'w.yang-shangkun-riji I, 503: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1545: 2'
-        - 'w.zhu-de-nianpu-xinbian III, 1773: ?'
-        - 'w.kang-sheng-nianpu 272: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 22: 1, 2'
+        - 'w.zhu-de-nianpu-xinbian III, 1773: 2'
+        - 'w.kang-sheng-nianpu 272: 1, 2'
     tags: [polity:prc, name:mao-zedong, name:zhu-de, name:lin-biao, name:deng-xiaoping, name:peng-zhen, name:he-long, name:li-fuchun, name:chen-boda, name:kang-sheng, name:bo-yibo, name:luo-ruiqing, vis:only:prc, name:hu-qiaomu, name:liu-lantao, name:tian-jiaying, name:wu-lengxi, name:yang-shangkun]
     time_range:
       - 1960-04-26T04:00Z
@@ -31326,8 +31370,8 @@ entries:
       c: af262faf
       rows:
         - 'w.jianguo-yilai-mao-zedong XV, 161: 1, 2'
-        - 'w.zhu-de-nianpu-xinbian III, 1773: ?'
         - 'w.teiwes-tragedy-of-lin-biao 188: 2'
+        - 'w.zhu-de-nianpu-xinbian III, 1773: 1'
     tags: [polity:prc, name:lin-biao]
     time_range:
       - 1960-04-27T04:00Z
@@ -31455,10 +31499,10 @@ entries:
         - 'https://weburn.kb.se/handskrifter/554/004351554,7000019.pdf#page=3: 2'
         - 'w.gaulle-discours-et-messages-vol 186 n.2: 1, 2'
         - 'w.gaulle-discours-et-messages-3 chronology, 1960: 1, 2'
-        - 'w.ddf-1960 I, no. 35, 87 n.1: ?'
-        - 'w.ddf-1960 I, no. 249, 758 n.3: ?'
         - 'w.ddf-1960 I, no. 192, 544 n.2: 1, 2'
         - 'w.ddf-1961 I, no. 33, 85 n.3: 3'
+        - 'w.ddf-1960 I, no. 35, 87 n.1: 1'
+        - 'w.ddf-1960 I, no. 249, 758 n.3: 1'
     tags: [polity:tg, a:polity:tg, a:polity:fr]
   - id: cal.1960-04-27.japan-and-korea-rhee
     when: Apr. 27
@@ -32675,10 +32719,10 @@ entries:
       c: 07725ebf
       rows:
         - 'w.humphrey-education-of-a-public-1976 213–15: 1, 2, 3'
-        - 'w.solberg-hubert-humphrey 210: ?'
         - 'via w.solberg-hubert-humphrey 210 n.slate: 2'
         - 'via w.solberg-hubert-humphrey 210 n.slate-ernst: 2'
         - 'via w.solberg-hubert-humphrey 210 n.slate-ellis: 2'
+        - 'w.solberg-hubert-humphrey 210: 3'
     tags: [name:humphrey-hubert-h, name:ginsburg-david, a:place:west-virginia]
   - id: cal.1960-04.elections-1960-6
     when: Apr.
@@ -32932,16 +32976,19 @@ entries:
     place: katmandu
     thread: china-zhou-foreign
     also: [south-asia, china-foreign]
-    c: 'Zhou Enlai''s evening press conference. China has never made a claim to Mount Everest and accepts the summit line between China and Nepal. Nehru''s speech in Parliament on Apr. 26 was not friendly: he does not say it to Zhou''s face, and when China has gone attacks its government as aggressor, a painful attitude.{1} He says there are some disagreements between Chinese and Soviet maps.{2}'
+    c: 'Zhou Enlai''s evening press conference.{3} China has never made a claim to Mount Everest and accepts the summit line between China and Nepal. Nehru''s speech in Parliament on Apr. 26 was not friendly: he does not say it to Zhou''s face, and when China has gone attacks its government as aggressor, a painful attitude.{4} He says there are some disagreements between Chinese and Soviet maps.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 314 (Apr. 28, 1960); [[w.zhou-enlai-waijiao-huodong]], 277 (Apr. 28, 1960; 晚上, 加德满都); [[w.chen-yi-nianpu]], 813 (Apr. 28, 1960, 10:30 p.m.; Chen Yi at Zhou Enlai''s press conference); [[w.ddf-1960]], I, no. 258, 788 n.4. [[w.luthi-sino-soviet-split]], 181. To check: George Ginsburgs et al., *Sino-Soviet Territorial Dispute, 1949–1964* (1978), 12 (cited by [[w.luthi-sino-soviet-split]], 181 n.199). Names: Zhou Enlai, Nehru.'
     src:
       c: 774bfc50
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 314: ?'
-        - 'w.zhou-enlai-waijiao-huodong 277: ?'
-        - 'w.chen-yi-nianpu 813: ?'
-        - 'w.ddf-1960 I, no. 258, 788 n.4: 1'
-        - 'w.luthi-sino-soviet-split 181: 1, 2'
+        - 'w.ddf-1960 I, no. 258, 788 n.4: 3, 4'
+        - 'w.luthi-sino-soviet-split 181: 3, 4, 2'
+        - 'w.zhou-enlai-nianpu-1949 II, 314: date'
+        - 'w.zhou-enlai-waijiao-huodong 277: time'
+        - 'w.chen-yi-nianpu 813: 3'
     tags: [polity:prc, name:zhou-enlai, name:nehru-jawaharlal, a:polity:prc, a:polity:np, a:polity:ussr]
     time_zone: Asia/Kathmandu
   - id: cal.1960-04-28.china-leadership-3
@@ -34223,7 +34270,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 315: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 277: 1'
-        - 'w.chen-yi-nianpu 813: ?'
+        - 'w.chen-yi-nianpu 813: 1'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc, a:place:kunming, a:place:guiyang]
     time_range:
       - 1960-04-29T04:00Z
@@ -34307,20 +34354,22 @@ entries:
     date: '1960-04-29'
     place: geneva
     thread: testing
-    c: Set for Apr. 29, by the five Foreign Ministers' statement of Apr. 13, the recess of the Ten-Nation Disarmament Conference's formal sessions, to June 7;{2} in the recess the Western five's representatives are to review the talks and advise their ministers before the summit.{3} Work runs late into the night of Apr. 28–29 and the drafting committee cannot agree a joint communiqué; the one issued says only that the next session is June 7 at 10:30.{4} The Western powers are reported agreed to urge Khrushchev at the summit to drop "all-or-nothing" for talks on three or four concrete steps, such as cuts in conventional forces, a guard against surprise attack and control of nuclear delivery vehicles; Eaton suggests the Soviets were ready for this from the start, once their propaganda on "complete disarmament" was spent.{5}
+    c: Set for Apr. 29, by the five Foreign Ministers' statement of Apr. 13, the recess of the Ten-Nation Disarmament Conference's formal sessions, to June 7;{2} in the recess the Western five's representatives are to review the talks and advise their ministers before the summit.{3} Work runs late into the night of Apr. 28–29 and the drafting committee cannot agree a joint communiqué;{6} the one issued says only that the next session is June 7 at 10:30.{7} The Western powers are reported agreed to urge Khrushchev at the summit to drop "all-or-nothing" for talks on three or four concrete steps, such as cuts in conventional forces, a guard against surprise attack and control of nuclear delivery vehicles; Eaton suggests the Soviets were ready for this from the start, once their propaganda on "complete disarmament" was spent.{5}
     cut_from:
       '2': '1'
       '3': '1'
+      '6': '4'
+      '7': '4'
     n: '[FRUS 1958–60, III, microfiche supp., doc. 558](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d558) (Tab C: "until April 29, at which time the formal sessions will be recessed until June 7"). [[w.cq-weekly-report]], July 8, 1960, 1197; [[w.cq-weekly-report]], Sept. 23, 1960, pt. II, 3. [[w.ddf-1960]], I, no. 221, 681 n.1 (the session of June 7 at 10:30). [[w.ddf-1960]], I, no. 228, 706 n.1. [[w.cq-weekly-report]], May 13, 1960, 838. See [[cal.1960-04-13.testing-4]]. Check: that it recessed so. Names: Eaton, Khrushchev.'
     src:
       c: 75a4a911
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d558: 2, 3, 4, 5'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d558: 2, 3, 6, 7, 5'
         - 'w.cq-weekly-report July 8, 1960, 1197: date'
         - 'w.cq-weekly-report Sept. 23, 1960, pt. II, 3: 2'
-        - 'w.ddf-1960 I, no. 221, 681 n.1: ?'
-        - 'w.ddf-1960 I, no. 228, 706 n.1: 4'
-        - 'w.cq-weekly-report May 13, 1960, 838: 4, 5'
+        - 'w.ddf-1960 I, no. 228, 706 n.1: 6, 7'
+        - 'w.cq-weekly-report May 13, 1960, 838: 6, 7, 5'
+        - 'w.ddf-1960 I, no. 221, 681 n.1: 7'
     tags: [name:eaton-frederick-m, name:khrushchev-nikita-s]
   - id: cal.1960-04-29.indonesia
     when: Apr. 29
@@ -34493,22 +34542,28 @@ entries:
     when: By Apr. 29
     date: '1960-04-29'
     thread: laos
-    c: 'The latest official returns: 46 elected, four districts to a May 8 second round, nine contests undecided, two sure for the RPL. The 46: 16 RPL, 19 National Front, 3 Democratic (Phoumi''s family party in Savannakhet), 4 non-inscrit, 4 unlabelled (Nhouy Abhay among them); no opponent of the Government.{3} In Champassak Quinim Pholsena gets 721 to Sisouk Sisombat''s 17,175; Nhouy Abhay 20,571 to Maha Kou Souvannamethy''s 120; Inpeng Souryadhay of the CDIN 18,189 to 59 and 10.{4} Information Minister Nouphat Chounramany loses in Khammouane, 2,176 to 8,651.{6} In Savannakhet the single NLHX candidate loses, 7,414 to 881. Santiphab and National Union leaders charge fraud.{8} In Vientiane the two Santiphap get 924 and 1,627, the NLHX man 2,231, second to a CDIN winner; the French, British and U.S. Embassies are unpleasantly surprised.{7}'
+    c: 'The latest official returns: 46 elected, four districts to a May 8 second round, nine contests undecided, two sure for the RPL. The 46: 16 RPL, 19 National Front, 3 Democratic (Phoumi''s family party in Savannakhet), 4 non-inscrit, 4 unlabelled (Nhouy Abhay among them);{13} no opponent of the Government.{14} In Champassak Quinim Pholsena gets 721 to Sisouk Sisombat''s 17,175;{9} Nhouy Abhay 20,571 to Maha Kou Souvannamethy''s 120;{11} Inpeng Souryadhay of the CDIN 18,189 to 59 and 10.{12} Information Minister Nouphat Chounramany loses in Khammouane, 2,176 to 8,651.{6} In Savannakhet the single NLHX candidate loses, 7,414 to 881. Santiphab and National Union leaders charge fraud.{8} In Vientiane the two Santiphap get 924 and 1,627, the NLHX man 2,231, second to a CDIN winner; the French, British and U.S. Embassies are unpleasantly surprised.{7}'
     cut_from:
       '3': '1'
       '4': '1'
       '5': '1'
       '6': '5'
       '7': '5'
+      '9': '4'
+      '10': '4'
+      '11': '10'
+      '12': '10'
+      '13': '3'
+      '14': '3'
     n: 'Zellweger to Hammarskjöld, Vientiane, Apr. 29, 1960, [paras. 7–10](https://weburn.kb.se/handskrifter/555/004351555,7000033.pdf#page=20) (file pp. 20–21; Hammarskjöld papers, Royal Library, Stockholm). [[w.dommen-conflict-in-laos-1964]], 132–33 (Quinim beaten 17,175 to 721; an NLHS candidate 4 votes to 18,189); [[w.toye-laos]], 135 (every Pathet Lao and Peace Party candidate fails); [[w.urquhart-hammarskjold]], 359 (all 59 seats, over Apr. 24 to May 8, to groups of the outgoing government; no NLHX candidate; Souvanna elected); [[w.dommen-conflict-in-laos-1964]], 139 (Phoumi''s words on the results; see [[cal.1960-04.laos-3]]); [[w.dommen-conflict-in-laos-1964]], 133. See [[cal.1960-04-24.laos]], [[cal.1960-04-28.laos-2]]. Names: Nhouy Abhay, Quinim Pholsena, Nouphat Chounramany. Check: the day of the returns.'
     src:
       c: 4a17eda6
       rows:
-        - 'https://weburn.kb.se/handskrifter/555/004351555,7000033.pdf#page=20: 3, 4, 6, 7'
-        - 'w.dommen-conflict-in-laos-1964 132–33: ?'
-        - 'w.toye-laos 135: ?'
-        - 'w.urquhart-hammarskjold 359: ?'
-        - 'w.dommen-conflict-in-laos-1964 133: 4, 8'
+        - 'https://weburn.kb.se/handskrifter/555/004351555,7000033.pdf#page=20: 13, 14, 9, 11, 12, 6, 7'
+        - 'w.dommen-conflict-in-laos-1964 133: 9, 11, 12, 8'
+        - 'w.dommen-conflict-in-laos-1964 132–33: 9, 12'
+        - 'w.toye-laos 135: 14'
+        - 'w.urquhart-hammarskjold 359: 14'
     gloss:
       title: Commentary
       text:

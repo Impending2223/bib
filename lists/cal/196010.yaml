@@ -8,14 +8,23 @@ entries:
     date: '1960-10-01'
     place: hyannis-port
     thread: elections-1960-kennedy
-    c: Hyannis Port, Kennedy's last day of rest.{1} Five hours with Robert and Joseph Kennedy, Sorensen, O'Donnell, O'Brien, Salinger, Harris, Bailey and Clifford, now in charge of the planning for after the election. The first debate has cancelled Nixon's edge of experience; an Eisenhower rescue to be expected, and ignored; the Republican label to be fixed on Nixon, heir to McKinley, Harding, Hoover, Landon and Dewey. The last three weeks to the Northeast and its suburbs; California two days; Oklahoma added.{2}
+    c: Hyannis Port, Kennedy's last day of rest.{1} Five hours with Robert and Joseph Kennedy, Sorensen, O'Donnell, O'Brien, Salinger, Harris, Bailey and Clifford, now in charge of the planning for after the election.{3} The first debate has cancelled Nixon's edge of experience;{5} an Eisenhower rescue to be expected, and ignored;{6} the Republican label to be fixed on Nixon, heir to McKinley, Harding, Hoover, Landon and Dewey.{8} The last three weeks to the Northeast and its suburbs; California two days;{9} Oklahoma added.{10}
+    cut_from:
+      '3': '2'
+      '4': '2'
+      '5': '4'
+      '6': '4'
+      '7': '4'
+      '8': '7'
+      '9': '7'
+      '10': '7'
     n: '[[w.white-making-of-the-president]], 320–21, 326 (the day of rest); [[w.odonnell-johnny-we-hardly-knew]], 243–44 (the planning meeting at the compound on "that first Saturday in October" for the last month; the plan agreed again at "our October first meeting": Kennedy in the Midwest and the Northeast, the South left to Johnson, two days in California; Eisenhower, when he came in, to be met with courtesy and Nixon pictured as calling for his help; Kennedy apprehensive of Eisenhower''s help; the authors name O''Donnell and Powers present, not the others). Check: the day; [[w.communications-freedom-of-communications-part]], 416–33, prints Kennedy''s remarks at Chicago (City Hall, Lake Meadow, the Polish-American Congress) and at the Minneapolis bean feed, all dated Oct. 1, and nothing for Sept. 30. See [[cal.1960-09-26.elections-1960]]. Names: Kennedy, Robert Kennedy, Joseph Kennedy, Sorensen, O''Donnell, O''Brien, Salinger, Harris, Clifford, Nixon, Eisenhower, Dewey.'
     src:
       c: 1f5d4422
       rows:
-        - 'w.white-making-of-the-president 320–21: 2'
+        - 'w.white-making-of-the-president 320–21: 3, 5, 6, 8, 9, 10'
         - 'w.white-making-of-the-president 326: 1'
-        - 'w.odonnell-johnny-we-hardly-knew 243–44: ?'
+        - 'w.odonnell-johnny-we-hardly-knew 243–44: 1, 3, 6, 9'
     tags: [name:kennedy-john-f, name:kennedy-robert-f, name:kennedy-joseph-p, name:sorensen-theodore-c, name:odonnell-kenneth-p, name:obrien-lawrence-f, name:salinger-pierre, name:harris-louis, name:clifford-clark, name:nixon-richard-m, name:eisenhower-dwight-d, a:place:hyannis-port, a:place:california, a:place:oklahoma, name:dewey-thomas-e]
     time_range:
       - 1960-10-01T13:00Z
@@ -23,6 +32,11 @@ entries:
     time_band: workday daytime
     time_zone: America/New_York
     range_basis: kind
+    variants:
+      - unit: '6'
+        witness: w.odonnell-johnny-we-hardly-knew
+        reads: Eisenhower to be met with courtesy, not ignored
+        at: 243–44
   - id: cal.1960-10-01.cuba
     when: Oct. 1
     date: '1960-10-01'
@@ -90,19 +104,21 @@ entries:
     also: [soviet-union, poland]
     follows:
       - cal.1960-10-01.elections-1960-kennedy-2
-    c: 'Chicago, the Polish-American Congress. Kennedy, with Daley, Machrowicz and Pucinski, in a speech on Poland and "colonialism": the Soviet Union holds the Baltic Republics, Poland and Czechoslovakia.{3} The excerpts printed set out seven points, among them his Battle Act amendment (lost by one vote in the 85th Congress, passed by the Senate in the 86th, dead in the House), no recognition of Soviet domination, and the frozen zlotys to rebuild the Warsaw Castle.{4} Among the seven points: more economic aid to Iron Curtain peoples; wider trade, tourism and information; more exchange of students, teachers and technicians; Poland''s identification with the West; its fear of Germany and other western neighbors removed by settling territorial disputes by negotiation.{2} His points also include investment and refuge for Poles; Eastern Europe''s return to all-European projects; and a national library.{5}'
+    c: 'Chicago, the Polish-American Congress.{6} Kennedy, with Daley, Machrowicz and Pucinski, in a speech on Poland and "colonialism": the Soviet Union holds the Baltic Republics, Poland and Czechoslovakia.{7} The excerpts printed set out seven points, among them his Battle Act amendment (lost by one vote in the 85th Congress, passed by the Senate in the 86th, dead in the House), no recognition of Soviet domination, and the frozen zlotys to rebuild the Warsaw Castle.{4} Among the seven points: more economic aid to Iron Curtain peoples; wider trade, tourism and information; more exchange of students, teachers and technicians; Poland''s identification with the West; its fear of Germany and other western neighbors removed by settling territorial disputes by negotiation.{2} His points also include investment and refuge for Poles; Eastern Europe''s return to all-European projects; and a national library.{5}'
     cut_from:
       '3': '1'
       '4': '1'
+      '6': '3'
+      '7': '3'
     n: '[Speech of Senator John F. Kennedy, Polish-American Congress, Chicago, IL](https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-polish-american-congress-chicago-il) (Oct. 1, 1960); [Excerpts from Remarks of Senator John F. Kennedy at the Polish-American Congress, Chicago, IL](https://www.presidency.ucsb.edu/documents/excerpts-from-remarks-senator-john-f-kennedy-the-polish-american-congress-chicago-il) (Oct. 1, 1960). [[w.communications-freedom-of-communications-part]], 419–26 (the speech, 419–24; the prepared excerpts, 424–26); [[w.cq-weekly-report]], Nov. 4, 1960, 1845. [[w.cq-weekly-report]], Jan. 13, 1961, 35–36. Names: Kennedy, Daley, Machrowicz, Pucinski.'
     src:
       c: fdab3db9
       rows:
-        - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-polish-american-congress-chicago-il: 3, 4'
-        - 'https://www.presidency.ucsb.edu/documents/excerpts-from-remarks-senator-john-f-kennedy-the-polish-american-congress-chicago-il: 3, 4'
-        - 'w.communications-freedom-of-communications-part 419–26: ?'
+        - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-polish-american-congress-chicago-il: 6, 7, 4'
+        - 'https://www.presidency.ucsb.edu/documents/excerpts-from-remarks-senator-john-f-kennedy-the-polish-american-congress-chicago-il: 6, 7, 4'
         - 'w.cq-weekly-report Nov. 4, 1960, 1845: 2'
         - 'w.cq-weekly-report Jan. 13, 1961, 35–36: 4, 5'
+        - 'w.communications-freedom-of-communications-part 419–26: 7, 4'
     tags: [name:kennedy-john-f, name:daley-richard-j, name:machrowicz-thaddeus-m, name:pucinski-roman-c, state:il, city:chicago, polity:ussr, a:place:chicago, a:polity:pl, a:polity:ussr, a:polity:cs, a:place:warsaw]
   - id: cal.1960-10-01.elections-1960-kennedy-8
     when: Oct. 1
@@ -458,10 +474,10 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v14/d76: 1'
         - 'w.department-of-state-bulletin Nov. 14, 1960, 757: 2'
-        - 'w.ddf-1960 I, no. 192, 544 n.2: ?'
         - 'w.ddf-1960 II, no. 22, 83: 3'
         - 'w.ddf-1962 II, no. 88, 244 n.3: 1, 2, 3'
-        - 'w.ddf-1960 II, no. 158, 456: ?'
+        - 'w.ddf-1960 I, no. 192, 544 n.2: date'
+        - 'w.ddf-1960 II, no. 158, 456: 1'
     tags: [polity:ng, a:polity:ng, a:polity:uk]
   - id: cal.1960-10-01.africa-3
     when: Oct. 1
@@ -891,7 +907,7 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=794: 1'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v02/d202: 1'
         - 'w.cq-weekly-report Oct. 7, 1960, 1683: 2'
-        - 'w.ddf-1960 II, no. 157, 444 n.2: ?'
+        - 'w.ddf-1960 II, no. 157, 444 n.2: 1'
     tags: [name:eisenhower-dwight-d, name:khrushchev-nikita-s, name:herter-christian-a, a:place:paris, a:place:geneva]
     time_range:
       - 1960-10-02T13:00Z
@@ -992,8 +1008,8 @@ entries:
         - 'w.cq-weekly-report Oct. 7, 1960, 1679: 3'
         - 'w.gellman-campaign-of-the-century 206: 5'
         - 'w.sorensen-kennedy 185: 6'
-        - 'via w.gellman-campaign-of-the-century 206 n.60a: F'
-        - 'via w.gellman-campaign-of-the-century 206 n.60b: F'
+        - 'via w.gellman-campaign-of-the-century 206 n.60a: 5'
+        - 'via w.gellman-campaign-of-the-century 206 n.60b: 5'
     gloss:
       title: Commentary
       text:
@@ -4179,10 +4195,10 @@ entries:
     src:
       c: 006bb955
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 355: ?'
         - 'w.zhou-enlai-waijiao-huodong 291: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 169: 1'
         - 'w.danhui-1959-1973 146: 4, 5'
+        - 'w.zhou-enlai-nianpu-1949 II, 355: date'
     tags: [polity:prc, polity:dprk, name:zhou-enlai, vis:only:prc+dprk, polity:gn, a:polity:al, a:polity:prc, a:polity:cu, a:polity:gn, a:polity:dz, a:polity:ussr, name:ri-ju-yon]
     time_zone: Asia/Shanghai
   - id: cal.1960-10-05.china-leadership-5
@@ -5210,13 +5226,16 @@ entries:
     when: Oct. 6
     date: '1960-10-06'
     thread: congo-lumumba
-    c: 'Bissell and Tweedy to the station, not to be discussed with State Department representatives or operational contacts: the CIA is "conducting contingency planning for Congo at request policy echelons," to support "elements in armed opposition to Lumumba"; "contemplated action includes provision arms, supplies and perhaps some training to anti-Lumumba resistance groups."{1} The stakes, it says, are great enough to leave nothing untried to keep the Congo situation acceptable.{2}'
+    c: 'Bissell and Tweedy to the station, not to be discussed with State Department representatives or operational contacts: the CIA is "conducting contingency planning for Congo at request policy echelons," to support "elements in armed opposition to Lumumba";{3} "contemplated action includes provision arms, supplies and perhaps some training to anti-Lumumba resistance groups."{4} The stakes, it says, are great enough to leave nothing untried to keep the Congo situation acceptable.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[FRUS 1964–68, XXIII, doc. 29](https://history.state.gov/historicaldocuments/frus1964-68v23/d29) (editorial note: CIA telegram 04697, Oct. 6). [[w.sen-church-alleged-assassination-plots]], 18 (the cable, in a note). Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: CIA cable, Director to Leopoldville, Oct. 6, 1960 (cited by [[w.sen-church-alleged-assassination-plots]], 18). See [[cal.1960-09-17.congo-lumumba]]. Names: Bissell, Tweedy, Lumumba.'
     src:
       c: e3e43f7c
       rows:
-        - 'w.sen-church-alleged-assassination-plots 18: ?'
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v23/d29: 1, 2'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v23/d29: 3, 4, 2'
+        - 'w.sen-church-alleged-assassination-plots 18: 3'
     tags: [name:bissell-richard-m-jr, name:tweedy-bronson, name:lumumba-patrice, a:polity:zr]
   - id: cal.1960-10-06.elections-1960-kennedy
     when: Oct. 6
@@ -5260,14 +5279,14 @@ entries:
       rows:
         - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-cincinnati-ohio-democratic-dinner: 8, 9, 7'
         - 'w.communications-freedom-of-communications-part 510–16: 8, 9, 7'
-        - 'w.buchanan-greatest-comeback 8: ?'
         - 'w.cq-weekly-report Oct. 14, 1960, 1715: date'
-        - 'w.gellman-president-and-the-apprentice 552: ?'
         - 'w.beschloss-crisis-years 99, 101: 8, 9, 7'
         - 'w.beschloss-crisis-years 99: 6'
         - 'via w.gellman-president-and-the-apprentice 552 n.35a: 8, 9'
         - 'via w.gellman-president-and-the-apprentice 552 n.35b: 8, 9'
         - 'w.schoultz-that-infernal-little-cuban 138: 9'
+        - 'w.buchanan-greatest-comeback 8: 9'
+        - 'w.gellman-president-and-the-apprentice 552: 9'
     tags: [name:kennedy-john-f, name:castro-fidel, name:batista-y-zaldivar-fulgencio, name:smith-earl-e-t, name:gardner-arthur, state:oh, city:cincinnati, a:place:cincinnati, a:polity:cu]
     time_band: evening
     time_range:
@@ -6752,9 +6771,9 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu IV, Oct. 7, 1960, and note 121: 1, 2'
         - 'w.zhou-enlai-nianpu-1949 II, 356, Oct. 7, 1960: 1'
-        - 'w.zhu-de-nianpu-xinbian III, 1784: ?'
-        - 'w.chen-yun-nianpu-xiuding III, 45: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 64: 2'
+        - 'w.zhu-de-nianpu-xinbian III, 1784: 2'
+        - 'w.chen-yun-nianpu-xiuding III, 45: 2'
     tags: [polity:prc, name:mao-zedong, name:khrushchev-nikita-s, name:lin-biao, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:chen-yun, name:li-fuchun, name:chen-boda, vis:only:prc, a:polity:prc]
     variants:
       - unit: '1'
@@ -10095,9 +10114,9 @@ entries:
         - 'w.zedong-mao-zedong-nianpu IV, Oct. 9, 1960: 1, 2'
         - 'w.zhou-enlai-nianpu-1949 II, 356, Oct. 9, 1960: 1'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 494–95: 2'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1586: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1784: ?'
-        - 'w.chen-yun-nianpu-xiuding III, 45: ?'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1586: 2'
+        - 'w.zhu-de-nianpu-xinbian III, 1784: 2'
+        - 'w.chen-yun-nianpu-xiuding III, 45: 2'
     tags: [polity:prc, name:mao-zedong, name:deng-xiaoping, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:chen-yun, name:lin-biao, name:li-fuchun, name:chen-boda, vis:only:prc, a:place:moscow]
     time_range:
       - 1960-10-09T04:00Z
@@ -10740,7 +10759,7 @@ entries:
     place: moscow
     thread: china-moscow-1960
     also: [soviet-union, comecon]
-    c: 'Moscow 莫斯科, the Kremlin 克里姆林宫.{6} The drafting committee''s seventh session: Ghosh 高士 (India), the Indonesian, the Bulgarian. Suslov 苏斯洛夫 asks whether second speeches are needed;{7} Matern, the Mongolians and the Poles against, Kapo insisting;{9} Deng Xiaoping 邓小平: China asked to speak again, but will hand it in writing if the others so decide;{10} no vote.{11} Suslov rules that views may be given in writing.{5} The general debate to end next day, the secretariat to meet at 3.{4} Kang Sheng 康生 attends.{2}'
+    c: 'Moscow 莫斯科, the Kremlin 克里姆林宫.{6} The drafting committee''s seventh session: Ghosh 高士 (India), the Indonesian, the Bulgarian.{12} Suslov 苏斯洛夫 asks whether second speeches are needed;{13} Matern, the Mongolians and the Poles against, Kapo insisting;{9} Deng Xiaoping 邓小平: China asked to speak again, but will hand it in writing if the others so decide;{10} no vote.{11} Suslov rules that views may be given in writing.{5} The general debate to end next day, the secretariat to meet at 3.{4} Kang Sheng 康生 attends.{2}'
     cut_from:
       '3': '1'
       '4': '1'
@@ -10750,14 +10769,16 @@ entries:
       '9': '8'
       '10': '8'
       '11': '8'
+      '12': '7'
+      '13': '7'
     n: '[[w.yang-shangkun-riji]], I, 566–67 (Oct. 10, 1960); [[w.deng-xiaoping-nianpu-1904]], III, 1586 (Oct. 10, 1960; morning; Deng''s written statement at the seventh session, twelve questions: the epoch; war, peace and peaceful coexistence; imperialism a paper tiger; people''s and national liberation wars; "a world without arms and war"; unity; the two parties'' differences; "going it alone" and "national communism"; great-power chauvinism; responsibility; the Soviet Union at the head and the CPSU the center; revisionism and dogmatism); [[w.peng-zhen-nianpu-1902]], IV, 64 (Oct. 10, 1960, morning; Peng Zhen at the seventh session; the Indian, Indonesian and Bulgarian delegates; on a second speech no agreement; Deng: the Chinese need to state their view again but will hand it in writing if the others wish; Suslov: views in writing, the secretariat to meet that day and the next); [[w.kang-sheng-nianpu]], 283. The words: 上午9时起床 (I, 566). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Ghosh, Suslov, Deng Xiaoping, Hysni Kapo, Kang Sheng.'
     src:
       c: 550c4d1c
       rows:
-        - 'w.yang-shangkun-riji I, 566–67: 6, 7, 9, 10, 11, 4'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1586: ?'
+        - 'w.yang-shangkun-riji I, 566–67: 6, 12, 13, 9, 10, 11, 4'
         - 'w.kang-sheng-nianpu 283: 5, 2'
-        - 'w.peng-zhen-nianpu-1902 IV, 64: 7, 10, 5'
+        - 'w.peng-zhen-nianpu-1902 IV, 64: 12, 13, 10, 5'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1586: 12, 10'
     tags: [polity:prc, name:deng-xiaoping, name:suslov-mikhail-a, vis:only:prc+ussr, name:ghosh, name:hysni-kapo, a:place:moscow, a:polity:in, a:polity:prc, name:kang-sheng]
     time_range:
       - 1960-10-10T03:00Z
@@ -10808,14 +10829,17 @@ entries:
     when: Oct. 10
     date: '1960-10-10'
     thread: china-economy
-    c: 'The national conference of finance and trade secretaries 全国财贸书记会议, its minutes on doing the autumn and winter grain work firmly 《关于坚决做好秋冬粮食工作的讨论纪要》: from July 1 to the end of September the state bought 29.5 billion jin of grain, 11.7 billion less than a year before, and sold 24 billion, 1.2 billion more, where the plan called for 4 billion less; stocks 33.6 billion jin, 16.7 billion below last September''s.{1} The minutes'' ten points: reap the autumn crop clean, with the "small autumn harvest"; the five-point policy; a low grain ration, stocks being thin after two years of disaster; melon-and-vegetable substitutes; the mess halls to carry them out by monthly plans; grain managed at the basic accounting unit; half work, half rest this winter; the state''s procurement met and sales pressed down; grain first in transport, the cities to hold one to three months'' stock through winter and spring; the secretaries to lead in person.{2} The conference also discusses non-staple food in the big and middle cities.{3}'
+    c: 'The national conference of finance and trade secretaries 全国财贸书记会议, its minutes on doing the autumn and winter grain work firmly 《关于坚决做好秋冬粮食工作的讨论纪要》: from July 1 to the end of September the state bought 29.5 billion jin of grain, 11.7 billion less than a year before, and sold 24 billion, 1.2 billion more, where the plan called for 4 billion less;{4} stocks 33.6 billion jin, 16.7 billion below last September''s.{5} The minutes'' ten points: reap the autumn crop clean, with the "small autumn harvest"; the five-point policy; a low grain ration, stocks being thin after two years of disaster; melon-and-vegetable substitutes; the mess halls to carry them out by monthly plans; grain managed at the basic accounting unit; half work, half rest this winter; the state''s procurement met and sales pressed down; grain first in transport, the cities to hold one to three months'' stock through winter and spring; the secretaries to lead in person.{2} The conference also discusses non-staple food in the big and middle cities.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: '[[w.jianguo-yilai-zhongyao-wenxian]], XIII, 644–48 (printed with the Center''s comment of Oct. 16, 1960; printed from the Center''s document); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 285–88 (the minutes, 《全国财贸书记会议关于坚决做好秋冬粮食工作的讨论纪要》, Oct. 10, 1960, printed with the Center''s forwarding of Oct. 16; printed from the Central Archives'' holdings); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 285–88; [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 426 (the Finance and Trade Office''s report of Oct. 22, 1960). Made public: 1996.'
     src:
       c: 3c194855
       rows:
-        - 'w.jianguo-yilai-zhongyao-wenxian XIII, 644–48: ?'
         - 'w.zhonggong-zhongyang-wenjian-xuanji XXXV, 285–88: 2'
         - 'w.zhonggong-zhongyang-wenjian-xuanji XXXV, 426: 3'
+        - 'w.jianguo-yilai-zhongyao-wenxian XIII, 644–48: 4'
     tags: [polity:prc, vis:only:prc]
   - id: cal.1960-10-10.latin-america
     when: Oct. 10
@@ -11116,9 +11140,9 @@ entries:
       c: 55902ff6
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v16/d425: 3, 4'
-        - 'w.dommen-conflict-in-laos-1964 156: ?'
         - 'w.dommen-conflict-in-laos-1964 156–57: 2'
         - 'w.keesings-contemporary-archives 17719: 3'
+        - 'w.dommen-conflict-in-laos-1964 156: 3'
     tags: [name:souvanna-phouma, name:brown-winthrop-g, name:ouane-rattikone, name:quinim-pholsena, name:nouhak-phoumsavanh, name:phoumi-vongvichit, name:singkapo, name:savang-vatthana, a:polity:pathet-lao, a:place:sam-neua, a:place:washington]
     variants:
       - field: date
@@ -11654,13 +11678,16 @@ entries:
     date: '1960-10-11'
     place: leopoldville
     thread: congo-lumumba
-    c: 'Devlin to headquarters: the UN Secretary-General''s special representative says arrest by Congolese authorities is "just a trick to assassinate Lumumba." The station "has consistently urged [Congolese] leaders arrest Lumumba in belief Lumumba will continue be threat to stability Congo until removed from scene."{1} Dayal, by the report, has four times refused to let Congolese authorities serve a warrant on Lumumba. Bomboko told the Embassy that Mobutu is ready to attack the U.N. guards if need be to take him; the Embassy and Station, fearing the attack would fail and endanger the moderate leaders, are trying to prevent it.{2}'
+    c: 'Devlin to headquarters: the UN Secretary-General''s special representative says arrest by Congolese authorities is "just a trick to assassinate Lumumba."{3} The station "has consistently urged [Congolese] leaders arrest Lumumba in belief Lumumba will continue be threat to stability Congo until removed from scene."{4} Dayal, by the report, has four times refused to let Congolese authorities serve a warrant on Lumumba. Bomboko told the Embassy that Mobutu is ready to attack the U.N. guards if need be to take him; the Embassy and Station, fearing the attack would fail and endanger the moderate leaders, are trying to prevent it.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[FRUS 1964–68, XXIII, doc. 31](https://history.state.gov/historicaldocuments/frus1964-68v23/d31) (editorial note: Léopoldville telegram 0107, Oct. 11). [[w.sen-church-alleged-assassination-plots]], 42 (the cable, in a note). Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: CIA cable, Leopoldville to Director, Oct. 11, 1960 (cited by [[w.sen-church-alleged-assassination-plots]], 42). See [[cal.1960-09-20.congo-lumumba]]. Names: Devlin, Lumumba, Dayal, Bomboko, Mobutu, Hammarskjöld.'
     src:
       c: 6eb94ebb
       rows:
-        - 'w.sen-church-alleged-assassination-plots 42: ?'
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v23/d31: 1, 2'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v23/d31: 3, 4, 2'
+        - 'w.sen-church-alleged-assassination-plots 42: 3'
     tags: [name:devlin-lawrence-r, name:lumumba-patrice, name:dayal-rajeshwar, name:bomboko-justin-marie, name:mobutu-joseph-d, a:polity:zr, name:hammarskjold-dag]
   - id: cal.1960-10-11.soviet-union-leadership
     when: Oct. 11
@@ -12200,10 +12227,10 @@ entries:
       c: '59306167'
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v16/d425: 2'
-        - 'w.guan-vietnamese-communists-relations-with 165–66: ?'
         - 'w.dommen-conflict-in-laos-1964 159–60: ?'
         - 'w.toye-laos 152: 2'
         - 'w.dommen-conflict-in-laos-1964 159–60: 4'
+        - 'w.guan-vietnamese-communists-relations-with 165–66: 2'
     tags: [polity:us, polity:la, name:parsons-j-graham, name:souvanna-phouma, name:phoumi-nosavan, name:brown-winthrop-g, name:irwin-john-n-ii, name:riley-herbert-d, a:polity:pathet-lao, a:place:luang-prabang, i:polity:la]
     time_range:
       - 1960-10-11T12:00Z
@@ -12717,11 +12744,11 @@ entries:
       c: e0a2cc38
       rows:
         - 'w.kallina-kennedy-v-nixon 133–34: 1'
-        - 'w.white-making-of-the-president 295: ?'
         - 'w.cq-weekly-report Nov. 4, 1960, 1832: 3, 4, date'
-        - 'w.gellman-campaign-of-the-century 210: all'
+        - 'w.gellman-campaign-of-the-century 210: 1, 3, 4'
         - 'via x.1960-10-12.washington-post-oct-12: 1'
         - 'via x.1960-10-12.dallas-morning-news-oct-12: 1'
+        - 'w.white-making-of-the-president 295: 1, 4'
     tags: [name:kennedy-john-f, name:nixon-richard-m]
   - id: cal.1960-10-12.elections-1960-3
     when: Oct. 12
@@ -12872,17 +12899,20 @@ entries:
     thread: china-twelve-articles
     follows:
       - cal.1960-10-12.china-leadership-3
-    c: 'The Center issues its directive with the Hubei 湖北 report on Mianyang 沔阳 county and the Fujian 福建 report on Minhou 闽侯 county: the "communist wind" of "levelling and transfers" 一平二调 to be corrected; three-level ownership, the production team the base; enough labor kept on the farms, mechanization coming only place by place; the policies to reach the masses directly.{1} Each committee is to send able work teams first to a few of its worst communes on the Tonghaikou and Chengmen pattern and report its plan quickly; at Chengmen 2,000-odd laborers, 45 percent of the farm force before, went back to the fields.{2} The Center says the "communist wind" has not been cleared in many places since the winter of 1958, though Mao and the Center have ordered it corrected again and again; at Chengmen 城门 the first-line farm labor had fallen in two years from over 7,700 to 5,100.{3}'
+    c: 'The Center issues its directive with the Hubei 湖北 report on Mianyang 沔阳 county and the Fujian 福建 report on Minhou 闽侯 county: the "communist wind" of "levelling and transfers" 一平二调 to be corrected;{4} three-level ownership, the production team the base; enough labor kept on the farms, mechanization coming only place by place; the policies to reach the masses directly.{5} Each committee is to send able work teams first to a few of its worst communes on the Tonghaikou and Chengmen pattern and report its plan quickly; at Chengmen 2,000-odd laborers, 45 percent of the farm force before, went back to the fields.{2} The Center says the "communist wind" has not been cleared in many places since the winter of 1958, though Mao and the Center have ordered it corrected again and again; at Chengmen 城门 the first-line farm labor had fallen in two years from over 7,700 to 5,100.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: '[[w.jianguo-yilai-mao-zedong]], XV, 355 (Oct. 12, 1960; the directive, quoted and dated by the Wengao''s note, 355 n.4, after Mao''s 毛泽东 reading); [[w.jianguo-yilai-zhongyao-wenxian]], XIII, 639–42 (the directive in full, Oct. 12, 1960: the two papers "excellent", to be studied by every committee from province to commune and by all cadres sent down; the Hubei paper is Wang Yanchun''s 王延春 on the trial at Mianyang 沔阳, the Fujian one the Minhou 闽侯 first secretary Chang Dengbang''s 常登榜 on Chengmen 城门 commune, n.1; printed from the Center''s document); [[w.nongye-jitihua-zhongyao-wenjian]], 362–63 (the Center''s directive of Oct. 12, 1960); [[w.nongye-jitihua-zhongyao-wenjian]], 362–63; [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 269–71 (《中共中央关于转发湖北省委、福建省委两个文件的指示》, Oct. 12, 1960; printed from the Central Archives'' holdings); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 269–70. Made public: 1996 ([[w.jianguo-yilai-zhongyao-wenxian]], XIII, 639–42). To check: Secretariat, draft directive forwarding the Hubei and Fujian Party committees'' two documents, issued by the Center Oct. 12, 1960 (cited by [[w.jianguo-yilai-mao-zedong]], XV, 355 n.4). See [[cal.1960-10-12.china-leadership-3]]. Check: the directive''s number. Names: Mao Zedong.'
     src:
       c: fe3199b2
       rows:
-        - 'w.jianguo-yilai-mao-zedong XV, 355: 1'
-        - 'via w.jianguo-yilai-mao-zedong XV, 355 n.4: 1'
-        - 'w.jianguo-yilai-zhongyao-wenxian XIII, 639–42: 1'
+        - 'w.jianguo-yilai-mao-zedong XV, 355: 4, 5'
+        - 'via w.jianguo-yilai-mao-zedong XV, 355 n.4: 4, 5'
+        - 'w.jianguo-yilai-zhongyao-wenxian XIII, 639–42: 4, 5'
         - 'w.nongye-jitihua-zhongyao-wenjian 362–63: 2'
-        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXV, 269–71: ?'
         - 'w.zhonggong-zhongyang-wenjian-xuanji XXXV, 269–70: 3'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXV, 269–71: 4'
     tags: [polity:prc, vis:only:prc, name:mao-zedong, a:place:hubei, a:place:mianyang, a:place:fujian, a:place:tonghaikou]
   - id: cal.1960-10-12.china-leadership-5
     when: Oct. 12
@@ -13995,15 +14025,15 @@ entries:
         - 'w.nixon-six-crises 350: 2'
         - 'w.sorensen-kennedy 215: 1, 2'
         - 'w.cq-weekly-report Oct. 21, 1960, 1747: 1, 4, 5'
-        - 'w.gellman-campaign-of-the-century 237: ?'
-        - 'via w.gellman-campaign-of-the-century 237 n.28a: A, B, C'
-        - 'via w.gellman-campaign-of-the-century 237 n.28b: A, B, C'
-        - 'via w.gellman-campaign-of-the-century 237 n.28c: A, B, C'
-        - 'via w.gellman-campaign-of-the-century 237 n.28d: A, B, C'
         - 'via x.1960-10-15.wp-oct-15-17-1960: 1, 2'
         - 'via x.1960-10-14.nyt-oct-14-15-17-1960: 1, 2'
         - 'via x.1960-10-31.time-oct-31-1960: 1, 2'
         - 'via x.undated.lawrence-six-presidents-too-many-wars-230: 1, 2'
+        - 'via w.gellman-campaign-of-the-century 237 n.28a: 1, 2, 4'
+        - 'via w.gellman-campaign-of-the-century 237 n.28b: 1, 2, 4'
+        - 'via w.gellman-campaign-of-the-century 237 n.28c: 1, 2, 4'
+        - 'via w.gellman-campaign-of-the-century 237 n.28d: 1, 2, 4'
+        - 'w.gellman-campaign-of-the-century 237: 1, 2, 4'
     tags: [name:lodge-henry-cabot, name:potter-i-lee, a:place:north-carolina, a:place:harlem, a:place:virginia]
   - id: cal.1960-10-13.laos-2
     when: Oct. 13
@@ -14181,17 +14211,19 @@ entries:
     also: [soviet-union]
     follows:
       - cal.1960-10-13.china-leadership-7
-    c: 'Moscow 莫斯科. The drafting committee''s secretariat, an hour late: the dispute goes on, "two armies face to face";{2} the two sides evenly matched, and things better than the day before; the Soviet side in disorder and on the defensive; the firm firmer still, and the day before''s wildest against China (the Germans, Italians, Cubans and others) more restrained;{4} so Kang Sheng 康生 and Hu Qiaomu 胡乔木 report it.{3}'
+    c: 'Moscow 莫斯科.{5} The drafting committee''s secretariat, an hour late: the dispute goes on, "two armies face to face";{6} the two sides evenly matched, and things better than the day before; the Soviet side in disorder and on the defensive; the firm firmer still, and the day before''s wildest against China (the Germans, Italians, Cubans and others) more restrained;{4} so Kang Sheng 康生 and Hu Qiaomu 胡乔木 report it.{3}'
     cut_from:
       '2': '1'
       '3': '1'
+      '5': '2'
+      '6': '2'
     n: '[[w.yang-shangkun-riji]], I, 569–70 (Oct. 13, 1960); [[w.kang-sheng-nianpu]], 283 (Kang reports the day''s session); [[w.kang-sheng-nianpu]], 283–84. The words: 推迟秘书处会1个钟头 (I, 569). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Kang Sheng, Hu Qiaomu.'
     src:
       c: d1373179
       rows:
-        - 'w.yang-shangkun-riji I, 569–70: 2, 3'
-        - 'w.kang-sheng-nianpu 283: ?'
+        - 'w.yang-shangkun-riji I, 569–70: 5, 6, 3'
         - 'w.kang-sheng-nianpu 283–84: 4'
+        - 'w.kang-sheng-nianpu 283: 6, 3'
     tags: [polity:prc, name:kang-sheng, vis:only:prc+ussr, name:hu-qiaomu, a:place:moscow, a:polity:prc]
   - id: cal.1960-10-13.china-leadership-7
     when: Oct. 13
@@ -14263,7 +14295,7 @@ entries:
       c: c9f1f17c
       rows:
         - 'w.yang-shangkun-riji I, 570: 1, 2'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1587: ?'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1587: 2'
     tags: [polity:prc, vis:only:prc+al, name:hysni-kapo, a:place:moscow]
     time_zone: Europe/Moscow
     variants:
@@ -15000,7 +15032,7 @@ entries:
     follows:
       - cal.1960-10-13.elections-1960-debates-2
     part_of: cal.1960-10-13.elections-1960
-    c: 'Third debate, health care and temper. Kennedy proposes care for the aged under Social Security at under three cents a day a person;{6} Nixon: the people pay it in the paycheck.{7} Kennedy, asked of Truman''s "hell," quips that nothing he says will change the manner of speaking of a man of seventy-six;{3} "Perhaps Mrs. Truman can, but I don''t think I can."{8} Nixon preaches, against Truman''s profanity, that a President or former President must not lose his temper in public, children hearing the candidates, and that Eisenhower has restored dignity, decency and good language to the office.{9} Von Fremd''s question rests on Morton''s declaration earlier in the week that Kennedy owed Nixon and the party a public apology.{5}'
+    c: 'Third debate, health care and temper.{10} Kennedy proposes care for the aged under Social Security at under three cents a day a person;{11} Nixon: the people pay it in the paycheck.{7} Kennedy, asked of Truman''s "hell," quips that nothing he says will change the manner of speaking of a man of seventy-six;{3} "Perhaps Mrs. Truman can, but I don''t think I can."{8} Nixon preaches, against Truman''s profanity, that a President or former President must not lose his temper in public, children hearing the candidates, and that Eisenhower has restored dignity, decency and good language to the office.{9} Von Fremd''s question rests on Morton''s declaration earlier in the week that Kennedy owed Nixon and the party a public apology.{5}'
     cut_from:
       '2': '1'
       '3': '1'
@@ -15009,15 +15041,17 @@ entries:
       '7': '2'
       '8': '4'
       '9': '4'
+      '10': '6'
+      '11': '6'
     n: '[[w.ambrose-nixon-1987]], 582, 586 (the quip); [[w.cq-weekly-report]], Oct. 21, 1960, 1755. [[w.black-richard-m-nixon]], 411 (the third debate). The order: after [[cal.1960-10-13.elections-1960-debates-2]], [[w.ambrose-nixon-1987]], 582 ("Later in the debate"; then domestic policy). To check: Kraus, ed., *The Great Debates*, 396–403 (cited by [[w.ambrose-nixon-1987]], 582 n.85–86); [[w.great-debates]], 390–410; JFKRN, 204–22; *Newsweek*, Oct. 24, 1960, 39, 80–83; Friel, "Influence of Television," 263–64; [[w.nixon-six-crises]], 346–47; memo, Sept. 12, 1961, PPS257, Nixon Library; Lungren and Lungren, *Healing Richard Nixon*, 65–67 (cited by [[w.gellman-campaign-of-the-century]], 212 n.89); [[w.freedom-of-communications-part]], 204–22 (cited by [[w.gellman-campaign-of-the-century]], 212 n.89). Names: Kennedy, Nixon, Truman, Eisenhower, Drummond, DiSalle, Powell, von Fremd, Morton.'
     src:
       c: 8fe1fab6
       rows:
-        - 'w.ambrose-nixon-1987 582, 586: B, C, F'
         - 'w.cq-weekly-report Oct. 21, 1960, 1755: 3, 5'
-        - 'w.black-richard-m-nixon 411: ?'
         - 'via x.1960-10-24.newsweek-oct-24: 3, 8'
-        - 'via x.1962.kraus-the-great-debates: 6, 7, 9, 3, 8'
+        - 'via x.1962.kraus-the-great-debates: 10, 11, 7, 9, 3, 8'
+        - 'w.ambrose-nixon-1987 582, 586: 11, 7, 9'
+        - 'w.black-richard-m-nixon 411: 10'
     tags: [name:kennedy-john-f, name:nixon-richard-m, name:truman-harry-s, name:eisenhower-dwight-d, ok:fields-place, name:charles-von-fremd, name:morton-thruston-b, name:drummond-roscoe, name:disalle-michael-v, name:powell-adam-clayton-jr]
   - id: cal.1960-10-13.elections-1960-debates-19
     when: Oct. 13
@@ -15542,10 +15576,10 @@ entries:
         - 'w.moyar-triumph-forsaken 108: 1, 4'
         - 'via w.moyar-triumph-forsaken 108 n.59a: 1, 4'
         - 'via w.moyar-triumph-forsaken 108 n.59b: 1, 4'
-        - 'w.mann-grand-delusion 219: ?'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v01/d202: 1'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v01/d205: 1, 2, 3'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v01/d203: 1, 4'
+        - 'w.mann-grand-delusion 219: 1, 4'
     tags: [name:durbrow-elbridge, name:ngo-dinh-diem, name:ngo-dinh-nhu, name:tran-kim-tuyen, place:saigon]
     time_range:
       - 1960-10-14T01:00Z
@@ -15588,10 +15622,10 @@ entries:
         - 'https://www.presidency.ucsb.edu/documents/partial-transcript-speech-the-vice-president-world-newspaper-forum-beverly-hilton-hotel: 1, 2'
         - 'w.nixon-six-crises 346: 1, 2'
         - 'via w.nixon-six-crises 346 n.text: 2'
-        - 'w.cq-weekly-report Sept. 23, 1960, ii: ?'
         - 'w.cq-weekly-report Sept. 30, 1960, ii: date'
         - 'w.cq-weekly-report Oct. 7, 1960, ii: 1'
         - 'w.cq-weekly-report Oct. 21, 1960, 1747: date'
+        - 'w.cq-weekly-report Sept. 23, 1960, ii: 1'
     tags: [name:nixon-richard-m, a:place:los-angeles]
   - id: cal.1960-10-14.cuba-2
     when: Oct. 14
@@ -18271,8 +18305,8 @@ entries:
         - 'w.zedong-mao-zedong-nianpu IV, Oct. 15, 1960: 1, 2, 3'
         - 'w.zhou-enlai-nianpu-1949 II, 358, Oct. 15, 1960: 1'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 494–95: 2'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1587: ?'
-        - 'w.chen-yun-nianpu-xiuding III, 46: ?'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1587: 2, 3'
+        - 'w.chen-yun-nianpu-xiuding III, 46: 2'
     tags: [polity:prc, name:mao-zedong, name:deng-xiaoping, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:chen-yun, name:li-fuchun, name:chen-boda, vis:only:prc, a:place:moscow]
     time_zone: Asia/Shanghai
   - id: cal.1960-10-15.china-leadership-3
@@ -19041,19 +19075,24 @@ entries:
     place: hartford
     thread: elections-1960-nixon
     also: [republican-party]
-    c: Hartford, Sunday, by Nixon's account. Nixon with Lodge, Hall, Finch and others on the last three weeks.{1} Eisenhower to speak at Minneapolis–St. Paul, Oct. 18, and Philadelphia, Oct. 28, to campaign with Nixon and Lodge in New York, Nov. 2, and in Cleveland and Pittsburgh, Nov. 4. Lodge to keep to the industrial North and East; a whistle-stop train through Pennsylvania, Ohio, Indiana, Michigan and Illinois.{2} Nixon and Lodge alone on Lodge's Harlem pledge.{3} Nixon had called Lodge to the meeting on Oct. 14; in statements afterward Nixon would not commit himself to appointing a Negro, saying he would choose the "best men".{4} Lodge then says civil rights was not raised; Nixon contradicts him, telling reporters they discussed it.{5}
+    c: Hartford, Sunday, by Nixon's account.{6} Nixon with Lodge, Hall, Finch and others on the last three weeks.{7} Eisenhower to speak at Minneapolis–St. Paul, Oct. 18, and Philadelphia, Oct. 28, to campaign with Nixon and Lodge in New York, Nov. 2, and in Cleveland and Pittsburgh, Nov. 4. Lodge to keep to the industrial North and East; a whistle-stop train through Pennsylvania, Ohio, Indiana, Michigan and Illinois.{2} Nixon and Lodge alone on Lodge's Harlem pledge.{3} Nixon had called Lodge to the meeting on Oct. 14;{8} in statements afterward Nixon would not commit himself to appointing a Negro, saying he would choose the "best men".{9} Lodge then says civil rights was not raised; Nixon contradicts him, telling reporters they discussed it.{5}
+    cut_from:
+      '6': '1'
+      '7': '1'
+      '8': '4'
+      '9': '4'
     n: '[[w.nixon-six-crises]], 349–51; [[w.white-making-of-the-president]], 296–98 (the Statler, Hartford; Lodge disciplined over Harlem; the fifty-state pledge kept; religion: Flemming and Seaton for a statement, Nixon refusing); [[w.gellman-campaign-of-the-century]], 237 (the session, Nixon''s talk alone with Lodge, and the two accounts of it); [[w.cq-weekly-report]], Oct. 21, 1960, 1747. See [[cal.1960-10-12.elections-1960]]. Names: Nixon, Lodge, Hall, Finch, Eisenhower.'
     src:
       c: ec0f8c02
       rows:
-        - 'w.nixon-six-crises 349–51: 1, 2, 3'
-        - 'w.white-making-of-the-president 296–98: 1, 3'
-        - 'w.cq-weekly-report Oct. 21, 1960, 1747: 3, 4'
+        - 'w.nixon-six-crises 349–51: 6, 7, 2, 3'
+        - 'w.white-making-of-the-president 296–98: 6, 7, 3'
+        - 'w.cq-weekly-report Oct. 21, 1960, 1747: 3, 8, 9'
         - 'w.gellman-campaign-of-the-century 237: 5'
-        - 'via w.gellman-campaign-of-the-century 237 n.28a: B, F, G, I, J'
-        - 'via w.gellman-campaign-of-the-century 237 n.28b: B, F, G, I, J'
-        - 'via w.gellman-campaign-of-the-century 237 n.28c: B, F, G, I, J'
-        - 'via w.gellman-campaign-of-the-century 237 n.28d: B, F, G, I, J'
+        - 'via w.gellman-campaign-of-the-century 237 n.28a: 7, 3, 8, 5'
+        - 'via w.gellman-campaign-of-the-century 237 n.28b: 7, 3, 8, 5'
+        - 'via w.gellman-campaign-of-the-century 237 n.28c: 7, 3, 8, 5'
+        - 'via w.gellman-campaign-of-the-century 237 n.28d: 7, 3, 8, 5'
     tags: [name:nixon-richard-m, name:lodge-henry-cabot, name:hall-leonard-w, name:finch-robert-h, name:eisenhower-dwight-d, a:place:hartford, a:place:minneapolis, a:place:st-paul, a:place:philadelphia, a:place:new-york-city, a:place:pittsburgh, a:place:pennsylvania, a:place:ohio, a:place:indiana, a:place:michigan, a:place:illinois, a:place:harlem, a:place:cleveland]
     time_range:
       - 1960-10-16T13:00Z
@@ -19278,15 +19317,18 @@ entries:
     date: '1960-10-16'
     thread: china-economy
     also: [china-agriculture]
-    c: 'The Center 中共中央 forwards and agrees with the minutes of the national finance and trade secretaries'' conference on doing the autumn and winter grain work firmly 《关于坚决做好秋冬粮食工作的讨论纪要》: grain sales in many provinces not yet cut;{1} the villages to finish procurement with the people''s living arranged, and unreasonable sales to be cut.{2} The Center says the minutes are very important: the cities, besides lowering the ration, must stop every leak; every region is to carry out the five-point policy (low standard, melon-and-vegetable substitutes, mess halls run well, grain managed, labor with rest), and every committee is to put it first.{3}'
+    c: 'The Center 中共中央 forwards and agrees with the minutes of the national finance and trade secretaries'' conference on doing the autumn and winter grain work firmly 《关于坚决做好秋冬粮食工作的讨论纪要》: grain sales in many provinces not yet cut;{1} the villages to finish procurement with the people''s living arranged, and unreasonable sales to be cut.{2} The Center says the minutes are very important: the cities, besides lowering the ration, must stop every leak;{4} every region is to carry out the five-point policy (low standard, melon-and-vegetable substitutes, mess halls run well, grain managed, labor with rest), and every committee is to put it first.{5}'
+    cut_from:
+      '4': '3'
+      '5': '3'
     n: '[[w.jianguo-yilai-zhongyao-wenxian]], XIII, 643–48 (the comment, 643–44; the minutes of Oct. 10, 644–48; printed from the Center''s document); [[w.yang-jisheng-mubei]], II, 1172 (the book''s chronology, under Nov. 16, 1960); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 284–85 (《中共中央批转全国财贸书记会议关于坚决做好秋冬粮食工作的讨论纪要》, Oct. 16, 1960; printed from the Central Archives'' holdings); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 284–85; [[w.lin-yunhui-wutuobang-yundong]], 604 n.176 (the Center forwards the finance and trade secretaries'' minutes, Oct. 16: "low standards, melon-and-vegetable substitutes"). Made public: 1996. See [[cal.1960-10-10.china-leadership-7]].'
     src:
       c: 75f0662d
       rows:
         - 'w.jianguo-yilai-zhongyao-wenxian XIII, 643–48: 1, 2'
         - 'w.yang-jisheng-mubei II, 1172: 1, 2'
-        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXV, 284–85: 3'
-        - 'w.lin-yunhui-wutuobang-yundong 604 n.176: ?'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXV, 284–85: 4, 5'
+        - 'w.lin-yunhui-wutuobang-yundong 604 n.176: 1, 5'
     tags: [polity:prc, vis:only:prc]
     aliases: [cal.1960-11-16.china-leadership-9]
     variants:
@@ -19670,14 +19712,17 @@ entries:
     place: leopoldville
     thread: congo
     also: [congo-lumumba, intelligence]
-    c: Devlin, the CIA's chief of station at Leopoldville, cables for "soonest high powered foreign make rifle with telescopic scope and silencer. Hunting good here when light's right." The poison sent him he throws into the Congo River.{1} He thinks an early senior case officer for the operation an excellent idea, though he can give it only limited time. An assault on the house he doubts, with its strong guard; a commando group is possible if Lumumba goes into town, which he doubts he will try soon, with Mobutu's troops watching the house.{2}
+    c: Devlin, the CIA's chief of station at Leopoldville, cables for "soonest high powered foreign make rifle with telescopic scope and silencer. Hunting good here when light's right."{3} The poison sent him he throws into the Congo River.{4} He thinks an early senior case officer for the operation an excellent idea, though he can give it only limited time. An assault on the house he doubts, with its strong guard; a commando group is possible if Lumumba goes into town, which he doubts he will try soon, with Mobutu's troops watching the house.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[FRUS 1964–68, XXIII, doc. 33](https://history.state.gov/historicaldocuments/frus1964-68v23/d33) (Station telegram 0145, Oct. 17, received 2348Z; Secret; Rybat; eyes only Tweedy from the chief of station; Priority; Central Intelligence Agency Files, Job 79-00149A, DDO/IMS Files, Box 23, Folder 1; footnote 6 gives Tweedy''s testimony of 1975 on the rifle). [[w.fursenko-khrushchevs-cold-war]], 319; [[w.sen-church-alleged-assassination-plots]], 32 (Devlin''s cable of Oct. 17, answering Tweedy''s of Oct. 15: "If case officer sent, recommend HQS pouch soonest high powered foreign make rifle with telescopic scope and silencer," "hunting rifles now forbidden," would "keep rifle in office pending opening of hunting season"; the request depends on a case officer''s being sent; not the poison). Check: when and by whom the poison was thrown into the river: Scheider testified that he destroyed it and put it in the Congo River himself before leaving, Oct. 5; Devlin, that he did so alone, not until after Lumumba was imprisoned in early December ([[w.sen-church-alleged-assassination-plots]], 29–30 & n.1). Check: the station''s cable as FRUS prints it, ¶4, reads "telescopic sight" and "when lights right" ([FRUS 1964–68, XXIII, doc. 33](https://history.state.gov/historicaldocuments/frus1964-68v23/d33)); the line quotes the interim report. To check: [[w.kalb-congo-cables]], 133 (cited by [[w.fursenko-khrushchevs-cold-war]], 319 n.126); [[w.devlin-chief-of-station-congo]]. See [[cal.1960-09-26.congo-lumumba]]. Names: Devlin, Mobutu.'
     src:
       c: 65f9fa87
       rows:
-        - 'w.fursenko-khrushchevs-cold-war 319: 1'
-        - 'w.sen-church-alleged-assassination-plots 32: ?'
+        - 'w.fursenko-khrushchevs-cold-war 319: 3, 4'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v23/d33: 2'
+        - 'w.sen-church-alleged-assassination-plots 32: 3'
     gloss:
       title: Testimony
       text:
@@ -20664,9 +20709,9 @@ entries:
         - 'w.cq-weekly-report Oct. 21, 1960, 1750: 2'
         - 'w.cq-weekly-report Nov. 4, 1960, 1837: 1'
         - 'w.gellman-campaign-of-the-century 242: 3'
-        - 'via w.gellman-campaign-of-the-century 242 n.51a: A, C'
-        - 'via w.gellman-campaign-of-the-century 242 n.51b: A, C'
-        - 'via w.gellman-campaign-of-the-century 242 n.51c: A, C'
+        - 'via w.gellman-campaign-of-the-century 242 n.51a: 1, 3'
+        - 'via w.gellman-campaign-of-the-century 242 n.51b: 1, 3'
+        - 'via w.gellman-campaign-of-the-century 242 n.51c: 1, 3'
     tags: [name:eisenhower-dwight-d, a:place:minneapolis, a:place:st-paul, a:place:hartford, a:place:red-wing]
   - id: cal.1960-10-18.elections-1960-3
     when: Oct. 18
@@ -25047,7 +25092,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 360, Oct. 21, 1960: 2'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 494–95: 2'
         - 'w.deng-xiaoping-nianpu-1904 III, 1588: 2'
-        - 'w.zhu-de-nianpu-xinbian III, 1785: ?'
+        - 'w.zhu-de-nianpu-xinbian III, 1785: 2'
     tags: [polity:prc, name:mao-zedong, name:deng-xiaoping, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:chen-yi, name:li-fuchun, name:lu-dingyi, name:chen-boda, vis:only:prc, a:place:moscow]
     time_range:
       - 1960-10-21T11:00Z
@@ -29853,21 +29898,30 @@ entries:
     thread: elections-1960-kennedy
     follows:
       - cal.1960-10-24.elections-1960-kennedy-4
-    c: 'Moline, Ill., the New Fieldhouse. Kennedy with Kerner, Douglas and Iowa''s Democratic candidate for governor: "a contest between the comfortable and the concerned." Khrushchev''s power rests on the Communist system''s productivity; Nixon insists he will carry Illinois.{1} Kennedy campaigns at Davenport, Iowa, the same day.{2}'
+    c: 'Moline, Ill., the New Fieldhouse.{3} Kennedy with Kerner, Douglas and Iowa''s Democratic candidate for governor: "a contest between the comfortable and the concerned."{4} Khrushchev''s power rests on the Communist system''s productivity; Nixon insists he will carry Illinois.{5} Kennedy campaigns at Davenport, Iowa, the same day.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '1'
     n: 'Remarks of Senator John F. Kennedy, New Fieldhouse, Moline, IL, [APP](https://www.presidency.ucsb.edu/documents/remarks-senator-john-f-kennedy-new-fieldhouse-moline-il) (Oct. 24, 1960). [[w.communications-freedom-of-communications-part]], 737–41; [[w.cq-weekly-report]], Oct. 28, 1960, 1779. [[w.wicker-one-of-us]], 260 (Wicker dates the phrase to the eve of the election). The order: after [[cal.1960-10-24.elections-1960-kennedy-4]], the printed order alone ([[w.communications-freedom-of-communications-part]], 737). The hour: "tonight and ask your help" ([[w.communications-freedom-of-communications-part]], 741): the evening. Check: Wicker, 260, puts "a contest between the comfortable and the concerned" on election eve. Names: Kennedy, Kerner, Douglas, Nixon, Khrushchev.'
     src:
       c: 07d853e3
       rows:
-        - 'https://www.presidency.ucsb.edu/documents/remarks-senator-john-f-kennedy-new-fieldhouse-moline-il: 1'
-        - 'w.communications-freedom-of-communications-part 737–41: 1'
+        - 'https://www.presidency.ucsb.edu/documents/remarks-senator-john-f-kennedy-new-fieldhouse-moline-il: 3, 4, 5'
+        - 'w.communications-freedom-of-communications-part 737–41: 3, 4, 5'
         - 'w.cq-weekly-report Oct. 28, 1960, 1779: 2'
-        - 'w.wicker-one-of-us 260: ?'
+        - 'w.wicker-one-of-us 260: 4'
     tags: [name:kennedy-john-f, name:kerner-otto, name:douglas-paul-h, name:nixon-richard-m, name:khrushchev-nikita-s, state:il, a:place:moline, a:place:iowa, a:place:illinois, a:place:davenport]
     time_band: evening
     time_range:
       - 1960-10-25T00:00Z
       - 1960-10-25T03:00Z
     time_zone: America/Chicago
+    variants:
+      - unit: '4'
+        witness: w.wicker-one-of-us
+        reads: eve of the election, not Oct. 24
+        at: '260'
   - id: cal.1960-10-24.elections-1960-kennedy-6
     when: Oct. 24
     date: '1960-10-24'
@@ -29951,7 +30005,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 361: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 293: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 170: 1'
-        - 'w.chen-yi-nianpu 841: ?'
+        - 'w.chen-yi-nianpu 841: 1'
     tags: [polity:prc, polity:jp, name:zhou-enlai, name:chen-yi, name:takasaki-tatsunosuke, vis:only:prc+jp, a:polity:prc, a:polity:jp]
     time_range:
       - 1960-10-24T11:00Z
@@ -31826,8 +31880,8 @@ entries:
     src:
       c: 862882f6
       rows:
-        - 'w.sen-church-alleged-assassination-plots 18: ?'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v23/d35: 1, 2'
+        - 'w.sen-church-alleged-assassination-plots 18: 1'
     tags: [name:lumumba-patrice, a:place:leopoldville, name:mobutu-joseph-d]
   - id: cal.1960-10-26.elections-1960-kennedy
     when: Oct. 26
@@ -34532,8 +34586,8 @@ entries:
     src:
       c: 1f83a71f
       rows:
-        - 'w.jianguo-yilai-zhongyao-wenxian XIII, 655–59: ?'
         - 'w.zhonggong-zhongyang-wenjian-xuanji XXXV, 326–27: 2'
+        - 'w.jianguo-yilai-zhongyao-wenxian XIII, 655–59: 1'
     tags: [polity:prc, vis:only:prc]
   - id: cal.1960-10-28.japan
     when: By Oct. 28
@@ -37391,9 +37445,9 @@ entries:
       rows:
         - 'w.wofford-of-kennedys-and-kings 24: 2, 3'
         - 'w.gellman-campaign-of-the-century xviii, 220: 2'
-        - 'w.wicker-one-of-us 241: ?'
         - 'via w.gellman-campaign-of-the-century 220 n.12c: 2, 3'
         - 'via w.gellman-campaign-of-the-century 220 n.12h: 2, 3'
+        - 'w.wicker-one-of-us 241: 2'
     tags: [name:wofford-harris, a:place:washington]
   - id: cal.1960-10-29.china-economy
     when: By Oct. 29
@@ -38223,8 +38277,8 @@ entries:
         - 'https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=88: 4, 5, 2, 3'
         - 'w.jones-bay-of-pigs 28–29: 4, 5, 3'
         - 'via w.jones-bay-of-pigs 29 n.49a: 4, 5, 3'
-        - 'w.schlesinger-robert-kennedy-and-his 483: ?'
         - 'w.freedman-kennedys-wars 158: 5'
+        - 'w.schlesinger-robert-kennedy-and-his 483: 4, 5'
     tags: [name:maheu-robert-a, name:giancana-sam, name:rosselli-john, a:place:las-vegas, a:place:florida]
     short: the Las Vegas wiretap
   - id: cal.1960-10.cuba-bay-of-pigs
@@ -38821,20 +38875,22 @@ entries:
     thread: elections-1960-kennedy
     follows:
       - cal.1960-10-31.elections-1960-kennedy-6
-    c: 'Philadelphia, Convention Hall. Kennedy, the text prepared and the remarks as given: "There is one week left in this campaign"; "America is going to start moving again." Nixon "says this talk is irresponsible";{2} "I do not downgrade America."{3} Food rots in storage while a hungry world watches.{4} He asks for "your help... your hand and your heart in the week ahead", and warns that a nation content to stand still will find its gates open to "a lean and hungry enemy".{5} Kennedy pledges to combat unemployment, the sluggish economy, what Kennedy calls a missile gap, and the Communist government in Havana.{6}'
+    c: 'Philadelphia, Convention Hall.{7} Kennedy, the text prepared and the remarks as given: "There is one week left in this campaign"; "America is going to start moving again." Nixon "says this talk is irresponsible";{8} "I do not downgrade America."{3} Food rots in storage while a hungry world watches.{4} He asks for "your help... your hand and your heart in the week ahead", and warns that a nation content to stand still will find its gates open to "a lean and hungry enemy".{5} Kennedy pledges to combat unemployment, the sluggish economy, what Kennedy calls a missile gap, and the Communist government in Havana.{6}'
     cut_from:
       '2': '1'
       '3': '1'
       '4': '1'
+      '7': '2'
+      '8': '2'
     n: 'Speech by Senator John F. Kennedy, Convention Hall, Philadelphia, PA, [APP](https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-convention-hall-philadelphia-pa) (Oct. 31, 1960). [[w.communications-freedom-of-communications-part]], 835–40 (the text prepared for delivery, 835–38, and the remarks as given, 838–40); [[w.buchanan-greatest-comeback]], 9 (Kennedy''s slogan, "Let''s get this country moving again"); [[w.cq-weekly-report]], Nov. 4, 1960, 1835; [[w.hsca-final-report]], 24. The order: after [[cal.1960-10-31.elections-1960-kennedy-6]], the printed order alone ([[w.communications-freedom-of-communications-part]], 833–35). The hour: "Tonight I want to tell you" ([[w.communications-freedom-of-communications-part]], 836): the evening. Names: Kennedy, Nixon.'
     src:
       c: ae505823
       rows:
-        - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-convention-hall-philadelphia-pa: 2, 3, 4'
-        - 'w.communications-freedom-of-communications-part 835–40: ?'
+        - 'https://www.presidency.ucsb.edu/documents/speech-senator-john-f-kennedy-convention-hall-philadelphia-pa: 7, 8, 3, 4'
         - 'w.buchanan-greatest-comeback 9: ?'
         - 'w.cq-weekly-report Nov. 4, 1960, 1835: 3, 5'
         - 'w.hsca-final-report 24: 6'
+        - 'w.communications-freedom-of-communications-part 835–40: 8, 3, 4, 5, 6'
     tags: [name:kennedy-john-f, name:nixon-richard-m, state:pa, city:philadelphia, a:place:philadelphia, a:place:havana]
     time_band: evening
     time_range:
@@ -39059,15 +39115,23 @@ entries:
     at: after 1960-10-01
     place: peking
     thread: china-famine
-    c: Mao Zedong 毛澤東 receives his cousins Mao Zerong 毛澤榮 and Wen Dongxian 文東仙, with Wang Jifan 王季範. Mao Zerong tells him the mess halls grow worse, many eat rice bran and rotten cabbage, many have edema, and the cadres dare not report it; people will starve, and he must act. Wen tells him Xiangtan 湘潭, Xiangxiang 湘鄉 and Ningxiang 寧鄉 are all alike, and he can send people to see.{1} Mao, believing them, grants the halls many problems but blames bad men in them, not the halls.{2}
+    c: Mao Zedong 毛澤東 receives his cousins Mao Zerong 毛澤榮 and Wen Dongxian 文東仙, with Wang Jifan 王季範.{3} Mao Zerong tells him the mess halls grow worse, many eat rice bran and rotten cabbage, many have edema, and the cadres dare not report it; people will starve, and he must act. Wen tells him Xiangtan 湘潭, Xiangxiang 湘鄉 and Ningxiang 寧鄉 are all alike, and he can send people to see.{4} Mao, believing them, grants the halls many problems but blames bad men in them, not the halls.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.yang-jisheng-mubei]], II, 762 n.49 (Liu Bingxun''s account, to Wen Dongxian''s words; Mao''s view, after the note, the book''s own); [[w.lin-yunhui-wutuobang-yundong]], 627–28 n.7 (Mao Zerong and Wen Benxian come to Peking in the last days of September and wait three days, the eve of National Day; they go to Wang Jifan; Mao sees the three after a few days; ten problems; Mao: the ration is three liang for a child, a jin for an adult). Made public: 1997 (Liu Bingxun''s article, as [[w.yang-jisheng-mubei]], II, 762 n.49 cites it). Check: Lin Yunhui, 627–28, writes the cousin''s name Wen Benxian 文本仙, where the entry has Wen Dongxian 文東仙; he has the two arrive in the last days of September. To check: [[w.liu-mao-zedong-jueding-jiesan]] (cited by [[w.yang-jisheng-mubei]], II, 762 n.49). See [[cal.1960-09.china]]. Names: Mao Zedong, Wang Jifan.'
     src:
       c: 1e7a3144
       rows:
-        - 'w.yang-jisheng-mubei II, 762: 1, 2'
-        - 'via x.1997.liu-bingxun-mao-zedong-jueding-jiesan-nongcun-shitang-de-laiyou-bainian-chao-1997-6: 1'
-        - 'w.lin-yunhui-wutuobang-yundong 627–28 n.7: ?'
+        - 'w.yang-jisheng-mubei II, 762: 3, 4, 2'
+        - 'via x.1997.liu-bingxun-mao-zedong-jueding-jiesan-nongcun-shitang-de-laiyou-bainian-chao-1997-6: 3, 4'
+        - 'w.lin-yunhui-wutuobang-yundong 627–28 n.7: 3'
     tags: [polity:prc, vis:only:prc, name:mao-zedong, name:wang-jifan, a:place:xiangtan, a:place:xiangxiang, a:place:ningxiang]
+    variants:
+      - unit: '3'
+        witness: w.lin-yunhui-wutuobang-yundong
+        reads: the cousin is Wen Benxian, not Wen Dongxian
+        at: 627–28 n.7
   - id: cal.1960-10.china-leadership-15
     when: Oct.
     date: 1960-10
@@ -39812,18 +39876,23 @@ entries:
     thread: china-mao
     follows:
       - cal.1960-10.china-mao-3
-    c: 'Zhongnanhai 中南海. Wang Dongxing 汪东兴, with Mao 毛泽东''s agreement, opens a rectification of Mao''s staff aimed at Li Yinqiao 李银桥: meetings each day while Mao sleeps, for two months.{2} Ye Zilong 叶子龙 is spared public attack, criticism of him in writing only;{3} Li Yinqiao''s woman friend is not to be named. Mao takes daily reports from his bodyguards and coaches them; the bodyguard Xiao Tian charges Li Yinqiao with his shopping at Shanghai and asks where the money came from. Li Zhisui 李志绥 speaks only of the staff''s privileges in general: travel, food, free services, scarce goods. Ye Zilong''s house at Tianjin 天津 and his "eat-and-drink small group" come out.{4}'
+    c: 'Zhongnanhai 中南海.{5} Wang Dongxing 汪东兴, with Mao 毛泽东''s agreement, opens a rectification of Mao''s staff aimed at Li Yinqiao 李银桥: meetings each day while Mao sleeps, for two months.{6} Ye Zilong 叶子龙 is spared public attack, criticism of him in writing only;{3} Li Yinqiao''s woman friend is not to be named. Mao takes daily reports from his bodyguards and coaches them;{7} the bodyguard Xiao Tian charges Li Yinqiao with his shopping at Shanghai and asks where the money came from.{8} Li Zhisui 李志绥 speaks only of the staff''s privileges in general: travel, food, free services, scarce goods. Ye Zilong''s house at Tianjin 天津 and his "eat-and-drink small group" come out.{9}'
     cut_from:
       '2': '1'
       '3': '1'
       '4': '1'
+      '5': '2'
+      '6': '2'
+      '7': '4'
+      '8': '4'
+      '9': '4'
     n: '[[w.zhisui-private-life-of-chairman]], 341 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 327 (the start, the end of October; the sittings; the bodyguards'' charge of the Shanghai shopping); [[w.zhisui-mao-zedong-siren-yisheng]], 326 (Mao: Ye need not take part, but all may give opinions on him, to be passed on to him; Wang thinks it no use to give Ye any). Made public: 1994. The order: after [[cal.1960-10.china-mao-3]], [[w.zhisui-mao-zedong-siren-yisheng]], 326 (毛的意見, Mao''s answer to Wang''s report). Names: Wang Dongxing, Mao Zedong, Li Yinqiao, Ye Zilong, Li Zhisui, Xiao Tian. Check: the length of a sitting: the English edition, 341, two or three hours; the Chinese, 327, three or four. Check: the days of the meetings, from a record of the time.'
     src:
       c: 57d0f761
       rows:
         - 'w.zhisui-private-life-of-chairman 341: ?'
-        - 'w.zhisui-mao-zedong-siren-yisheng 327: ?'
         - 'w.zhisui-mao-zedong-siren-yisheng 326: 3'
+        - 'w.zhisui-mao-zedong-siren-yisheng 327: 6, 8'
     tags: [polity:prc, vis:only:prc, name:mao-zedong, name:li-yinqiao, name:wang-dongxing, name:ye-zilong, name:li-zhisui, name:xiao-tian, a:place:shanghai, a:place:tianjin]
   - id: cal.1960-10.china-mao
     when: Oct.

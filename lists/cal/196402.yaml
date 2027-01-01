@@ -33,8 +33,8 @@ entries:
         - 'w.whalen-longest-debate 107: 1'
         - 'w.taking-charge 202–13: 2'
         - 'via x.1964-02-01.four-johnson-shriver-telephone-conversations-feb: 2'
-        - 'w.wofford-of-kennedys-and-kings 286: ?'
         - 'w.purdum-idea-whose-time-has-2014 189: 1'
+        - 'w.wofford-of-kennedys-and-kings 286: 2'
     tags: [name:johnson-lyndon-b, name:shriver-r-sargent]
     aliases: [cal.1964-02-01.vietnam]
     short: Shriver to the war on poverty
@@ -170,7 +170,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 391: 1'
         - 'w.zhou-enlai-waijiao-huodong 391–92: 1'
         - 'w.zhou-enlai-waijiao-huodong 392: 3'
-        - 'w.chen-yi-nianpu 1012: ?'
+        - 'w.chen-yi-nianpu 1012: 1, 2'
     tags: [name:zhou-enlai, name:abdirashid-ali-shermarke, polity:prc, polity:so, a:place:mogadishu, a:polity:so, a:polity:prc]
     time_zone: Africa/Mogadishu
   - id: cal.1964-02-01.china-leadership-2
@@ -648,7 +648,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 617–18: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 392: 1'
-        - 'w.chen-yi-nianpu 1013: ?'
+        - 'w.chen-yi-nianpu 1013: 1'
     tags: [name:zhou-enlai, name:aden-abdullah-osman, polity:prc, polity:so, vis:only:prc+so, a:polity:prc, a:place:bandung]
     time_zone: Africa/Mogadishu
   - id: cal.1964-02-02.china-leadership-2
@@ -665,7 +665,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 618: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 392: 1'
-        - 'w.chen-yi-nianpu 1013: ?'
+        - 'w.chen-yi-nianpu 1013: 1'
     tags: [name:zhou-enlai, name:abdirashid-ali-shermarke, polity:prc, polity:so, vis:only:prc+so, a:place:mogadishu, a:place:addis-ababa]
     time_zone: Africa/Mogadishu
   - id: cal.1964-02-02.china-leadership-3
@@ -949,19 +949,29 @@ entries:
     date: '1964-02-03'
     place: washington
     thread: civil-rights-bill
-    c: 'House, in Committee of the Whole on the civil rights bill, the amendments begin. Title I, voting: nine Southern amendments defeated; two by Southern Republicans accepted, a three-judge court for defendants as for the Attorney General, and Puerto Rico within the bill.{1} The last teller vote of the day, on Dowdy''s amendment that no vote be counted but a living elector''s, cast in person in his precinct, fails 117 to 124.{2} The three-judge court for defendants in Title I was Poff''s amendment.{3}'
+    c: 'House, in Committee of the Whole on the civil rights bill, the amendments begin.{4} Title I, voting: nine Southern amendments defeated;{6} two by Southern Republicans accepted, a three-judge court for defendants as for the Attorney General, and Puerto Rico within the bill.{7} The last teller vote of the day, on Dowdy''s amendment that no vote be counted but a living elector''s, cast in person in his precinct, fails 117 to 124.{2} The three-judge court for defendants in Title I was Poff''s amendment.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+      '6': '5'
+      '7': '5'
     n: '[110 Cong. Rec. 1709](https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt2/pdf/GPO-CRECB-1964-pt2-4-1.pdf#page=34) (1964) (Feb. 3, 1964: the last teller vote of the day). [[w.bernstein-guns-or-butter]], 51; [[w.whalen-longest-debate]], 109 (Feb. 3, six Southern amendments defeated, Poff''s and Cramer''s accepted, the last teller vote 117–24; Feb. 4, three more defeated); [[w.purdum-idea-whose-time-has-2014]], 189–90 (Title I on Feb. 3: Poff''s amendment, a three-judge court for defendants, 100 to 68 standing, and Cramer''s, Puerto Rico, accepted; Purdum calls Poff a Virginia Democrat; Smith''s, 55 to 155, "over the next two days"; not the nine Southern amendments); [[w.risen-bill-of-the-century]], 158 (Feb. 3, Willis''s amendment to strike Title I''s three-judge court defeated; not the other amendments); [[w.civil-rights-rules-hearing-h-res-789]], 34. See [[cal.1964-01-31.civil-rights-bill]]. Names: Dowdy, Poff, Robert Kennedy.'
     src:
       c: df274ee9
       rows:
-        - 'w.bernstein-guns-or-butter 51: 1'
-        - 'w.whalen-longest-debate 109: 1'
-        - 'via x.1964-02-03.congressional-record-1677: 1'
-        - 'w.purdum-idea-whose-time-has-2014 189–90: ?'
-        - 'w.risen-bill-of-the-century 158: ?'
+        - 'w.bernstein-guns-or-butter 51: 4, 6, 7'
+        - 'w.whalen-longest-debate 109: 4, 6, 7'
+        - 'via x.1964-02-03.congressional-record-1677: 4, 6, 7'
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt2/pdf/GPO-CRECB-1964-pt2-4-1.pdf#page=34: 2'
         - 'w.civil-rights-rules-hearing-h-res-789 34: 3'
+        - 'w.purdum-idea-whose-time-has-2014 189–90: 4, 7, 3'
+        - 'w.risen-bill-of-the-century 158: 6'
     tags: [name:dowdy-john-v, a:place:puerto-rico, bill:civil-rights-1964, name:poff-richard-h, name:kennedy-robert-f]
+    variants:
+      - unit: '7'
+        witness: w.purdum-idea-whose-time-has-2014
+        reads: Poff a Virginia Democrat, not a Republican
+        at: 189–90
   - id: cal.1964-02-03.vietnam-hanoi
     when: Feb. 3–4
     date: '1964-02-03'
@@ -1085,7 +1095,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 618: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 393: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 321: 1, 2'
-        - 'w.chen-yi-nianpu 1013: ?'
+        - 'w.chen-yi-nianpu 1013: 1'
     tags: [name:zhou-enlai, polity:prc, polity:so, a:place:mogadishu]
     time_range:
       - 1964-02-03T09:00Z
@@ -1600,7 +1610,7 @@ entries:
         - 'via x.1964-02-04.congressional-record-1899: 1, 3'
         - 'via x.undated.rauh-unpublished-manuscript: 1, 3'
         - 'w.purdum-idea-whose-time-has-2014 190–92: 1, 3'
-        - 'w.risen-bill-of-the-century 158: ?'
+        - 'w.risen-bill-of-the-century 158: 1, 2'
     tags: [name:smith-howard-w, a:place:louisiana, name:meader-george]
     time_range:
       - 1964-02-04T17:00Z
@@ -1611,6 +1621,10 @@ entries:
         witness: w.purdum-idea-whose-time-has-2014
         reads: Meader's amendment beaten 68 to 153 on Wednesday, Feb. 5
         at: '192'
+      - unit: '2'
+        witness: w.risen-bill-of-the-century
+        reads: Meader's limited it to hotels serving interstate travelers
+        at: '158'
   - id: cal.1964-02-04.alabama-schools-2
     when: Feb. 4
     date: '1964-02-04'
@@ -1722,7 +1736,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 619: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 393: 1'
         - 'w.yang-shangkun-riji II, 349: 2'
-        - 'w.chen-yi-nianpu 1013: ?'
+        - 'w.chen-yi-nianpu 1013: 1, 2'
     tags: [name:zhou-enlai, polity:prc, polity:so, a:polity:so, a:place:mogadishu, a:place:kunming]
     time_zone: Africa/Mogadishu
     variants:
@@ -1755,25 +1769,29 @@ entries:
     place: peking
     thread: china-africa-tour
     also: [soviet-union, china-polemic]
-    c: Peking.{1} The *Renmin ribao* prints the seventh commentary, "The leaders of the CPSU are the greatest splitters of our times."{2} It says the unity of the movement was never so threatened;{3} follows the struggle of Marxism–Leninism against opportunism, and of unity against splitting, from 1848 to the Third International; and says the CPSU leaders, holding the power of a great socialist state, are now the chief modern revisionists and the greatest splitters in the movement. It answers the charges of "anti-Sovietism," "seeking leadership," "defying the majority," "breaking discipline" and "backing anti-party groups."{4} The Central Committee's anti-revisionist drafting group wrote it, signed for the editorial departments of *Renmin ribao* and *Hongqi*, which prints it in its joint issue 2–3.{5}
+    c: Peking.{1} The *Renmin ribao* prints the seventh commentary, "The leaders of the CPSU are the greatest splitters of our times."{2} It says the unity of the movement was never so threatened;{3} follows the struggle of Marxism–Leninism against opportunism, and of unity against splitting, from 1848 to the Third International;{6} and says the CPSU leaders, holding the power of a great socialist state, are now the chief modern revisionists and the greatest splitters in the movement.{7} It answers the charges of "anti-Sovietism," "seeking leadership," "defying the majority," "breaking discipline" and "backing anti-party groups."{8} The Central Committee's anti-revisionist drafting group wrote it, signed for the editorial departments of *Renmin ribao* and *Hongqi*, which prints it in its joint issue 2–3.{5}
+    cut_from:
+      '6': '4'
+      '7': '4'
+      '8': '4'
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 663–65 (Feb. 4; its argument in Wu''s summary); [[w.macfarquhar-origins-of-the-cultural]], III, 361 (the seventh group''s topic, the CPSU leaders as the greatest splitters of our times); [[w.jianguo-yilai-mao-zedong]], XVII, 186–87 (Jan. 28, 1964; note 1: printed Feb. 4 in *Renmin ribao* and in *Hongqi* nos. 2–3); [[w.yang-shangkun-riji]], II, 349 (Feb. 3, 1964; Yang reads the final text Feb. 3; broadcast 8:30 p.m. Feb. 3; 349 n.1 names it; the printing not named); [[w.mao-zedong-zhuan]], V, ch. 71 (Feb. 4 the seventh commentary, "The leaders of the CPSU are the greatest splitters of our time"; the leaders named the chief modern revisionists and splitters; the charges answered: anti-Soviet, seeking leadership, defying the majority, backing anti-party groups). [[w.yang-jisheng-tiandi-fanfu]], I, 97 (the Soviet leaders, gone the way of revisionism and splitting, lose the "leading" place); [[w.qian-xiangli-lishi-de-bianju]], 359, 361; [[w.qian-xiangli-lishi-de-bianju]], 361 (the seventh commentary, Feb. 4); [[w.kang-sheng-nianpu]], 333 (the commentary''s printing and its drafting by the Central Committee''s anti-revisionist drafting group); [[w.kang-sheng-nianpu]], 333; [[w.danhui-1959-1973]], 78 n.190; [[w.danhui-1959-1973]], 102, 105; [[w.danhui-1959-1973]], 138. To check: the commentary, [[w.renmin-ribao]], Feb. 4, 1964 (the text); [[w.xiuquan-huiyi-yu-huainian]], 375 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 361 n.82); [[w.renmin-ribao]], Feb. 4, 1964 (cited by [[w.kang-sheng-nianpu]], 333 n.1565). See [[cal.1964-02.china-leadership-2]], [[cal.1964-01.china-leadership-2]]. Check: the paper only; Wu says nothing of *Hongqi* for this one.'
     src:
       c: 407c2d26
       rows:
-        - 'w.lengxi-shinian-lunzhan-1956-1966 663–65: 1, 2, 3, 4'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 663–65: 1, 2, 3, 6, 7, 8'
         - 'w.macfarquhar-origins-of-the-cultural III, 361: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 361 n.82: 2'
         - 'w.jianguo-yilai-mao-zedong XVII, 186–87: 2'
-        - 'via w.jianguo-yilai-mao-zedong XVII, 186 n.1: 1, 2, 3, 4'
+        - 'via w.jianguo-yilai-mao-zedong XVII, 186 n.1: 1, 2, 3, 6, 7, 8'
         - 'w.yang-shangkun-riji II, 349: ?'
-        - 'w.mao-zedong-zhuan V, ch. 71: 2, 4'
-        - 'w.yang-jisheng-tiandi-fanfu I, 97: ?'
+        - 'w.mao-zedong-zhuan V, ch. 71: 2, 6, 7, 8'
         - 'w.qian-xiangli-lishi-de-bianju 359, 361: 1, 2'
-        - 'w.qian-xiangli-lishi-de-bianju 361: 1, 2, 3, 4'
+        - 'w.qian-xiangli-lishi-de-bianju 361: 1, 2, 3, 6, 7, 8'
         - 'w.kang-sheng-nianpu 333: 5'
-        - 'w.danhui-1959-1973 78 n.190: 1, 2, 3, 4, 5'
-        - 'w.danhui-1959-1973 102, 105: 1, 2, 3, 4, 5'
+        - 'w.danhui-1959-1973 78 n.190: 1, 2, 3, 6, 7, 8, 5'
+        - 'w.danhui-1959-1973 102, 105: 1, 2, 3, 6, 7, 8, 5'
         - 'w.danhui-1959-1973 138: 2'
+        - 'w.yang-jisheng-tiandi-fanfu I, 97: 7'
     gloss:
       title: Commentary
       text:
@@ -2094,11 +2112,11 @@ entries:
     c: 'Johnson in New York, an engagement accepted earlier: the Joseph P. Kennedy, Jr., Foundation''s awards dinner, the Americana, 9:33 p.m.{1} In touch by telephone with Rusk on the seized Cuban fishing boats, by Johnson''s account; Salinger with him.{3}'
     n: 'Remarks at the Joseph P. Kennedy, Jr., Foundation Awards Dinner, [1963–64 Pub. Papers 269](https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=353) (Feb. 5, 1964); [[w.johnson-vantage-point]], 185 (the trip; Rusk by telephone); [[w.johnson-white-house-diary]], 68 (Johnson leaves in the middle of the afternoon for New York and the Joseph P. Kennedy Foundation dinner; Mrs. Johnson stays; not the Weizmann dinner or Cuba). Names: Johnson, Rusk, Salinger.'
     src:
+      c: 13ba939e
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=353: 1'
         - 'w.johnson-vantage-point 185: 1, 3'
-        - 'w.johnson-white-house-diary 68: ?'
-      c: 13ba939e
+        - 'w.johnson-white-house-diary 68: 1'
     tags: [name:johnson-lyndon-b, name:rusk-dean, name:salinger-pierre, state:ny, city:nyc, a:place:new-york-city, a:polity:cu]
     time_zone: America/New_York
   - id: cal.1964-02-05.white-house
@@ -4170,17 +4188,17 @@ entries:
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt2/pdf/GPO-CRECB-1964-pt2-9-1.pdf: 1, 2, 3, 4'
         - 'w.kotz-judgment-days 109–10: 1, 2, 4'
-        - 'w.zelizer-fierce-urgency-of-now 98–100: ?'
         - 'w.bernstein-guns-or-butter 52–55: 1, 3, 4'
         - 'w.whalen-longest-debate 115–17: 1, 2, 4'
         - 'via x.1964-02-08.congressional-record-2548: 1, 2, 4'
-        - 'w.albert-little-giant-1990 286: ?'
         - 'w.purdum-idea-whose-time-has-2014 195–98: 1, 2, 4'
         - 'w.risen-bill-of-the-century 160: 1, 4'
         - 'w.whalen-longest-debate 117: 5'
         - 'w.bernstein-guns-or-butter 55: 6'
         - 'w.legislative-history-of-titles App. 2: 1, 2, 3, 5, 4, 6'
         - 'w.legislative-history-of-titles 10, 1005: 4'
+        - 'w.zelizer-fierce-urgency-of-now 98–100: 3, 5, 4, 6'
+        - 'w.albert-little-giant-1990 286: 1, 4'
     gloss:
       title: Commentary
       text:
@@ -4222,17 +4240,20 @@ entries:
     thread: civil-rights-bill
     follows:
       - cal.1964-02-08.women
-    c: 'House, Title VII, after the "sex" amendment: job retraining and the church colleges'' amendments accepted, four rejected; Ashbrook''s, no unlawful practice to refuse an atheist, carried 137–98 standing.{1} A Sunday session refused, 220–175.{2} The refused include Williams''s, job advertisements by race (70–108), Cahill''s, on union discrimination, and Landrum''s, striking Title VII (90–150); Lindsay withdraws a limit on the church exemption.{3} To Ashbrook''s question, Celler answers that an employer could not refuse a man for being an atheist, and that no amendment is needed; Ashbrook calls forcing an employer to hire one a ''booby trap'' in the bill.{4}'
+    c: 'House, Title VII, after the "sex" amendment: job retraining and the church colleges'' amendments accepted, four rejected;{5} Ashbrook''s, no unlawful practice to refuse an atheist, carried 137–98 standing.{6} A Sunday session refused, 220–175.{2} The refused include Williams''s, job advertisements by race (70–108), Cahill''s, on union discrimination, and Landrum''s, striking Title VII (90–150); Lindsay withdraws a limit on the church exemption.{3} To Ashbrook''s question, Celler answers that an employer could not refuse a man for being an atheist, and that no amendment is needed; Ashbrook calls forcing an employer to hire one a ''booby trap'' in the bill.{4}'
+    cut_from:
+      '5': '1'
+      '6': '1'
     n: '[[w.whalen-longest-debate]], 118; [[w.bernstein-guns-or-butter]], 55 (retraining; the church schools'' exemption over Celler and McCulloch; Ashbrook''s, later dropped); [[w.civil-rights-rules-hearing-h-res-789]], 34 (Poff, June 30: the atheist amendment adopted by a substantial vote, deleted by the Senate); [[w.legislative-history-of-titles]], App. 3. After the amendment: [[cal.1964-02-08.women]]. [[w.legislative-history-of-titles]], 3101 (Ashbrook, Celler; 110 Cong. Rec. 2607). See [[cal.1964-02-08.women]]. Names: Ashbrook, Celler, Cahill, Lindsay.'
     src:
       c: 39cb09fe
       rows:
-        - 'w.whalen-longest-debate 118: 1, 2'
-        - 'via x.1964-02-08.congressional-record-2548: 1, 2'
-        - 'w.bernstein-guns-or-butter 55: 1'
-        - 'w.civil-rights-rules-hearing-h-res-789 34: ?'
+        - 'w.whalen-longest-debate 118: 5, 6, 2'
+        - 'via x.1964-02-08.congressional-record-2548: 5, 6, 2'
+        - 'w.bernstein-guns-or-butter 55: 5, 6'
         - 'w.legislative-history-of-titles App. 3: 3'
         - 'w.legislative-history-of-titles 3101: 4'
+        - 'w.civil-rights-rules-hearing-h-res-789 34: 6'
     tags: [name:ashbrook-john-m, name:celler-emanuel, name:cahill-william-t, name:lindsay-john-v]
     time_range:
       - 1964-02-08T19:00Z
@@ -5776,11 +5797,11 @@ entries:
         - 'w.bernstein-guns-or-butter 55–56: 1, 4, 5'
         - 'w.whalen-longest-debate 118–23: 1, 3, 4, 5'
         - 'via x.1964-02-10.congressional-record-2705: 1, 3, 4, 5'
-        - 'w.albert-little-giant-1990 286: ?'
         - 'w.purdum-idea-whose-time-has-2014 198–201: 1, 3, 4'
-        - 'w.risen-bill-of-the-century 161–62: ?'
         - 'w.civil-rights-rules-hearing-h-res-789 26–27: 6'
         - 'w.legislative-history-of-titles 10: 7'
+        - 'w.albert-little-giant-1990 286: 1, 4'
+        - 'w.risen-bill-of-the-century 161–62: 1'
     tags: [name:celler-emanuel, name:mcculloch-william-m, name:smith-howard-w]
     time_range:
       - 1964-02-10T17:00Z
@@ -5877,9 +5898,9 @@ entries:
         - 'via w.kotz-judgment-days 111 n.75: 1, 2'
         - 'w.whalen-longest-debate 119: 1'
         - 'via x.1964-02-10.lbj-diary-backup-box-4: 1'
-        - 'w.albert-little-giant-1990 286: ?'
         - 'w.purdum-idea-whose-time-has-2014 198: 1'
-        - 'w.risen-bill-of-the-century 162: ?'
+        - 'w.albert-little-giant-1990 286: 1'
+        - 'w.risen-bill-of-the-century 162: 1'
     tags: [name:johnson-lyndon-b, name:rauh-joseph-l-jr, name:mitchell-clarence-jr]
     variants:
       - unit: '1'
@@ -5995,10 +6016,10 @@ entries:
         - 'w.bernstein-guns-or-butter 55: 2, 3'
         - 'via x.undated.eeoc-legislative-history-titles-vii-and-xi: 2, 3'
         - 'w.purdum-idea-whose-time-has-2014 198–99: 2, 3'
-        - 'w.risen-bill-of-the-century 161–62: ?'
-        - 'w.civil-rights-rules-hearing-h-res-789 45: ?'
         - 'w.legislative-history-of-titles App. 2–6: 2, 3'
         - 'w.legislative-history-of-titles 1006, 3176–77: 2'
+        - 'w.risen-bill-of-the-century 161–62: 2, 3'
+        - 'w.civil-rights-rules-hearing-h-res-789 45: 2'
     tags: [name:colmer-william-m, name:celler-emanuel, name:mcculloch-william-m, name:ashmore-robert-t]
     time_range:
       - 1964-02-10T17:00Z
@@ -7572,9 +7593,9 @@ entries:
       c: beeb7ee0
       rows:
         - 'w.guthman-we-band-of-brothers 254: 1, 2, 3, 4, 5, 6'
-        - 'w.shesol-mutual-contempt 186: ?'
         - 'w.thomas-robert-kennedy 291: 1, 2, 4'
         - 'w.purdum-idea-whose-time-has-2014 203: 1, 3, 4, 5'
+        - 'w.shesol-mutual-contempt 186: 1, 2, 4'
     tags: [name:johnson-lyndon-b, name:kennedy-robert-f, name:guthman-edwin-o, name:paul-corbin, a:polity:id]
     time_range:
       - 1964-02-11T22:00Z
@@ -7609,8 +7630,8 @@ entries:
         - 'via w.kotz-judgment-days 113 n.2a: 1, 2'
         - 'w.whalen-longest-debate 124–27: 1, 2'
         - 'via x.1964-02-11.lbj-diary-backup-box-4: 1, 2'
-        - 'w.purdum-idea-whose-time-has-2014 202: ?'
         - 'w.whalen-longest-debate 125: 7, 8'
+        - 'w.purdum-idea-whose-time-has-2014 202: 7'
     tags: [name:johnson-lyndon-b, name:katzenbach-nicholas, name:kennedy-robert-f, name:marshall-burke, name:obrien-lawrence-f, name:salinger-pierre, name:mcculloch-william-m]
     time_range:
       - 1964-02-11T20:00Z
@@ -8293,9 +8314,9 @@ entries:
       c: ee34755c
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 673, 694, 763: 1'
-        - 'w.qian-xiangli-lishi-de-bianju 361: ?'
         - 'w.luthi-sino-soviet-split 279: 2'
         - 'w.danhui-1959-1973 105: 1, 2'
+        - 'w.qian-xiangli-lishi-de-bianju 361: 1, 2'
     tags: [polity:ussr, polity:prc, polity:ro, polity:dprk, vis:only:ussr+ro+dprk, vis:from:prc:1964-02-20]
   - id: cal.1964-02-12.china-leadership
     when: Feb. 12
@@ -9010,13 +9031,13 @@ entries:
         - 'w.macfarquhar-origins-of-the-cultural III, 392: 3, 5'
         - 'via w.macfarquhar-origins-of-the-cultural III, 392 n.71a: 3, 5'
         - 'w.jianguo-yilai-mao-zedong XVII, 194–96: 2, 3, 8, 9, 5'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1797: ?'
-        - 'w.yang-jisheng-tiandi-fanfu II, 1072: ?'
-        - 'w.dikotter-cultural-revolution 37 n.31: ?'
         - 'w.qian-xiangli-lishi-de-bianju 522: 1'
         - 'w.qian-xiangli-lishi-de-bianju 505: 10, 11'
         - 'w.kang-sheng-nianpu 334: 7'
         - 'w.peng-zhen-nianpu-1902 IV, 319: 1, 3, 8, 10'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1797: 1'
+        - 'w.yang-jisheng-tiandi-fanfu II, 1072: 1'
+        - 'w.dikotter-cultural-revolution 37 n.31: 8'
     tags: [name:mao-zedong, name:liu-shaoqi, name:deng-xiaoping, name:peng-zhen, name:lu-dingyi, name:kang-sheng, polity:prc, vis:only:prc, name:chen-shutong, name:guo-moruo, name:huang-yanpei, name:jiang-nanxiang, name:lin-feng, name:lu-ping, name:xu-deheng, name:yang-xiufeng, name:zhang-jinfu, name:zhang-shizhao, name:zhu-muzhi, a:place:peking]
   - id: cal.1964-02-13.china-leadership-2
     when: Feb. 13
@@ -11035,7 +11056,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 620: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 394: 1'
-        - 'w.chen-yi-nianpu 1014: ?'
+        - 'w.chen-yi-nianpu 1014: 1'
     tags: [name:zhou-enlai, name:ne-win, polity:prc, polity:bu, vis:only:prc+bu, a:place:rangoon, a:place:bandung]
     time_zone: Asia/Yangon
     variants:
@@ -13336,9 +13357,9 @@ entries:
     src:
       c: 24f1e35c
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 621: ?'
-        - 'w.chen-yi-nianpu 1015: ?'
         - 'w.zhou-enlai-waijiao-huodong 395: 1, 2'
+        - 'w.zhou-enlai-nianpu-1949 II, 621: date'
+        - 'w.chen-yi-nianpu 1015: 1'
     tags: [name:zhou-enlai, name:ayub-khan-mohammad, polity:prc, polity:pk, vis:only:prc+pk, a:place:rawalpindi]
     time_zone: Asia/Karachi
   - id: cal.1964-02-20.china-leadership-2
@@ -14197,7 +14218,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 621–22: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 395: 1'
-        - 'w.chen-yi-nianpu 1015: ?'
+        - 'w.chen-yi-nianpu 1015: 1'
     tags: [name:zhou-enlai, name:ayub-khan-mohammad, polity:prc, polity:pk, vis:only:prc+pk, a:place:rawalpindi, a:polity:prc]
     time_range:
       - 1964-02-21T01:00Z
@@ -14236,7 +14257,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 622: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 395: 1'
-        - 'w.chen-yi-nianpu 1015: ?'
+        - 'w.chen-yi-nianpu 1015: 1'
     tags: [name:zhou-enlai, name:bhutto-zulfikar-ali, name:ayub-khan-mohammad, polity:prc, polity:pk, vis:only:prc+pk]
     time_range:
       - 1964-02-21T14:00Z
@@ -16511,7 +16532,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 623: 1, 2, 3, 4'
         - 'w.zhou-enlai-waijiao-huodong 396: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 323–24: 2, 4'
-        - 'w.chen-yi-nianpu 1016: ?'
+        - 'w.chen-yi-nianpu 1016: 1'
     tags: [name:zhou-enlai, name:ayub-khan-mohammad, polity:prc, polity:pk, name:qureshi, a:place:dacca, a:polity:pk, a:polity:prc, a:polity:us]
     time_range:
       - 1964-02-25T06:00Z
@@ -17051,8 +17072,8 @@ entries:
         - 'w.stein-fiscal-revolution-in-america 453: 1'
         - 'w.zelizer-fierce-urgency-of-now 81: 1, 2'
         - 'w.bernstein-guns-or-butter 37–38: 1, 2, 3, 4, 5'
-        - 'w.johnson-white-house-diary 74–76: ?'
         - 'w.black-richard-m-nixon 477: ?'
+        - 'w.johnson-white-house-diary 74–76: 1, 5'
     tags: [name:johnson-lyndon-b]
     time_range:
       - 1964-02-26T23:00Z
@@ -17077,9 +17098,9 @@ entries:
         - 'via x.1964-02-26.congressional-record-3689: 2, 3, 5'
         - 'w.caro-passage-of-power 561: 3, 5'
         - 'w.purdum-idea-whose-time-has-2014 207, 216–17, 219–20: 2, 3, 4'
-        - 'w.risen-bill-of-the-century 174–75, 179–80: ?'
         - 'w.zelizer-fierce-urgency-of-now 101–2: 6'
         - 'w.legislative-history-of-titles 10: 3'
+        - 'w.risen-bill-of-the-century 174–75, 179–80: 1, 2, 3, 5, 6'
     tags: [name:mansfield-mike, name:humphrey-hubert-h, name:eastland-james-o, name:metcalf-lee-w, name:russell-richard-b]
     time_range:
       - 1964-02-26T17:00Z
@@ -17218,15 +17239,18 @@ entries:
       - colombo
     thread: china-africa-tour
     also: [south-asia, china-zhou-foreign]
-    c: Zhou, Chen Yi and Song Qingling, newly flown from Kunming to Dacca, leave for Ceylon on Prime Minister Bandaranaike's invitation. Afternoon, arrive at Colombo;{1} call on the governor-general and his wife.{2}
+    c: Zhou, Chen Yi and Song Qingling, newly flown from Kunming to Dacca, leave for Ceylon on Prime Minister Bandaranaike's invitation.{3} Afternoon, arrive at Colombo;{4} call on the governor-general and his wife.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 623 (Feb. 26, 1964); [[w.zhou-enlai-waijiao-huodong]], 396 (Feb. 26, 1964; 上午10时47分, 和宋庆龄副主席乘专机离达卡前往锡兰; 下午, 抵达科伦坡, 班达拉奈克夫人、各部部长和议员欢迎; 拜会总督); [[w.zhou-enlai-waijiao-huodong]], 396 (Feb. 26, 1964; 下午; the call on the Governor-General, Gopallawa); [[w.jian-zhou-enlai]], 503 (Feb. 26, Dhaka: Song Qingling joins Zhou; together to Ceylon); [[w.chen-yi-nianpu]], 1017 (Feb. 26, 1964, morning, Chen Yi meets Soong Ching-ling 宋庆龄 at Dacca airport and leaves Dacca with her and Zhou; afternoon, at Colombo 科伦坡, with them at the call on the Governor-General, William Gopallawa 威廉·高伯拉瓦, and his wife). Names: Zhou Enlai, Chen Yi, Song Qingling, Bandaranaike.'
     src:
       c: 04723c96
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 623: 1, 2'
+        - 'w.zhou-enlai-nianpu-1949 II, 623: 3, 4, 2'
         - 'w.zhou-enlai-waijiao-huodong 396: 2'
-        - 'w.jian-zhou-enlai 503: ?'
-        - 'w.chen-yi-nianpu 1017: ?'
+        - 'w.jian-zhou-enlai 503: 3'
+        - 'w.chen-yi-nianpu 1017: 3, 4, 2'
     tags: [name:zhou-enlai, name:chen-yi, name:bandaranaike-srimavo, polity:prc, polity:lk, name:song-qingling, a:place:kunming, a:place:dacca, a:polity:lk, a:place:colombo]
     time_zone: Asia/Dhaka
   - id: cal.1964-02-26.china-leadership-3
@@ -17957,7 +17981,7 @@ entries:
         - 'w.branch-pillar-of-fire 237–38: 1, 2, 3'
         - 'w.perlstein-before-the-storm 308: 4'
         - 'w.kotz-judgment-days 133: 2'
-        - 'w.risen-bill-of-the-century 182: ?'
+        - 'w.risen-bill-of-the-century 182: place'
     tags: [name:johnson-lyndon-b, name:hoover-j-edgar, state:fl, name:goldwater-barry-m, a:place:palatka, a:place:florida, a:place:st-augustine, a:place:miami-beach]
     time_range:
       - 1964-02-27T17:00Z
@@ -18727,7 +18751,7 @@ entries:
         - 'w.whalen-longest-debate 138–39: 1, 2, 3, 4, 5'
         - 'via x.1964.horn-periodic-log: 1, 2, 3, 4, 5'
         - 'w.purdum-idea-whose-time-has-2014 225–27: 1, 3, 5'
-        - 'w.risen-bill-of-the-century 180–82: ?'
+        - 'w.risen-bill-of-the-century 180–82: 1'
     tags: [name:humphrey-hubert-h, name:kuchel-thomas-h, name:mitchell-clarence-jr, name:rauh-joseph-l-jr, name:mcculloch-william-m, name:celler-emanuel, name:dirksen-everett, name:russell-richard-b]
     time_range:
       - 1964-02-28T17:00Z
@@ -18826,7 +18850,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 624: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 397: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 324–25: 1'
-        - 'w.chen-yi-nianpu 1017: ?'
+        - 'w.chen-yi-nianpu 1017: 1'
     tags: [name:zhou-enlai, polity:prc, polity:lk, a:place:colombo]
     time_range:
       - 1964-02-28T06:30Z
@@ -20401,13 +20425,13 @@ entries:
       c: 25855a8f
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 677–81: 1'
-        - 'w.macfarquhar-origins-of-the-cultural III, 281: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 281 n.113: ?'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1801–02: ?'
         - 'w.mao-zedong-zhuan V, ch. 71: 3'
         - 'w.zedong-mao-zedong-nianpu V, Feb. 29, 1964: time'
         - 'w.macfarquhar-origins-of-the-cultural III, 281 n.113: 4'
         - 'w.danhui-1959-1973 101: 1, 2, 3, 4'
+        - 'w.macfarquhar-origins-of-the-cultural III, 281: 4'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1801–02: 1'
     tags: [name:mao-zedong, name:kim-il-sung, polity:prc, polity:dprk, vis:only:prc+dprk, name:miyamoto-kenji, name:v-g-wilcox, a:place:peking, a:polity:prc, a:polity:nz, a:polity:ussr, a:polity:us]
     time_range:
       - 1964-02-28T22:00Z
@@ -20437,7 +20461,6 @@ entries:
         - 'w.zedong-mao-zedong-nianpu V, Feb. 29, 1964: 1, 2, 3'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 589: 1'
         - 'w.lengxi-shinian-lunzhan-1956-1966 681–87, 729: 2, 3'
-        - 'w.yang-shangkun-riji II, 356: ?'
         - 'w.deng-xiaoping-nianpu-1904 III, 1802: 1, 2'
         - 'w.qian-xiangli-lishi-de-bianju 362: 1, 2, 3, 10, 11, 9, 6, 7'
         - 'w.mao-zedong-zhuan V, ch. 71: 2, 3'
@@ -20445,6 +20468,7 @@ entries:
         - 'https://cn.govopendata.com/renminribao/1964/05/09/1/: 9'
         - 'w.danhui-1959-1973 192, 192 n.3: 6'
         - 'w.peng-zhen-nianpu-1902 IV, 321–22: 1, 2, 3, 10, 9, 6'
+        - 'w.yang-shangkun-riji II, 356: time'
     tags: [name:liu-shaoqi, polity:prc, vis:only:prc, a:place:peking, a:polity:ussr]
     time_range:
       - 1964-02-29T04:00Z
@@ -20489,8 +20513,8 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 625: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 398: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 324: 1'
-        - 'w.chen-yi-nianpu 1017: ?'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v10/d23: 1'
+        - 'w.chen-yi-nianpu 1017: 1'
     tags: [name:zhou-enlai, name:bandaranaike-srimavo, polity:prc, polity:lk, a:polity:lk, a:polity:prc, a:polity:in, a:place:colombo]
     time_range:
       - 1964-02-29T13:30Z
@@ -20514,7 +20538,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 625: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 398: 2'
         - 'w.yang-shangkun-riji II, 356: 2'
-        - 'w.chen-yi-nianpu 1018: ?'
+        - 'w.chen-yi-nianpu 1018: 1, 2'
     tags: [name:zhou-enlai, name:chen-yi, polity:prc, polity:lk, name:song-qingling, a:polity:lk, a:place:colombo, a:place:kunming]
     time_range:
       - 1964-02-29T13:30Z
@@ -20593,10 +20617,10 @@ entries:
       c: dff6dc0c
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 666–70: 1, 2, 3'
-        - 'w.yang-shangkun-riji II, 355: ?'
         - 'w.deng-xiaoping-nianpu-1904 III, 1800–01: 2'
         - 'w.kang-sheng-nianpu 336: 4'
         - 'w.danhui-1959-1973 139: 2'
+        - 'w.yang-shangkun-riji II, 355: 2'
     tags: [polity:prc, name:deng-xiaoping, name:kang-sheng, name:le-duan, name:pham-van-dong, name:truong-chinh, name:ho-chi-minh, vis:only:prc+drv, name:wu-lengxi, name:fang-yi, a:place:hanoi, a:polity:prc, a:place:peking, a:polity:ussr]
   - id: cal.1964-02.china-leadership-4
     when: Feb., after the 9th

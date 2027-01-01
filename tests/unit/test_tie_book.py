@@ -47,9 +47,17 @@ def test_ops():
 def test_a_difference_is_a_variant_once():
     got = ask("B", "A: Liu presides")
     assert got[1]["variant"] == {"id": "cal.x", "on": "Mao presides.", "witness": "w.a", "reads": "Liu presides", "at": "5"}
+    assert [o["variant"]["reads"] for o in ask("B", "A: Liu presides; C: Apr. 7")[1:]] == ["Liu presides", "Apr. 7"]
     assert len(ask("B", "A: Liu presides", dict(E1, variants=[{"witness": "w.a", "reads": "Liu presides"}]))) == 1
 
 
 def test_faults():
     assert "names no unit" in ask("D") and "names no unit" in ask("B", "F: Liu presides")
     assert "changed" in ask("A", e=dict(E1, c="Mao presides."))
+
+
+def test_a_number_alone_sets_no_limit():
+    for x in ("Dok. 390", "doc. 261, Protocol 58, item 37, Malin's notes", "VIII, doc. 8; RGANI, f. 52, op. 1, d. 354, ll. 121–33"):
+        assert T.NUMBER.fullmatch(x), x
+    for x in ("Dok. 390; the June plan", "Kennedy's advice", "doc. 3, on Cuba"):
+        assert not T.NUMBER.fullmatch(x), x

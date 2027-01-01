@@ -17,11 +17,13 @@ STYLE
  2. The reader writes answers-N.tsv: number, units ("A", "A, C", "B-D", "all"; `place`, `date` or `time` for a fact with no
     words in the line; `none`: it bears nothing in the line; `look`: what is given does not settle it), and a third column
     for `none` and `look` (why, a few words) or where the note plainly says another fact than a unit ("B: Mao presides":
-    the unit, a colon, the other fact), which becomes a variant.
+    the unit, a colon, the other fact; two, a semicolon between), which becomes a variant.
  3. patch: a `src` op for each run of units, by the units' words (cuts.py, STYLE 9), or `all`; a `variant` op for the third
     column, unless the entry has a variant by that work at that unit. It stops, naming the sheet and the number, at a number
-    missing, twice or not the sheet's, a unit the line has not, or a line changed since the sheet. `none`, `look` and `bare`
-    stay as they are and are listed in left.tsv (entry, source, which, why, what the note says). --check: the checks and counts.
+    missing, twice or not the sheet's, a unit the line has not, or a line changed since the sheet. A `look` whose note only
+    numbers the document ("Dok. 390", "doc. 261, Malin's notes"; NUMBER) sets no limit, so the source is for the whole line
+    (notes/guide/reading.md; the queue, Jan. 1, 2027); numbered.tsv lists them. `none`, `look` and `bare` stay as they are and are
+    listed in left.tsv by source (source, entry, which, why, what the note says). --check: the checks and counts.
 """
 import argparse
 import json
@@ -34,6 +36,9 @@ import yaml
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from bib import claims, store  # noqa: E402
 
+# a parenthesis that only numbers the document: its number in the volume, its file in the archive, whose notes it is
+NUMBER = re.compile(r"(?:[IVXL]+, )?(?:Dok\.|[Dd]oc\.|Document|[Nn]o\.) \d+[a-z]?(?:, Protocol \d+)?(?:, item \d+)?"
+                    r"(?:, Malin's notes)?(?:; (?:RGANI|RGASPI), f\. [\d, opdl.–]+)?")
 DAY = re.compile(r"^\s*(?:(\d{1,2})\s*月\s*(?:(\d{1,2})\s*日)?|(同日|△|本月|[春夏秋冬]))")
 
 
@@ -184,13 +189,15 @@ def ops_for(e, x, spec, why):
         return f"{spec!r} names no unit of the line"
     out = [{"src": {"id": e["id"], "rows": [f"{row}: all"]}}] if len(at) == len(us) else \
         [{"src": {"id": e["id"], "row": row, "on": " ".join(us[i] for i in r)}} for r in runs(at)]
-    m = re.match(r"([A-Z]{1,2}): (.+)", why)
     kind, key, pin = (claims.parse_row(row + ": ?") or (None,) * 3)[:3]
-    if m and kind == "card":
-        u = letters_of(m.group(1), len(us))
-        if not u:
+    if kind != "card" or any(v.get("witness") == key for v in e.get("variants") or []):
+        return out
+    for part in re.split(r"; (?=[A-Z]{1,2}: )", why):
+        m = re.match(r"([A-Z]{1,2}): (.+)", part)
+        u = letters_of(m.group(1), len(us)) if m else None
+        if m and not u:
             return f"{m.group(1)!r} names no unit of the line"
-        if not any(v.get("witness") == key for v in e.get("variants") or []):
+        if m:
             out.append({"variant": {"id": e["id"], "on": us[u[0]], "witness": key, "reads": m.group(2), **({"at": pin} if pin else {})}})
     return out
 
@@ -198,11 +205,16 @@ def ops_for(e, x, spec, why):
 def patch(a):
     d = json.load(open(os.path.join(a.out, "index.json"), encoding="utf-8"))
     index, series = d["sources"], store.Series()
-    ops, left, tally, faults = [], [[i, r, "bare", "", ""] for i, r in d["bare"]], {}, []
+    ops, left, tally, faults, numbered = [], [[r, i, "bare", "", ""] for i, r in d["bare"]], {}, [], []
     for n, (spec, why) in answers(a, index).items():
         x = index[n]
+        if spec == "look" and NUMBER.fullmatch(x["says"]):
+            spec, why = "all", ""
+            numbered.append([x["row"], x["id"], x["says"]])
+        if spec in claims.FIELDS and not claims.has_field(series.get(x["id"])[2], spec):
+            spec, why = "look", f"gives the {spec}, which the entry has no field for"
         if spec in ("none", "look"):
-            left.append([x["id"], x["row"], spec, why, x["says"]])
+            left.append([x["row"], x["id"], spec, why, x["says"]])
             kind = spec
         else:
             got = ops_for(series.get(x["id"])[2], x, spec, why)
@@ -216,8 +228,9 @@ def patch(a):
     print(tally, "bare:", len(d["bare"]))
     if faults:
         sys.exit("\n".join(faults))
-    with open(os.path.join(a.out, "left.tsv"), "w", encoding="utf-8") as f:
-        f.writelines("\t".join(x) + "\n" for x in left)
+    for name, rows_ in (("left", left), ("numbered", numbered)):
+        with open(os.path.join(a.out, name + ".tsv"), "w", encoding="utf-8") as f:
+            f.writelines("\t".join(x) + "\n" for x in sorted(rows_))
     if not a.check:
         p = os.path.join(store.ROOT, "inbox", a.name + ".yaml")
         with open(p, "w", encoding="utf-8") as f:

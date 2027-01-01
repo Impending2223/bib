@@ -74,7 +74,7 @@ entries:
         - 'w.zedong-mao-zedong-nianpu VI, Sept. 1, 1968: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao 201: 1'
         - 'w.jianguo-yilai-mao-zedong XIX, 307–08: 1, 2'
-        - 'w.khoo-collateral-damage 45, 51–52: ?'
+        - 'w.khoo-collateral-damage 45, 51–52: 1, 2'
     tags: [polity:prc, polity:drv, name:mao-zedong, name:lin-biao, name:zhou-enlai, name:ho-chi-minh]
     variants:
       - unit: '1'
@@ -713,11 +713,11 @@ entries:
       c: 210388fd
       rows:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 251: 1, 2'
-        - 'w.macfarquhar-maos-last-revolution 240: ?'
         - 'w.macfarquhar-maos-last-revolution 309: 2'
-        - 'w.yang-jisheng-tiandi-fanfu I, 459: ?'
         - 'w.yang-jisheng-tiandi-fanfu II, 1146–47: 1'
-        - 'w.chen-yun-nianpu-xiuding III, 164: ?'
+        - 'w.macfarquhar-maos-last-revolution 240: 1, 2'
+        - 'w.yang-jisheng-tiandi-fanfu I, 459: 1, 2'
+        - 'w.chen-yun-nianpu-xiuding III, 164: 2'
     gloss:
       title: Estimates
       text:
@@ -902,7 +902,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 251–52: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 529: 1'
-        - 'w.chen-yi-nianpu 1207: ?'
+        - 'w.chen-yi-nianpu 1207: 1'
     tags: [polity:prc, name:zhou-enlai, name:chen-yi, name:mao-zedong, vis:only:prc, a:polity:prc]
     time_zone: Asia/Shanghai
   - id: cal.1968-09-06.china-leadership-3
@@ -1206,10 +1206,10 @@ entries:
       rows:
         - 'w.chester-american-melodrama 633: 1'
         - 'via w.solberg-hubert-humphrey 375 n.mildly: 2'
-        - 'w.white-making-of-the-president-1969 334–35: ?'
         - 'w.zaroulis-who-spoke-up 202: 1'
         - 'w.white-making-of-the-president-1969 334: 3'
         - 'w.solberg-hubert-humphrey 375: 1, 2, 4'
+        - 'w.white-making-of-the-president-1969 334–35: 1, 2, 3'
     tags: [name:humphrey-hubert-h, state:pa, city:philadelphia, ok:note-substance, a:place:philadelphia, a:place:denver, a:place:pennsylvania]
   - id: cal.1968-09-09.states-and-cities-nyc
     when: Sept. 9
@@ -1711,17 +1711,20 @@ entries:
     place: arizona
     thread: governors
     also: [elections-1968]
-    c: 'Arizona''s primaries. Governor, Democratic: Goddard, governor 1965–67, over Shields, 112,948 to 30,337, 73.4 percent; one other. Governor Williams unopposed.{1} Senate, Hayden retiring: Elson, his administrative assistant, the Democrats'' nominee over Bob Kennedy, 95,231 to 41,397, 62.7 percent;{2} Goldwater the Republicans''. In November Williams over Goddard, 279,923 to 204,075, 57.8 percent;{3} Goldwater over Elson.{4}'
+    c: 'Arizona''s primaries. Governor, Democratic: Goddard, governor 1965–67, over Shields, 112,948 to 30,337, 73.4 percent; one other. Governor Williams unopposed.{1} Senate, Hayden retiring: Elson, his administrative assistant, the Democrats'' nominee over Bob Kennedy, 95,231 to 41,397, 62.7 percent;{2} Goldwater the Republicans''.{5} In November Williams over Goddard, 279,923 to 204,075, 57.8 percent;{6} Goldwater over Elson.{4}'
+    cut_from:
+      '5': '3'
+      '6': '3'
     n: 'Votes: [Wikipedia, "1968 Arizona gubernatorial election"](https://en.wikipedia.org/wiki/1968_Arizona_gubernatorial_election), from the canvasses; [Wikipedia, "1968 United States Senate election in Arizona"](https://en.wikipedia.org/wiki/1968_United_States_Senate_election_in_Arizona), from Our Campaigns. [[w.goldberg-barry-goldwater]], 253, 255 (Elson, thirty-eight, Hayden''s assistant, the nominee by default, the Udalls declining; Goldwater, unopposed, nearly as many votes; a week later the polls 61 to 31; in November by fifty thousand votes, 57 percent; both Senators Republican for the first time); [[w.peirce-mountain-states-of-america]], 223 (Hayden''s retirement; both Senate seats Republican after 1968). Check: [Ariz. *Official Canvass, Primary Election, September 10, 1968*](https://azmemory.azlibrary.gov/nodes/view/102664) and [*General Election, November 5, 1968*](https://azmemory.azlibrary.gov/nodes/view/102663) (bot-checked from here). Check: the Senate primary''s share: Wikipedia''s table gives Elson 95,231, Kennedy 41,397, and 62.7 percent, and no third candidate. Check: the November count; the Clerk''s figures (elections/1968.yaml, p. 3) give Goldwater 274,607, Elson 205,338, 57.2 percent; Goldberg, 255, "by fifty thousand votes.". To check: [[w.shermer-sunbelt-capitalism]]. See [[cal.1966-11-08.governors-az]]. Names: Goddard, Williams, Hayden, Elson, Goldwater.'
     src:
       c: 0657558f
       rows:
-        - 'https://en.wikipedia.org/wiki/1968_Arizona_gubernatorial_election: 1, 2, 3, 4'
-        - 'https://en.wikipedia.org/wiki/1968_United_States_Senate_election_in_Arizona: 1, 2, 3, 4'
-        - 'w.goldberg-barry-goldwater 253, 255: ?'
-        - 'via w.goldberg-barry-goldwater 253 n.64: 1, 2, 3, 4'
-        - 'via w.goldberg-barry-goldwater 255 n.77: 1, 2, 3, 4'
+        - 'https://en.wikipedia.org/wiki/1968_Arizona_gubernatorial_election: 1, 2, 5, 6, 4'
+        - 'https://en.wikipedia.org/wiki/1968_United_States_Senate_election_in_Arizona: 1, 2, 5, 6, 4'
+        - 'via w.goldberg-barry-goldwater 253 n.64: 1, 2, 5, 6, 4'
+        - 'via w.goldberg-barry-goldwater 255 n.77: 1, 2, 5, 6, 4'
         - 'w.peirce-mountain-states-of-america 223: 2, 4'
+        - 'w.goldberg-barry-goldwater 253, 255: 2, 5, 4'
     tags: [state:az, name:goddard-samuel-p-jr, name:williams-jack, name:hayden-carl, name:elson-roy-l, name:goldwater-barry-m, a:place:arizona]
     time_range:
       - 1968-09-11T03:00Z
@@ -2435,7 +2438,7 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1968-pt26/pdf/GPO-CRECB-1968-pt26-1.pdf#page=423: 1, 2'
         - 'w.longley-lbjs-1968 179–80: 1'
         - 'w.clifford-counsel-to-the-president-2 557: 1'
-        - 'w.califano-triumph-and-tragedy-of 316–17: ?'
+        - 'w.califano-triumph-and-tragedy-of 316–17: 1'
     tags: [name:fortas-abe]
     time_range:
       - 1968-09-13T13:00Z
@@ -4242,7 +4245,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 255: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 529–30: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao 203: 1'
-        - 'w.chen-yi-nianpu 1209: ?'
+        - 'w.chen-yi-nianpu 1209: 1'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc+yd, polity:yd, a:polity:yd, a:polity:prc, name:dhalai-sayf-ahmad]
     time_zone: Asia/Shanghai
   - id: cal.1968-09-24.china-leadership-2
@@ -4605,16 +4608,19 @@ entries:
     date: '1968-09-26'
     thread: elections-1968-humphrey
     also: [democratic-party]
-    c: 'Night, after word of the weekend''s Gallup (Humphrey 15 points behind Nixon''s 43 percent, Wallace 21).{1} O''Brien and Humphrey: $100,000 for a half hour on national television, Monday, Sept. 30, from Salt Lake City. O''Brien had found $100,000 for buttons and stickers only on Monday.{2}'
+    c: 'Night, after word of the weekend''s Gallup (Humphrey 15 points behind Nixon''s 43 percent, Wallace 21).{1} O''Brien and Humphrey: $100,000 for a half hour on national television, Monday, Sept. 30, from Salt Lake City.{3} O''Brien had found $100,000 for buttons and stickers only on Monday.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.chester-american-melodrama]], 645–46; [[w.solberg-hubert-humphrey]], 379 (the half hour on NBC; Short''s $100,000); [[w.white-making-of-the-president-1969]], 353 (the Gallup, 43 to 28, Wallace 21); [[w.obrien-no-final-victories]], 259 (September 27: O''Brien sees an advance copy of a Gallup poll, Nixon 43, Humphrey 28, Wallace 21; $100,000 gathered for half an hour of national television; Monday, Sept. 30, from Salt Lake City, the day chosen). Check: White has Humphrey receive the poll Sept. 27. Check: the day: [[w.obrien-no-final-victories]], 259, has O''Brien see the advance copy of the Gallup poll on Sept. 27. To check: The Gallup poll, published the weekend of Sept. 28–29, 1968 (cited by [[w.chester-american-melodrama]], 645). Names: O''Brien, Humphrey, Nixon, Wallace.'
     src:
       c: 63c3c5f0
       rows:
-        - 'w.chester-american-melodrama 645–46: 1, 2'
-        - 'w.solberg-hubert-humphrey 379: 1, 2'
+        - 'w.chester-american-melodrama 645–46: 1, 3, 4'
+        - 'w.solberg-hubert-humphrey 379: 1, 3, 4'
         - 'w.white-making-of-the-president-1969 353: 1'
         - 'via x.1968-09.the-gallup-poll-published-the-weekend-of-sept-28: 1'
-        - 'w.obrien-no-final-victories 259: ?'
+        - 'w.obrien-no-final-victories 259: 1, 3'
     tags: [name:obrien-lawrence-f, name:humphrey-hubert-h, name:nixon-richard-m, name:wallace-george-c, ok:result-form, a:place:salt-lake-city]
   - id: cal.1968-09-26.elections-1968-3
     when: Sept. 26
@@ -5350,15 +5356,24 @@ entries:
     c: 'Seattle, the speech on Vietnam, by Humphrey''s account.{1} Ball''s draft;{2} O''Brien''s telegram: "Ball speech a disaster";{3} Van Dyk to draft anew.{4}'
     n: '[[w.humphrey-education-of-a-public-1976]], 401–02, 493 n.10; [[w.chester-american-melodrama]], 647–48, 741 (O''Brien with Humphrey alone in the afternoon; the night''s session in the suite); [[w.solberg-hubert-humphrey]], 381–83 (Ball''s draft; Van Dyk sent to write something quick; Rowe and Bailey at Salt Lake City; not the 2 p.m. list, Moss, or the telegram; the day "Sunday, September 30"); [[w.white-making-of-the-president-1969]], 354; [[w.bernstein-guns-or-butter]], 516 (O''Brien and Rowe the night before; Humphrey: "Give me a pad. I''m going to write this damn speech myself"); [[w.obrien-no-final-victories]], 260 (Sunday morning to Seattle, Humphrey''s hotel suite; Humphrey had read the draft and reacted much as O''Brien had; on to Salt Lake City that afternoon; the night''s discussion of the draft in Humphrey''s suite, a dozen present: Harris and O''Brien for a softer line, Rowe and Connell for the Johnson policy; Rowe: "You can''t expect to be elected President if you turn on the President you served under"; Humphrey: "Damn it, I''m on my own two feet ... This is my speech and I''ll write it myself"; he takes a pen; not Ball, Van Dyk or the 2 p.m. list). Check: Solberg dates the day "Sunday, September 30" (381; Sunday was Sept. 29). See [[cal.1968-09-30.elections-1968]]. Split under R25b and R17: Humphrey, 401, gives the meeting on the new draft its own hour ("a meeting scheduled for two o''clock that afternoon," in Seattle, before the flight to Salt Lake City), and 402 the night''s session in Salt Lake City its own (to "about two in the morning"); each is an entry of its own. Names: Humphrey, Ball, O''Brien, Van Dyk. Check the day.'
     src:
+      c: '56880224'
       rows:
         - 'w.humphrey-education-of-a-public-1976 401–02, 493 n.10: 1, 2, 3, 4'
         - 'w.chester-american-melodrama 647–48, 741: 1'
         - 'w.solberg-hubert-humphrey 381–83: 2, 4'
         - 'w.white-making-of-the-president-1969 354: 1, 2, 3, 4'
-        - 'w.bernstein-guns-or-butter 516: ?'
-        - 'w.obrien-no-final-victories 260: ?'
-      c: '56880224'
+        - 'w.bernstein-guns-or-butter 516: 4'
+        - 'w.obrien-no-final-victories 260: 1, 4'
     tags: [name:humphrey-hubert-h, name:ball-george-w, name:obrien-lawrence-f, name:van-dyk-ted, state:wa, ok:note-substance, a:place:seattle]
+    variants:
+      - unit: '4'
+        witness: w.bernstein-guns-or-butter
+        reads: Humphrey writes it himself, not Van Dyk
+        at: '516'
+      - unit: '4'
+        witness: w.obrien-no-final-victories
+        reads: Humphrey writes it himself, not Van Dyk
+        at: '260'
   - id: cal.1968-09-29.elections-1968-humphrey
     when: Sept. 29
     date: '1968-09-29'
@@ -5657,10 +5672,10 @@ entries:
       c: a061a6a9
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1968-book2/pdf/PPP-1968-book2.pdf#page=301: 1, 2'
-        - 'w.goldberg-barry-goldwater 248: ?'
         - 'https://www.govinfo.gov/content/pkg/STATUTE-82/pdf/STATUTE-82-Pg885-3.pdf: 1'
         - 'via w.goldberg-barry-goldwater 248 n.35: 1, 2'
         - 'w.peirce-mountain-states-of-america 235: 1'
+        - 'w.goldberg-barry-goldwater 248: 1'
     gloss:
       title: Estimates
       text:
@@ -6013,8 +6028,8 @@ entries:
       rows:
         - 'w.macv-command-history-1968 41–44: 1, 2, 3'
         - 'via w.macv-command-history-1968 44 n.8: 1, 2, 3'
-        - 'w.khoo-collateral-damage 49–50, 52: ?'
         - 'via x.1968-09-02.pham-van-dong-speech-drv-23rd-anniversary: 1'
+        - 'w.khoo-collateral-damage 49–50, 52: 3'
     tags: [name:pham-van-dong, a:place:hanoi, a:polity:us, a:polity:ussr, a:polity:prc]
     variants:
       - unit: '3'
@@ -6376,18 +6391,21 @@ entries:
     place: peking
     thread: china-mao
     also: [india-and-china-cultural-revolution, china-propaganda]
-    c: 'Mao, Peking: reads a *Renmin ribao* item on the Liuhe May Seventh cadre school in Qing''an county, Heilongjiang;{1} to Yao Wenyuan: print it;{2} the mass sending of cadres to labor an excellent chance to learn again; all but the old and ill, and cadres in office by turns;{3} Group to decide.{4} Printed Oct. 5.{5}'
+    c: 'Mao, Peking: reads a *Renmin ribao* item on the Liuhe May Seventh cadre school in Qing''an county, Heilongjiang;{1} to Yao Wenyuan: print it;{2} the mass sending of cadres to labor an excellent chance to learn again;{6} all but the old and ill, and cadres in office by turns;{7} Group to decide.{4} Printed Oct. 5.{5}'
+    cut_from:
+      '6': '3'
+      '7': '3'
     n: '[[w.zedong-mao-zedong-nianpu]], VI, Sept. 30, 1968. [[w.zhou-enlai-nianpu-1949-2020]], III, 256 (Sept. 30, 1968; the school''s item, Mao''s note and its printing Oct. 5); [[w.jianguo-yilai-mao-zedong]], XIX, 341–43 (Sept. 30, 1968; Mao''s note of Sept. 30 to Yao Wenyuan, on the item in the *Wenhua da geming qingkuang huibian* no. 628 of Sept. 29, ''The Liuhe May Seventh cadre school finds a new road for the revolutionization of the organs''; the school, at Qing''an county, Heilongjiang, has 141 students; printed Oct. 5); [[w.mao-zedong-zhuan]], VI, ch. 77 n.29 (Sept. 30 by the note, Mao''s comment on the article ''The Liuhe May Seventh cadre school finds a new road for making offices revolutionary'' 《柳河“五·七”干校为机关革命化走出条新路》: the sending of the broad mass of cadres to labor is an excellent chance for them to learn again, and should be done except by the old, weak, sick and disabled; cadres in office should also be sent down in batches; the book puts this among a run of survey reports Mao had printed in Aug. and Sept., some with his editors'' notes, and gives no place for the school, n.29). [[w.dikotter-cultural-revolution]], 202–03 n.35 (Mao gives the experiment his seal: "sending vast numbers of cadres to work in the countryside provides them with an excellent second chance to study"). Made public: the words on sending cadres to labor, [[w.renmin-ribao]], Oct. 5, 1968 (an editors'' note quoting Mao; cited by [[w.jianguo-yilai-mao-zedong]], XIX, 342 n.1; not seen); the rest, in part [[w.xianzhi-mao-zedong-zhuan-1949]] (2003; marking not seen), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 77 n.29), the whole [[w.zedong-mao-zedong-nianpu]], VI, Sept. 30, 1968 (2013; marking not seen). Check: whether the note of Oct. 5 quotes more of the comment than the words on labor. Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it. To check: Renmin ribao chief editors'' office, Cultural Revolution situation digest (Wenhua da geming qingkuang huibian 文化大革命情况汇编) no. 628, Sept. 29, 1968: ''The Liuhe May Seventh cadre school finds a new road for the revolutionization of the organs'' (Liuhe ''Wu Qi'' ganxiao wei jiguan geminghua zouchu yi tiao xin lu 柳河“五七”干校为机关革命化走出条新路): the farm at Liuhe, Qing''an county, set up by the Heilongjiang Revolutionary Committee, 141 students, over 3,000 mu; printed Oct. 5 with an editors'' note quoting Mao (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 342 n.1); Mao Zedong 毛泽东, comment on the article ''The Liuhe May Seventh cadre school finds a new road for making offices revolutionary'' 《柳河“五·七”干校为机关革命化走出条新路》 (manuscript 手稿), Sept. 30, 1968 (cited by [[w.mao-zedong-zhuan]], VI, ch. 77 n.29). Names: Mao Zedong, Yao Wenyuan.'
     src:
       c: fb2862af
       rows:
-        - 'w.zedong-mao-zedong-nianpu VI, Sept. 30, 1968: 1, 2, 3, 4, 5'
-        - 'w.zhou-enlai-nianpu-1949-2020 III, 256: 1, 3'
-        - 'w.jianguo-yilai-mao-zedong XIX, 341–43: 1, 2, 3, 4'
-        - 'via w.jianguo-yilai-mao-zedong XIX, 342 n.1: 1, 2, 3, 4, 5'
-        - 'w.mao-zedong-zhuan VI, ch. 77 n.29: 3'
-        - 'via w.mao-zedong-zhuan VI, ch.77 n.29: 3'
-        - 'w.dikotter-cultural-revolution 202–03 n.35: ?'
+        - 'w.zedong-mao-zedong-nianpu VI, Sept. 30, 1968: 1, 2, 6, 7, 4, 5'
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 256: 1, 6, 7'
+        - 'w.jianguo-yilai-mao-zedong XIX, 341–43: 1, 2, 6, 7, 4'
+        - 'via w.jianguo-yilai-mao-zedong XIX, 342 n.1: 1, 2, 6, 7, 4, 5'
+        - 'w.mao-zedong-zhuan VI, ch. 77 n.29: 6, 7'
+        - 'via w.mao-zedong-zhuan VI, ch.77 n.29: 6, 7'
+        - 'w.dikotter-cultural-revolution 202–03 n.35: 6'
     tags: [polity:prc, name:mao-zedong, name:yao-wenyuan, vis:only:prc, a:place:peking, a:place:heilongjiang]
   - id: cal.1968-09.china-leadership
     when: Sept.

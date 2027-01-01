@@ -431,7 +431,7 @@ entries:
         - 'https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-william-fulbright-april-1-1968: 1'
         - 'w.clifford-counsel-to-the-president-2 528: 1'
         - 'w.cosmas-joint-chiefs-of-staff 175: 1, 2'
-        - 'w.rusk-as-i-saw-it-1990 483: ?'
+        - 'w.rusk-as-i-saw-it-1990 483: 1'
     tags: [name:wheeler-earle, place:thanh-hoa, a:place:thanh-hoa]
   - id: cal.1968-04-01.elections-1968-johnson-4
     when: Apr. 1
@@ -648,9 +648,9 @@ entries:
         - 'via w.zelizer-taxing-america 273 n.79a: 2'
         - 'via w.zelizer-taxing-america 273 n.79b: 2'
         - 'via w.zelizer-taxing-america 273 n.79c: 2'
-        - 'w.califano-triumph-and-tragedy-of 271: ?'
-        - 'w.zelizer-fierce-urgency-of-now 295: ?'
         - 'w.bernstein-guns-or-butter 374: 1'
+        - 'w.califano-triumph-and-tragedy-of 271: 1'
+        - 'w.zelizer-fierce-urgency-of-now 295: 1'
     tags: [name:smathers-george-a, name:williams-john-j, name:mills-wilbur-d, bill:reca-1968]
     time_range:
       - 1968-04-02T19:00Z
@@ -658,6 +658,11 @@ entries:
     time_band: workday afternoon
     time_zone: America/New_York
     range_basis: kind
+    variants:
+      - unit: '1'
+        witness: w.zelizer-fierce-urgency-of-now
+        reads: 53-35
+        at: '295'
   - id: cal.1968-04-02.crime-and-hijacking
     when: Apr. 2
     date: '1968-04-02'
@@ -1106,9 +1111,9 @@ entries:
         - 'w.dallek-flawed-giant 537: 1'
         - 'w.van-kien-dang-toan XXIX, 201–3: 1'
         - 'w.lich-su-khang-chien-chong-my V, 331: 1'
-        - 'w.khoo-collateral-damage 39, 41: ?'
-        - 'w.friedman-shadow-cold-war 169–70: ?'
         - 'w.gaulle-discours-et-messages-5 chronology, 1968: 1'
+        - 'w.khoo-collateral-damage 39, 41: 1'
+        - 'w.friedman-shadow-cold-war 169–70: 1'
     tags: [name:johnson-lyndon-b, ok:note-substance, a:place:hanoi, a:polity:drv, a:polity:us, a:place:vientiane, a:place:geneva]
     short: Hanoi's answer
     variants:
@@ -1249,7 +1254,7 @@ entries:
         - 'w.frankum-like-rolling-thunder 61: 1'
         - 'w.cosmas-joint-chiefs-of-staff 176–77: 1'
         - 'via w.cosmas-joint-chiefs-of-staff 177 n.13: 1'
-        - 'w.rusk-as-i-saw-it-1990 483: ?'
+        - 'w.rusk-as-i-saw-it-1990 483: 1'
     tags: [name:clifford-clark]
   - id: cal.1968-04-03.elections-1968
     when: Apr. 3
@@ -1690,18 +1695,22 @@ entries:
     time: 1968-04-03T20:15Z
     place: washington
     thread: vietnam-paris
-    c: 'Johnson with his advisers, 3:15 p.m., on the answer to Hanoi.{2} Katzenbach: say the allies are consulted, and answer affirmatively, with no "public appearance of hesitancy."{3} Rostow: "We can improve the pace of the negotiations by military means." Johnson would not change the bombing order in the North: "It''s easier to satisfy Ho Chi Minh than it is Fulbright." Katzenbach, Clifford and Goldberg withdraw to work on the statement.{4}'
+    c: 'Johnson with his advisers, 3:15 p.m., on the answer to Hanoi.{2} Katzenbach: say the allies are consulted, and answer affirmatively, with no "public appearance of hesitancy."{3} Rostow: "We can improve the pace of the negotiations by military means."{5} Johnson would not change the bombing order in the North: "It''s easier to satisfy Ho Chi Minh than it is Fulbright."{7} Katzenbach, Clifford and Goldberg withdraw to work on the statement.{8}'
     cut_from:
       '2': '1'
       '3': '1'
       '4': '1'
+      '5': '4'
+      '6': '4'
+      '7': '6'
+      '8': '6'
     n: '[FRUS 1964–68, VI, doc. 178](https://history.state.gov/historicaldocuments/frus1964-68v06/d178) (Tom Johnson''s notes, 3:15–5:05 p.m.). [[w.clifford-counsel-to-the-president-2]], 529 (the argument over the answer; Rostow''s suggestion rejected; the statement drafted by Katzenbach and Clifford); [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Apr. 3, 1968 (North Vietnam''s agreeing to negotiate). Made public: [[w.clifford-counsel-to-the-president-2]] (1991). See [[cal.1968-04-03.vietnam]]. Names: Johnson, Katzenbach, Rostow, Fulbright, Clifford, Goldberg, Hồ Chí Minh.'
     src:
       c: 97a47c56
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d178: 2, 3, 4'
-        - 'w.clifford-counsel-to-the-president-2 529: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d178: 2, 3, 5, 7, 8'
         - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Apr. 3, 1968: ?'
+        - 'w.clifford-counsel-to-the-president-2 529: 2, 5, 8'
     tags: [name:johnson-lyndon-b, name:katzenbach-nicholas, name:rostow-walt-w, name:fulbright-j-william, name:clifford-clark, name:goldberg-arthur-j, ok:name-untagged, name:ho-chi-minh, a:place:hanoi]
     time_zone: America/New_York
     variants:
@@ -1732,10 +1741,10 @@ entries:
     src:
       c: a4122624
       rows:
-        - 'w.report-of-the-department 26–27: ?'
         - 'w.hsca-final-report 289, 298: ?'
         - 'w.hsca-final-report 417–18: 2, 3, 4'
         - 'via w.hsca-final-report 417 n.48: 3'
+        - 'w.report-of-the-department 26–27: 3'
     tags: [name:lawson-james-m-jr, name:king-martin-luther-jr, name:mrs-thomas-matthews, name:g-p-tines, name:edward-e-redditt, name:w-p-huston, name:don-h-smith, a:place:memphis]
     time_zone: America/Chicago
   - id: cal.1968-04-03.king-memphis-6
@@ -2039,13 +2048,13 @@ entries:
         - 'via w.schlesinger-robert-kennedy-and-his 875 n.84: 2'
         - 'w.palermo-in-his-own-right 179–81: 1, 2'
         - 'w.thomas-robert-kennedy 366–67: 1, 2'
-        - 'w.shesol-mutual-contempt 447: ?'
         - 'w.zelizer-fierce-urgency-of-now 296: 1, 2'
-        - 'w.wofford-of-kennedys-and-kings 201–02: ?'
         - 'w.witcover-85-days 139–42: 1'
         - 'w.purdum-idea-whose-time-has-2014 333–34: 1'
-        - 'w.farrell-richard-nixon 322: ?'
-        - 'w.black-richard-m-nixon 522: ?'
+        - 'w.shesol-mutual-contempt 447: 2'
+        - 'w.wofford-of-kennedys-and-kings 201–02: 1, 2'
+        - 'w.farrell-richard-nixon 322: 2'
+        - 'w.black-richard-m-nixon 522: place'
     tags: [name:kennedy-robert-f, name:king-martin-luther-jr, state:in, city:indianapolis, a:place:indianapolis]
     short: Indianapolis
     time_range:
@@ -2104,7 +2113,7 @@ entries:
       c: d3f2704a
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 874: 1, 2'
-        - 'w.witcover-85-days 139: ?'
+        - 'w.witcover-85-days 139: 2'
     tags: [name:kennedy-robert-f, a:place:muncie]
     time_range:
       - 1968-04-04T17:00Z
@@ -2238,7 +2247,10 @@ entries:
     date: '1968-04-04'
     place: memphis
     thread: king-memphis
-    c: 'Memphis, the federal district court, *City of Memphis v. King*, Judge Bailey Brown.{1} Holloman, director of fire and police: King cannot control a march. Lawson: "There will be no sticks in any march."{2} Young on nonviolence.{3} Chauncey Eskridge, SCLC''s general counsel, argues that the injunction be lifted; the court decides to permit a demonstration, restricting the marchers'' number and route.{4}'
+    c: 'Memphis, the federal district court, *City of Memphis v. King*, Judge Bailey Brown.{1} Holloman, director of fire and police: King cannot control a march. Lawson: "There will be no sticks in any march."{2} Young on nonviolence.{3} Chauncey Eskridge, SCLC''s general counsel, argues that the injunction be lifted;{5} the court decides to permit a demonstration, restricting the marchers'' number and route.{6}'
+    cut_from:
+      '5': '4'
+      '6': '4'
     n: '[[w.branch-at-canaans-edge]], 759–63; [[w.young-easy-burden]], 463–64 (Young''s testimony, more than an hour, on the training and the philosophy of nonviolence; the hearing over about 4 p.m.); [[w.hsca-final-report]], 282 (Eskridge argues before Judge Brown that the injunction be lifted; not Holloman, Lawson or Young); [[w.hsca-final-report]], 282–83. To check: the transcript of the hearing, *City of Memphis v. King*, No. C-68-80 (W.D. Tenn. Apr. 4, 1968), Holloman''s testimony, 81–84, 94–95, Young''s, 192, 205 (cited by [[w.branch-at-canaans-edge]], 759–62); [[w.beifuss-at-the-river-i]], 272, 284–85 (cited by [[w.branch-at-canaans-edge]], 759); Testimony of Frank C. Holloman in City of Memphis v. Martin Luther King, Jr. et al., U.S. District Court for the Western District of Tennessee, Case No. C-68-80, April 4, 1968, p. 58, transcript courtesy of Charles F. Newman (cited by [[w.branch-at-canaans-edge]], 759); Remarks of the court and testimony of ChiefJ.C. MacDonald, in ibid., pp. 81–84, 94–95 (cited by [[w.branch-at-canaans-edge]], 759); [[w.frank-american-death]], 72 (cited by [[w.branch-at-canaans-edge]], 759); Testimony of James Lawson in City ofMemphis v. Martin Luther King, Jr. et al., U.S. District Court for the Western District of Tennessee, Case No. C-68-80, April 4, 1968, pp. 146, 166, transcript courtesy of Charles F Newman (cited by [[w.branch-at-canaans-edge]], 760); Testimony of Andrew Young in City ofMemphis v. Martin Luther King, Jr. et al., U.S. District Court for the Western District of Tennessee, Case No. C-68-80, April 4, 1968, pp. 168–207, transcript courtesy of Charles F. Newman (cited by [[w.branch-at-canaans-edge]], 762); [[w.young-easy-burden]], 463–64 (cited by [[w.branch-at-canaans-edge]], 764); Blackside, Inc., Eyes on the Prize I]—America at the Racial Crossroads, 1965 to 1985, Vol. IV, "The Promised Land (1967–68)" (cited by [[w.branch-at-canaans-edge]], 764); Citizen King, a Roja Production for The American Experience, PBS, 2004 (cited by [[w.branch-at-canaans-edge]], 764); [[w.garrow-bearing-the-cross]], 622–23 (cited by [[w.branch-at-canaans-edge]], 764); [[w.posner-killing-the-dream]], 23–24 (cited by [[w.branch-at-canaans-edge]], 764); Kotz, Judgment, pests (cited by [[w.branch-at-canaans-edge]], 764). See [[cal.1968-04-03.king]]. Names: Lawson, Young, King, Eskridge. Names: Bailey Brown, Holloman.'
     src:
       c: '25742782'
@@ -2253,8 +2265,8 @@ entries:
         - 'via x.2004.citizen-king-a-roja-production-for: 1, 2, 3'
         - 'via x.undated.kotz-judgment-pests: 1, 2, 3'
         - 'w.young-easy-burden 463–64: 1, 3'
-        - 'w.hsca-final-report 282: ?'
-        - 'w.hsca-final-report 282–83: 4'
+        - 'w.hsca-final-report 282–83: 5, 6'
+        - 'w.hsca-final-report 282: 1, 5'
     tags: [name:lawson-james-m-jr, name:young-andrew-j-jr, name:king-martin-luther-jr, state:tn, city:memphis, a:place:memphis, name:chauncey-eskridge, name:bailey-brown, name:frank-holloman]
     time_range:
       - 1968-04-04T15:00Z
@@ -3231,27 +3243,32 @@ entries:
     place: washington
     thread: king
     part_of: cal.1968-04-04.king
-    c: 'Washington. Christian brings word of King''s death at 8:20 p.m.; Johnson cancels his appearance at the Democrats'' fund-raising dinner.{2} 9:07 p.m.: "I ask every citizen to reject the blind violence that has struck Dr. King, who lived by nonviolence"; his trip to Hawaii put off.{3} He sends Ramsey Clark, Roger Wilkins and Clifford Alexander to Memphis, telling Clark the FBI must catch the killer. "Everything we''ve gained in the last few days we''re going to lose tonight."{4}'
+    c: 'Washington.{5} Christian brings word of King''s death at 8:20 p.m.;{6} Johnson cancels his appearance at the Democrats'' fund-raising dinner.{7} 9:07 p.m.: "I ask every citizen to reject the blind violence that has struck Dr. King, who lived by nonviolence";{8} his trip to Hawaii put off.{9} He sends Ramsey Clark, Roger Wilkins and Clifford Alexander to Memphis, telling Clark the FBI must catch the killer. "Everything we''ve gained in the last few days we''re going to lose tonight."{4}'
     cut_from:
       '2': '1'
       '3': '1'
       '4': '1'
+      '5': '2'
+      '6': '2'
+      '7': '2'
+      '8': '3'
+      '9': '3'
     n: 'Statement by the President on the Assassination of Dr. Martin Luther King, Jr., [1968–69 Pub. Papers 493](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=571) (Apr. 4, 1968) (the statement). [President''s Daily Diary, Apr. 4, 1968](https://catalog.archives.gov/id/192476), images 11, 12, 13, 15 (LBJ Library; National Archives Catalog). [[w.califano-triumph-and-tragedy-of]], 273–74 (word of the death at 8:20; Hawaii put off; Clark, Wilkins and Alexander sent; "Everything we''ve gained"); [[w.longley-lbjs-1968]], 108–10 (word of the death at 8:20; the statement; Hawaii put off); [[w.kotz-judgment-days]], 414–15 (Christian''s word at 8:20; the dinner and Hawaii given up); [[w.mcpherson-political-education]], 364 (the statement); [[w.johnson-white-house-diary]], 647–48 (the statement on television; the dinner and Hawaii put off); [[w.dallek-flawed-giant]], 533 ("Everything we''ve gained"). See [[cal.1968-04-04.king]]. Names: Johnson, Christian, Clark, Wilkins, Alexander, King.'
     src:
       c: 0614a977
       rows:
-        - 'https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=571: 2, 3, 4'
-        - 'https://catalog.archives.gov/id/192476: 2, 3, 4'
-        - 'w.califano-triumph-and-tragedy-of 273–74: 2, 3, 4'
-        - 'w.longley-lbjs-1968 108–10: ?'
-        - 'w.kotz-judgment-days 414–15: ?'
-        - 'w.mcpherson-political-education 364: ?'
-        - 'w.johnson-white-house-diary 647–48: ?'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=571: 5, 6, 7, 8, 9, 4'
+        - 'https://catalog.archives.gov/id/192476: 5, 6, 7, 8, 9, 4'
+        - 'w.califano-triumph-and-tragedy-of 273–74: 5, 6, 7, 8, 9, 4'
         - 'w.dallek-flawed-giant 533: 4'
+        - 'w.longley-lbjs-1968 108–10: 6, 8, 9'
+        - 'w.kotz-judgment-days 414–15: 6, 7, 9'
+        - 'w.mcpherson-political-education 364: 8'
+        - 'w.johnson-white-house-diary 647–48: 7, 8, 9'
     tags: [name:johnson-lyndon-b, name:christian-george, name:clark-ramsey, name:wilkins-roger-w, name:alexander-clifford-l-jr, name:king-martin-luther-jr, a:place:washington, a:place:hawaii, a:place:memphis]
     time_zone: America/New_York
     variants:
-      - unit: '3'
+      - unit: '8.9'
         witness: w.johnson-white-house-diary
         reads: '"struck down Dr. King" (for "struck Dr. King")'
         at: '648'
@@ -3460,12 +3477,12 @@ entries:
         - 'https://www.presidency.ucsb.edu/documents/proclamation-3840-law-and-order-the-washington-metropolitan-area: 1, 2, 3'
         - 'w.longley-lbjs-1968 118–22: 2'
         - 'w.mcpherson-political-education 365–66: 1, 2'
-        - 'w.califano-triumph-and-tragedy-of 278–79: ?'
-        - 'w.zelizer-fierce-urgency-of-now 296: ?'
-        - 'w.johnson-white-house-diary 651–52: ?'
         - 'w.califano-triumph-and-tragedy-of 278: 4, 5'
         - 'w.drea-mcnamara-clifford-and-the-2011 284–85: 6'
-        - 'w.buchanan-greatest-comeback 240: ?'
+        - 'w.califano-triumph-and-tragedy-of 278–79: 2, 4, 5'
+        - 'w.zelizer-fierce-urgency-of-now 296: 2'
+        - 'w.johnson-white-house-diary 651–52: place'
+        - 'w.buchanan-greatest-comeback 240: 2'
     tags: [name:johnson-lyndon-b, name:washington-walter-e, state:dc, city:washington, name:vance-cyrus, name:califano-joseph-a-jr, name:christopher-warren, ok:note-substance, a:place:washington]
     time_range:
       - 1968-04-05T14:00Z
@@ -3507,10 +3524,10 @@ entries:
         - 'via w.longley-lbjs-1968 114 n.33: 1'
         - 'w.mcpherson-political-education 364–65: 1'
         - 'w.clifford-counsel-to-the-president-2 531: 1, 3'
-        - 'w.califano-triumph-and-tragedy-of 275–76: ?'
-        - 'w.kotz-judgment-days 416: ?'
         - 'w.bernstein-guns-or-butter 496: ?'
-        - 'w.dallek-flawed-giant 534: ?'
+        - 'w.califano-triumph-and-tragedy-of 275–76: 1, 2, 3, 6'
+        - 'w.kotz-judgment-days 416: 1, 6'
+        - 'w.dallek-flawed-giant 534: 2, 3'
     tags: [name:johnson-lyndon-b, name:reynolds-james-j, name:mccormack-john-w, a:place:memphis]
     time_zone: America/New_York
   - id: cal.1968-04-05.king-11
@@ -3534,17 +3551,27 @@ entries:
     place: cleveland
     thread: robert-kennedy-campaign
     also: [king, elections-1968]
-    c: 'Cleveland, the City Club, the day after King''s murder. Robert Kennedy on violence: "What has violence ever accomplished? What has it ever created?"{1} And "the violence of institutions" against the poor. "Violence breeds violence, repression brings retaliation, and only a cleaning of our whole society can remove this sickness from our soul."{2}'
+    c: 'Cleveland, the City Club, the day after King''s murder.{3} Robert Kennedy on violence: "What has violence ever accomplished? What has it ever created?"{4} And "the violence of institutions" against the poor.{5} "Violence breeds violence, repression brings retaliation, and only a cleaning of our whole society can remove this sickness from our soul."{6}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '2'
+      '6': '2'
     n: '[[w.schlesinger-robert-kennedy-and-his]], 877; [[w.palermo-in-his-own-right]], 182–83 (the City Club, at the asking of Cleveland''s Negro leaders; "the violence of institutions"); [[w.sorensen-counselor]], 463–64 (Sorensen''s notes, read to Kennedy by telephone the night before, "a portion of his moving address the next day," inserted by his staff into their draft that night: "What has violence ever accomplished?"; "violence breeds violence, repression brings retaliation, and only a cleansing of our whole society can remove this sickness from our soul"; Sorensen''s account, written in 2008; not the City Club or the words as delivered); [[w.witcover-85-days]], 142–44 (the City Club of Cleveland; the quotations). To check: Robert Kennedy, speech at the Cleveland City Club, Apr. 5, 1968, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 877 n.5). See [[cal.1968-04-04.robert-kennedy]]. Names: Robert Kennedy, King.'
     src:
       c: 8f38eaa5
       rows:
-        - 'w.schlesinger-robert-kennedy-and-his 877: 1, 2'
-        - 'via w.schlesinger-robert-kennedy-and-his 877 n.5: 1, 2'
-        - 'w.palermo-in-his-own-right 182–83: 1'
-        - 'w.sorensen-counselor 463–64: ?'
-        - 'w.witcover-85-days 142–44: ?'
+        - 'w.schlesinger-robert-kennedy-and-his 877: 3, 4, 5, 6'
+        - 'via w.schlesinger-robert-kennedy-and-his 877 n.5: 3, 4, 5, 6'
+        - 'w.palermo-in-his-own-right 182–83: 3, 4'
+        - 'w.sorensen-counselor 463–64: 4, 6'
+        - 'w.witcover-85-days 142–44: 3, 4, 5, 6'
     tags: [name:kennedy-robert-f, name:king-martin-luther-jr, state:oh, a:place:cleveland]
+    variants:
+      - unit: '6'
+        witness: w.sorensen-counselor
+        reads: '"cleansing", not "cleaning"'
+        at: 463–64
   - id: cal.1968-04-05.robert-kennedy-2
     when: Apr. 5
     date: '1968-04-05'
@@ -3829,7 +3856,13 @@ entries:
     date: '1968-04-06'
     place: chicago
     thread: civil-disorders-king
-    c: Chicago's West Side, rioting from Apr. 5.{1} Acting Governor Shapiro asks for troops, Apr. 6;{2} Executive Order 11404, Apr. 7.{3} The dead in Chicago, 11 (Check the count).{4} The Guard on the streets Apr. 6 cannot cope; that evening the mayor and the governor ask for federal troops, and Califano brings the proclamation to Johnson, who signs it lying in bed. The federalized Illinois Guard and Army troops from Fort Hood and Fort Carson, under General Mather, come in at O'Hare and Glenview the morning of Apr. 7. Daley sets a curfew for those under 21, 7 p.m. to 6 a.m. The mayor lifts the emergency the Wednesday after. Losses over $14 million, about 3,000 arrested.{5}
+    c: Chicago's West Side, rioting from Apr. 5.{1} Acting Governor Shapiro asks for troops, Apr. 6;{2} Executive Order 11404, Apr. 7.{3} The dead in Chicago, 11 (Check the count).{4} The Guard on the streets Apr. 6 cannot cope;{6} that evening the mayor and the governor ask for federal troops, and Califano brings the proclamation to Johnson, who signs it lying in bed.{7} The federalized Illinois Guard and Army troops from Fort Hood and Fort Carson, under General Mather, come in at O'Hare and Glenview the morning of Apr. 7.{9} Daley sets a curfew for those under 21, 7 p.m. to 6 a.m. The mayor lifts the emergency the Wednesday after. Losses over $14 million, about 3,000 arrested.{10}
+    cut_from:
+      '6': '5'
+      '7': '5'
+      '8': '5'
+      '9': '8'
+      '10': '8'
     n: 'Telegram to the Acting Governor of Illinois, [1968–69 Pub. Papers 497](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=575) (Apr. 6, 1968); [Executive Order 11404](https://www.presidency.ucsb.edu/documents/executive-order-11404-providing-for-the-restoration-law-and-order-the-state-illinois) (Apr. 7, 1968); [Johnson and Daley, 5:19 p.m., Apr. 6](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-richard-daley-april-6-1968), Conversation WH6804-01-12910 (Miller Center); [President''s Daily Diary, Apr. 6, 1968](https://catalog.archives.gov/id/192478), images 4, 5 (LBJ Library; National Archives Catalog). [[w.longley-lbjs-1968]], 126–27 (Christopher''s call, 1 a.m.; the order signed in bed, by Califano''s account); [[w.rights-in-conflict-convention-week]], 13, 29 (the rioting, from Apr. 5); [[w.califano-triumph-and-tragedy-of]], 280 (the proclamation and order signed in bed that evening); [[w.bernstein-guns-or-butter]], 497 (Califano brings the proclamation to Johnson in bed; troops from Fort Hood and Fort Carson Apr. 7; the curfew; $14 million in losses, about 3,000 arrests); [[w.drea-mcnamara-clifford-and-the-2011]], 286 (some 6,800 guardsmen federalized Apr. 7, under Task Force 111; calm by the evening of Apr. 9); [[w.cohen-american-pharaoh]], 453–54; [[w.nixon-rn]], 301 (Chicago, the next day: a long stretch of downtown stores pillaged; the Guard called out); [[w.bernstein-guns-or-butter]], 497. Check: Cohen and Taylor date Daley''s request to Shapiro for the Guard Apr. 5, 2 p.m., and give at least eleven dead (453–54). See [[cal.1968-04-04.civil-disorders]]. Names: Shapiro, Daley, Johnson, Califano.'
     src:
       c: efba116a
@@ -3841,11 +3874,11 @@ entries:
         - 'w.longley-lbjs-1968 126–27: 2, 3'
         - 'via w.longley-lbjs-1968 126 n.70: 2'
         - 'w.rights-in-conflict-convention-week 13, 29: 1'
-        - 'w.califano-triumph-and-tragedy-of 280: ?'
-        - 'w.drea-mcnamara-clifford-and-the-2011 286: ?'
         - 'w.cohen-american-pharaoh 453–54: 1, 4'
         - 'w.nixon-rn 301: 1'
-        - 'w.bernstein-guns-or-butter 497: 5'
+        - 'w.bernstein-guns-or-butter 497: 6, 7, 9, 10'
+        - 'w.califano-triumph-and-tragedy-of 280: 3, 7'
+        - 'w.drea-mcnamara-clifford-and-the-2011 286: 9'
     tags: [name:shapiro-samuel-h, name:daley-richard-j, name:johnson-lyndon-b, state:il, city:chicago, name:califano-joseph-a-jr, a:place:chicago, a:place:illinois]
     variants:
       - unit: '4'
@@ -4179,7 +4212,7 @@ entries:
       rows:
         - 'w.longley-lbjs-1968 113–14, 123, 129: 1, 2'
         - 'w.mcpherson-political-education 366–69: 1'
-        - 'w.califano-triumph-and-tragedy-of 280–81: ?'
+        - 'w.califano-triumph-and-tragedy-of 280–81: 1'
     tags: [name:johnson-lyndon-b, name:busby-horace, name:mcpherson-harry, name:nixon-richard-m]
   - id: cal.1968-04-07.robert-kennedy
     when: Apr. 7
@@ -4672,13 +4705,19 @@ entries:
     place: atlanta
     thread: elections-1968
     also: [robert-kennedy-campaign]
-    c: 'Atlanta, before leaving.{1} Robert Kennedy with Negro entertainers; each says what he is doing for the movement. Cosby: "This is a lot of shit! I''m going to leave." Kennedy says little. By Julian Bond''s account.{2}'
+    c: 'Atlanta, before leaving.{1} Robert Kennedy with Negro entertainers;{3} each says what he is doing for the movement. Cosby: "This is a lot of shit! I''m going to leave."{5} Kennedy says little.{6} By Julian Bond''s account.{7}'
+    cut_from:
+      '3': '2'
+      '4': '2'
+      '5': '4'
+      '6': '4'
+      '7': '4'
     n: '[[w.schlesinger-robert-kennedy-and-his]], 878; [[w.witcover-85-days]], 146 (the night before the funeral, a hotel suite in Atlanta, about 10:30 p.m.: Cosby, Sammy Davis Jr., Nancy Wilson, Belafonte, Poitier, Alan King, Gazzara; Kennedy "sat in a corner and listened"; not the words or Bond). The day and the hour: Witcover, 146 (read), about 10:30 p.m. the night before the funeral, "about ninety minutes" after the 9 p.m. meeting ([[cal.1968-04-08.robert-kennedy-campaign-decision]]), the meeting with King''s associates after it; Thomas, 368, has the abuse from civil rights leaders and celebrities "the night before" too; the funeral was Apr. 9. To check: [[w.stein-american-journey]], 260–61 (cited by [[w.schlesinger-robert-kennedy-and-his]], 878 n.11). See [[cal.1968-04-09.robert-kennedy]]. Names: Robert Kennedy, Bond.'
     src:
       c: 6b9a8b6d
       rows:
-        - 'w.schlesinger-robert-kennedy-and-his 878: 1, 2'
-        - 'w.witcover-85-days 146: ?'
+        - 'w.schlesinger-robert-kennedy-and-his 878: 1, 3, 5, 6, 7'
+        - 'w.witcover-85-days 146: 1, 3, 6'
     tags: [name:kennedy-robert-f, name:bond-julian, a:place:atlanta]
     variants:
       - unit: '1'
@@ -4703,7 +4742,7 @@ entries:
         - 'via w.schlesinger-robert-kennedy-and-his 879 n.13: 1, 2, 3'
         - 'w.thomas-robert-kennedy 368: 2'
         - 'w.young-easy-burden 486: 1, 2'
-        - 'w.witcover-85-days 146: ?'
+        - 'w.witcover-85-days 146: 2'
     tags: [name:kennedy-robert-f, name:young-andrew-j-jr, name:abernathy-ralph-david, state:ga, city:atlanta, name:williams-hosea, a:place:atlanta]
     variants:
       - unit: '1'
@@ -5012,17 +5051,20 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     also: [soviet-union-czechoslovakia]
-    c: 'Moscow.{1} The plenum of the Central Committee. Brezhnev reports on the international situation and the CPSU''s struggle for the unity of the world communist movement. His marks of the speakers: Grishin; Shelest, to make public that Maurer laid a wreath at Mannerheim''s grave; Kunayev on a Chinese television center near the border; Tolstikov on admission to the colleges; Masherov, Rashidov, Katushev and others.{2} Grishin tells the April plenum that the Mao Zedong clique''s policy breaks China away from the socialist system and turns it into an anti-Soviet and anti-socialist force, and that the Chinese leaders'' shameless anti-Soviet acts have surprised even the American ruling clique.{3}'
+    c: 'Moscow.{1} The plenum of the Central Committee. Brezhnev reports on the international situation and the CPSU''s struggle for the unity of the world communist movement.{4} His marks of the speakers: Grishin; Shelest, to make public that Maurer laid a wreath at Mannerheim''s grave; Kunayev on a Chinese television center near the border; Tolstikov on admission to the colleges; Masherov, Rashidov, Katushev and others.{5} Grishin tells the April plenum that the Mao Zedong clique''s policy breaks China away from the socialist system and turns it into an anti-Soviet and anti-socialist force, and that the Chinese leaders'' shameless anti-Soviet acts have surprised even the American ruling clique.{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 302–03 (№ 72, Brezhnev''s notes at the plenum, Apr. 9–10), 339 nn.45–46 (the editors: the report; the plenum of Apr. 9–10). [[w.brezhnev-rabochie-i-dnevnikovye]], II, 250 (the secretaries'' record, Apr. 9–10: Brezhnev at the plenum Apr. 9, 10 to 2, where he speaks, and 4 to 6:30; Apr. 10, 10 to 2:30 and 4 to 6:30); [[w.schattenberg-brezhnev]], 175, 179 (the plenum of April 1968; Katushev made a Secretary; 175 n.31); [[w.friedman-shadow-cold-war]], 160 (Brezhnev: about 600 Soviet military advisers sent to the UAR, on strategy and tactics; more military aid only with more political ties and influence); [[w.friedman-shadow-cold-war]], 171 (Brezhnev on unrest in the United States, American society nearly split on the war; Soviet propaganda to make the world hear Soviet support of the "democratic forces"); [[w.danhui-1959-1973]], 242. Made public: 2016. To check: the plenum''s stenogram; the notes are Brezhnev''s marks of the speakers, not their words; RGANI, f. 2, op. 3, d. 94, l. 71–72 (fourth session, April plenum 1968) (cited by [[w.schattenberg-brezhnev]], 175 n.31); Brezhnev speech at Communist Party plenum, April 9–10, 1968, RGANI f.2 o.3 d.95, 49 (cited by [[w.friedman-shadow-cold-war]], 160 n.53a); [[w.daigle-limits-of-detente]], 15 (cited by [[w.friedman-shadow-cold-war]], 160 n.53b); Brezhnev speech at Communist Party plenum, April 9–10, 1968, RGANI f.2 o.3 d.95, 26–35 (cited by [[w.friedman-shadow-cold-war]], 171 n.109). Names: Brezhnev, Grishin, Shelest, Maurer, Kunayev, Katushev, Masherov, Rashidov, Tolstikov.'
     src:
       c: 10c39ad8
       rows:
-        - 'w.brezhnev-rabochie-i-dnevnikovye II, 250: ?'
         - 'w.schattenberg-brezhnev 175, 179: 1'
         - 'w.friedman-shadow-cold-war 160: ?'
         - 'via x.1968-04-09.brezhnev-speech-communist-party-plenum-april-9-10: ?'
         - 'w.friedman-shadow-cold-war 171: ?'
         - 'w.danhui-1959-1973 242: 3'
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 250: 4'
     tags: [polity:ussr, name:brezhnev-leonid, name:shelest-petro-y, name:maurer-ion-gheorghe, name:katushev-konstantin-f, name:grishin, name:kunaev, name:masherov, name:rashidov, a:place:moscow, a:polity:prc, name:tolstikov]
   - id: cal.1968-04-09.china-leadership
     when: Apr. 9
@@ -5202,8 +5244,8 @@ entries:
         - 'via x.1968-04-11.new-york-times-april-11-1968: 1, 2, 3, 4, 5'
         - 'w.zelizer-fierce-urgency-of-now 296: 1, 2, 3, 4, 5'
         - 'w.bernstein-guns-or-butter 499: 1, 2, 3, 4, 5'
-        - 'w.dallek-flawed-giant 534: ?'
         - 'w.buchanan-greatest-comeback 243–44: ?'
+        - 'w.dallek-flawed-giant 534: 2'
     tags: [name:johnson-lyndon-b, name:anderson-john-b]
     time_range:
       - 1968-04-10T19:00Z
@@ -5229,18 +5271,23 @@ entries:
     also: [vietnam-abrams, defense]
     follows:
       - cal.1968-04-10.transition-and-staff-2
-    c: 'News conference: O''Brien''s resignation as Postmaster General accepted; Watson, the Appointments Secretary, named to succeed him; Jim Jones and Larry Temple to take Watson''s work.{1} Abrams to succeed Westmoreland;{2} Goodpaster his deputy;{3} McCain to succeed Sharp in the Pacific Command.{4}'
+    c: 'News conference: O''Brien''s resignation as Postmaster General accepted;{7} Watson, the Appointments Secretary, named to succeed him;{8} Jim Jones and Larry Temple to take Watson''s work.{6} Abrams to succeed Westmoreland;{2} Goodpaster his deputy;{3} McCain to succeed Sharp in the Pacific Command.{4}'
+    cut_from:
+      '5': '1'
+      '6': '1'
+      '7': '5'
+      '8': '5'
     n: 'The President''s News Conference, [1968–69 Pub. Papers 504](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=582) (Apr. 10, 1968). [[w.cosmas-joint-chiefs-of-staff]], 204 (Abrams; McCain); [[w.drea-mcnamara-clifford-and-the-2011]], 194 (Abrams, McCain); [[w.bernstein-guns-or-butter]], 500 (Johnson: "Are you going with Bobby?"); [[w.obrien-no-final-victories]], 236 (Wednesday afternoon: Johnson reads O''Brien''s letter of resignation and asks "Are you going with Bob Kennedy?"; asks his advice on a successor, discusses Krim, then calls in Watson and names him Postmaster General; Johnson tells the press that day; not Abrams, Goodpaster or McCain); [[w.witcover-85-days]], 146 (O''Brien on Apr. 10 announces his resignation from the Cabinet to join Kennedy in Indiana). The order: after [[cal.1968-04-10.transition-and-staff-2]], [[w.obrien-no-final-victories]], 236 (the press told after O''Brien had left). To check: [[w.christian-president-steps-down]]; [[w.sorley-thunderbolt]]. See [[cal.1968-03-22.transition-and-staff]]. Names: O''Brien, Watson, James R. Jones, Temple, Abrams, Westmoreland, Goodpaster, McCain, Sharp, Johnson.'
     src:
       c: b996b9b9
       rows:
-        - 'https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=582: 1, 2, 3, 4'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=582: 7, 8, 6, 2, 3, 4'
         - 'w.drea-mcnamara-clifford-and-the-2011 194: 2, 4'
         - 'w.cosmas-joint-chiefs-of-staff 204: 2, 4'
         - 'via w.cosmas-joint-chiefs-of-staff 204 n.2: 2, 4'
         - 'w.bernstein-guns-or-butter 500: ?'
-        - 'w.obrien-no-final-victories 236: ?'
-        - 'w.witcover-85-days 146: ?'
+        - 'w.obrien-no-final-victories 236: 7, 8'
+        - 'w.witcover-85-days 146: 7'
     tags: [name:obrien-lawrence-f, name:watson-w-marvin, name:jones-james-r, name:temple-larry, name:johnson-lyndon-b, name:abrams-creighton, name:westmoreland-william, name:goodpaster-andrew-j, name:mccain-john-s-jr, name:sharp-u-s-grant, ok:note-substance]
     aliases: [cal.1968-04-10.vietnam]
   - id: cal.1968-04-10.opinion
@@ -5649,7 +5696,18 @@ entries:
     also: [civil-disorders, american-indians]
     follows:
       - cal.1968-04-11.vietnam-paris-2
-    c: 'The Civil Rights Act of 1968 signed.{1} Title VIII: discrimination in the sale or rental of housing barred by stages to 1970; exempt, the owner selling his own house without a broker, and the owner-occupied house of four units or fewer. Title I: federal crimes of interference with civil rights, and interstate travel to incite a riot.{2} Titles II–VII: the rights of American Indians. Title X: teaching or carrying firearms and explosives for a civil disorder.{3} In the East Room, before members of Congress and the Cabinet, civil rights leaders and the press, Johnson: "violence cannot redress a solitary wrong, or remedy a single unfairness"; America outraged at King''s assassination and at "the looting and the burning that defiles our democracy." He urges Congress to enact the measures for social justice he has recommended in some twenty messages.{4}'
+    c: 'The Civil Rights Act of 1968 signed.{1} Title VIII: discrimination in the sale or rental of housing barred by stages to 1970;{7} exempt, the owner selling his own house without a broker, and the owner-occupied house of four units or fewer.{9} Title I: federal crimes of interference with civil rights, and interstate travel to incite a riot.{10} Titles II–VII: the rights of American Indians.{11} Title X: teaching or carrying firearms and explosives for a civil disorder.{12} In the East Room, before members of Congress and the Cabinet, civil rights leaders and the press, Johnson: "violence cannot redress a solitary wrong, or remedy a single unfairness";{13} America outraged at King''s assassination and at "the looting and the burning that defiles our democracy."{14} He urges Congress to enact the measures for social justice he has recommended in some twenty messages.{6}'
+    cut_from:
+      '5': '4'
+      '6': '4'
+      '7': '2'
+      '8': '2'
+      '9': '8'
+      '10': '8'
+      '11': '3'
+      '12': '3'
+      '13': '5'
+      '14': '5'
     us_laws:
       90-284: Civil Rights Act of 1968
     n: 'Remarks Upon Signing the Civil Rights Act, [1968–69 Pub. Papers 509](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=587) (Apr. 11, 1968). [[w.longley-lbjs-1968]], 135–36 (the signing in the East Room); [[w.califano-triumph-and-tragedy-of]], 282–84 (Califano''s memorandum, Johnson''s notes, "No!", "I promised nothing," "Forget it"; at the signing, the twenty messages, his stare at Califano); [[w.zelizer-fierce-urgency-of-now]], 296; [[w.bernstein-guns-or-butter]], 499; [[w.mann-walls-of-jericho]], 491 (the act, April 1968: open housing, the owner selling without an agent exempt, the penalties for interference, the antiriot provisions); [[w.zaroulis-who-spoke-up]], 164 (the Rap Brown amendment passed Apr. 10; Apr. 11 the civil rights bill passed: housing, antiriot, tribal rights); [[w.dallek-flawed-giant]], 534 (Johnson signs the fair housing bill the following day, with an appeal for an end to violence and for legal processes like open housing; not the Act''s title or its contents); [[w.johnson-white-house-diary]], 661–62 (Apr. 11: word "sometime during the course of the day" of the signing "in the East Room at 5" of the Civil Rights Bill "passed yesterday by the House"; the Johnsons enter "to prolonged clapping," an unusually large group from Congress, the Cabinet, Civil Rights leaders and the press; Johnson''s speech: all America outraged by the assassination of Martin Luther King and by "the looting and burning that defiles our democracy"; "Violence cannot redress a solitary wrong or remedy a single unfairness"; he appeals to Congress to enact the twenty programs he recommended this year; the diary does not mention open housing or the Act''s titles); [[w.buchanan-greatest-comeback]], 243 (Nixon''s support). The order: after [[cal.1968-04-11.vietnam-paris-2]], the diary''s order alone ([[w.johnson-white-house-diary]], 661, 661–62, its order on the pages, under the day''s heading). Check: Buchanan dates the signing Apr. 10. See [[cal.1968-04-10.open-housing]]. Names: Johnson.'
@@ -5658,15 +5716,15 @@ entries:
       rows:
         - 'https://www.govinfo.gov/content/pkg/STATUTE-82/pdf/STATUTE-82-Pg73.pdf: 1'
         - 'w.longley-lbjs-1968 135–36: 1'
-        - 'w.califano-triumph-and-tragedy-of 282–84: ?'
-        - 'w.zelizer-fierce-urgency-of-now 296: 1, 2, 3'
-        - 'w.bernstein-guns-or-butter 499: 1, 2, 3'
-        - 'w.mann-walls-of-jericho 491: 1, 2'
-        - 'w.zaroulis-who-spoke-up 164: ?'
-        - 'w.dallek-flawed-giant 534: ?'
-        - 'https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=587: 1, 2, 3, 4'
-        - 'w.johnson-white-house-diary 661–62: 1, 4'
+        - 'w.zelizer-fierce-urgency-of-now 296: 1, 7, 9, 10, 11, 12'
+        - 'w.bernstein-guns-or-butter 499: 1, 7, 9, 10, 11, 12'
+        - 'w.mann-walls-of-jericho 491: 1, 7, 9, 10'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=587: 1, 7, 9, 10, 11, 12, 13, 14, 6'
+        - 'w.johnson-white-house-diary 661–62: 1, 13, 14, 6'
         - 'w.buchanan-greatest-comeback 243: ?'
+        - 'w.califano-triumph-and-tragedy-of 282–84: 1, 6'
+        - 'w.zaroulis-who-spoke-up 164: 7, 10, 11'
+        - 'w.dallek-flawed-giant 534: 1, 13'
     tags: [name:johnson-lyndon-b, ok:note-substance]
     short: the Fair Housing Act
   - id: cal.1968-04-11.vietnam-paris
@@ -5790,8 +5848,8 @@ entries:
       c: e91e8627
       rows:
         - 'w.clifford-counsel-to-the-president-2 534–35: 1, 2, 3'
-        - 'w.drea-mcnamara-clifford-and-the-2011 193: ?'
-        - 'w.zaroulis-who-spoke-up 164: ?'
+        - 'w.drea-mcnamara-clifford-and-the-2011 193: 1'
+        - 'w.zaroulis-who-spoke-up 164: 1, 2'
     tags: [name:clifford-clark]
     variants:
       - unit: '2'
@@ -6355,8 +6413,8 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 523–24: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao 193: 1'
         - 'https://www.wilsoncenter.org/sites/default/files/media/documents/publication/ACFB39.pdf#page=119: 2'
-        - 'w.khoo-collateral-damage 53: ?'
         - 'w.friedman-shadow-cold-war 170: ?'
+        - 'w.khoo-collateral-damage 53: 1'
     tags: [polity:prc, polity:drv, name:zhou-enlai, name:pham-van-dong, vis:only:prc+drv, name:johnson-lyndon-b, name:kang-sheng, a:place:phnom-penh, a:place:warsaw]
     time_zone: Asia/Shanghai
   - id: cal.1968-04-13.china-leadership-4
@@ -6458,8 +6516,8 @@ entries:
         - 'w.rights-in-conflict-convention-week 14: 2'
         - 'w.cohen-american-pharaoh 455: 1, 2'
         - 'via w.cohen-american-pharaoh 455 n.49: 1, 2'
-        - 'w.buchanan-greatest-comeback 249: ?'
-        - 'w.black-richard-m-nixon 522: ?'
+        - 'w.buchanan-greatest-comeback 249: 2'
+        - 'w.black-richard-m-nixon 522: 2'
     tags: [name:daley-richard-j, state:il, city:chicago, a:place:chicago]
     time_range:
       - 1968-04-15T15:00Z
@@ -7206,14 +7264,17 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [vietnam-hanoi, china-foreign]
-    c: 'Zhou Enlai''s fourth talk with Phạm Văn Đồng''s delegation, 15 Jia, Wanshou Road, 10:30 a.m., Kang Sheng present.{1} Zhou: accepting Johnson''s partial halt of the bombing, and a meeting place other than Phnom Penh, were two compromises that weakened Nguyễn Duy Trinh''s statement of Jan. 28, 1967 and helped Johnson out. A dispute over Đồng''s supposed offer to stop sending men South, and over "indirect assistance" and "de-escalation", put down to bad interpretation. Đồng: the strategy is to defend the North and liberate the South; Vietnam will escalate, not de-escalate.{2}'
+    c: 'Zhou Enlai''s fourth talk with Phạm Văn Đồng''s delegation, 15 Jia, Wanshou Road, 10:30 a.m., Kang Sheng present.{1} Zhou: accepting Johnson''s partial halt of the bombing, and a meeting place other than Phnom Penh, were two compromises that weakened Nguyễn Duy Trinh''s statement of Jan. 28, 1967 and helped Johnson out.{3} A dispute over Đồng''s supposed offer to stop sending men South, and over "indirect assistance" and "de-escalation", put down to bad interpretation. Đồng: the strategy is to defend the North and liberate the South; Vietnam will escalate, not de-escalate.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.zhou-enlai-waijiao-huodong]], 523–24 (Apr. 19, 1968; 10:30 a.m., 15 Jia, Wanshou Road, the fourth talk); [[w.77-conversations-between-chinese]], [123–27](https://www.wilsoncenter.org/sites/default/files/media/documents/publication/ACFB39.pdf#page=122) (doc. 33; Apr. 19, 1968, no place or hour in the heading: Zhou on the limited bombing halt, Phnom Penh and Warsaw, Nguyễn Duy Trinh''s statement of Jan. 28, 1967; the dispute put down to misinterpretation, in the editors'' brackets, 125; Đồng''s "grand strategy" and rejection of de-escalation; Kang Sheng on the statements of Jan. 1 and Dec. 8 and 12; 123 n.193, Hà Văn Lâu). [[w.khoo-collateral-damage]], 40 (Zhou to Phạm Văn Đồng: accepting Johnson''s partial halt was bad timing; Hanoi has "compromised twice," on the halt and on a place for the talks other than Phnom Penh; Đồng: "we are the ones fighting the U.S."; which talk not given). Made public: 1993. To check: [[w.77-conversations-between-chinese]], 126–29 (cited by [[w.khoo-collateral-damage]], 40 n.212). See [[cal.1968-04-13.china-leadership-3]]. Names: Zhou Enlai, Phạm Văn Đồng, Kang Sheng, Johnson, Nguyễn Duy Trinh.'
     src:
       c: 542b9680
       rows:
         - 'w.zhou-enlai-waijiao-huodong 523–24: 1'
-        - 'https://www.wilsoncenter.org/sites/default/files/media/documents/publication/ACFB39.pdf#page=122: 1, 2'
-        - 'w.khoo-collateral-damage 40: ?'
+        - 'https://www.wilsoncenter.org/sites/default/files/media/documents/publication/ACFB39.pdf#page=122: 1, 3, 4'
+        - 'w.khoo-collateral-damage 40: 3'
     tags: [polity:prc, polity:drv, name:zhou-enlai, name:pham-van-dong, name:kang-sheng, name:johnson-lyndon-b, name:nguyen-duy-trinh, vis:only:prc+drv, a:place:phnom-penh]
     time_zone: Asia/Shanghai
   - id: cal.1968-04-19.china-leadership-2
@@ -7727,13 +7788,16 @@ entries:
     date: '1968-04-23'
     place: pennsylvania
     thread: elections-1968
-    c: 'Pennsylvania primary.{1} Republican: Nixon (write-in) over Rockefeller (write-in), 171,815 to 52,915, 59.7 percent.{2} Democratic: McCarthy over Kennedy (write-in), 428,259 to 65,430, 71.7 percent.{3} Write-ins for Humphrey or Johnson: 73,263. The 130 convention votes are spread among 160 delegates, 52 named by the state committee, whose bosses are for Johnson.{4}'
+    c: 'Pennsylvania primary.{1} Republican: Nixon (write-in) over Rockefeller (write-in), 171,815 to 52,915, 59.7 percent.{2} Democratic: McCarthy over Kennedy (write-in), 428,259 to 65,430, 71.7 percent.{3} Write-ins for Humphrey or Johnson: 73,263.{5} The 130 convention votes are spread among 160 delegates, 52 named by the state committee, whose bosses are for Johnson.{6}'
+    cut_from:
+      '5': '4'
+      '6': '4'
     n: 'CQ Guide 6th (2010) 409. [[w.chester-american-melodrama]], 153–54 (McCarthy 428,259; Kennedy 65,430 write-ins; Humphrey or Johnson 73,263; the delegation, Humphrey''s 135 of 160 seats); [[w.zaroulis-who-spoke-up]], 170 (Pennsylvania, nonbinding: McCarthy 428,000, 73,000 write-ins for Johnson or Humphrey, 65,000 for Kennedy). Check: Chester prints McCarthy''s vote two ways, 428,259 (153) and 428,239, "78.5 per cent of the turnout" (548), and Humphrey-Johnson 73,263 (153) and 72,263 (548); CQ''s 428,259, and Humphrey 51,998 with Johnson 21,265, agree with 153. The State''s canvass not read. See [[cal.1968-03-12.elections-1968]]. Names: McCarthy, Rockefeller, Nixon, Kennedy, Humphrey, Johnson.'
     src:
       c: 3aa6a32d
       rows:
-        - 'w.zaroulis-who-spoke-up 170: ?'
-        - 'w.chester-american-melodrama 153–54: 1, 3, 4'
+        - 'w.chester-american-melodrama 153–54: 1, 3, 5, 6'
+        - 'w.zaroulis-who-spoke-up 170: 1, 3, 5'
     tags: [primary:1968-04-23, name:mccarthy-eugene-j, name:rockefeller-nelson, name:nixon-richard-m, name:kennedy-robert-f, name:humphrey-hubert-h, name:johnson-lyndon-b, ok:note-substance, a:place:pennsylvania]
     variants:
       - unit: '3'
@@ -8727,7 +8791,10 @@ entries:
     date: '1968-04-27'
     place: washington
     thread: elections-1968
-    c: 'Washington, the Shoreham Hotel.{1} Humphrey announces for the Democratic nomination, Harris and Mondale the co-chairmen of his campaign: "the politics of happiness, the politics of purpose, the politics of joy" (Check the words).{2} The text, twenty minutes, is drafted by Wirtz, McPherson, Charles Murphy, Norman Cousins and Bill Moyers and ends on Victor Hugo; the "politics of ... joy" is ad-libbed after it.{5} Two thousand at the luncheon tables, another 1,200 at the doors. Harris, ad-libbing, has them on their feet as the national television comes on.{4} The primaries'' filing dates mostly past (Check).{3}'
+    c: 'Washington, the Shoreham Hotel.{1} Humphrey announces for the Democratic nomination, Harris and Mondale the co-chairmen of his campaign: "the politics of happiness, the politics of purpose, the politics of joy" (Check the words).{2} The text, twenty minutes, is drafted by Wirtz, McPherson, Charles Murphy, Norman Cousins and Bill Moyers and ends on Victor Hugo; the "politics of ... joy" is ad-libbed after it.{5} Two thousand at the luncheon tables, another 1,200 at the doors.{6} Harris, ad-libbing, has them on their feet as the national television comes on.{7} The primaries'' filing dates mostly past (Check).{3}'
+    cut_from:
+      '6': '4'
+      '7': '4'
     n: '[Remarks Declaring Candidacy for the Democratic Presidential Nomination](https://www.presidency.ucsb.edu/documents/remarks-declaring-candidacy-for-the-democratic-presidential-nomination) (Apr. 27, 1968); [Johnson and Humphrey, 8:46 a.m., Apr. 24](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-hubert-humphrey-april-24-1968), Conversation WH6804-02-12922 (Miller Center). [[w.cq-weekly-report]], June 21, 1968, 1535 (Harris and Mondale, cochairmen of United Democrats for Humphrey); [[w.cq-weekly-report]], Aug. 16, 1968, 2187 (Humphrey''s announcement, Apr. 27). [[w.chester-american-melodrama]], 145–46; [[w.humphrey-education-of-a-public-1976]], 369–70 (in Washington, timed for the Sunday papers; "politics of joy" added in the delivery; Harris and Mondale co-chairmen); [[w.solberg-hubert-humphrey]], 332–33 (the Shoreham; 2,000 at lunch; the drafts; Hugo; "the politics of joy" ad-libbed); [[w.white-making-of-the-president-1969]], 169, 270 (Apr. 27; "the politics of joy"); [[w.califano-triumph-and-tragedy-of]], 323 ("late April"); [[w.bernstein-guns-or-butter]], 509 (2,000 at the Shoreham; "the politics of joy"; within a week 1,200 of the 1,312; Harris: Humphrey 38, Kennedy 27, McCarthy 25); [[w.mann-walls-of-jericho]], 488 (the announcement, Apr. 27; "the politics of happiness, the politics of purpose, and the politics of joy"); [[w.zaroulis-who-spoke-up]], 169 (Apr. 27: Humphrey announces; "the politics of happiness, the politics of purpose, and the politics of joy"); [[w.schlesinger-robert-kennedy-and-his]], 883 ("Humphrey had announced his candidacy on April 27 — too late to qualify for Indiana but in time for the District of Columbia"; he had spent the month after Johnson''s withdrawal assembling his troops; not the Shoreham, the co-chairmen or the words); [[w.dallek-flawed-giant]], 546 (Humphrey announces his candidacy at a luncheon Apr. 27; several Cabinet members eager to attend; Johnson: "I can''t have the government torn apart by Cabinet officers and presidential appointees fighting among themselves"; not the hotel, the co-chairmen or the words of B); [[w.solberg-hubert-humphrey]], 332; [[w.solberg-hubert-humphrey]], 332–33; [[w.aitken-nixon]], ch. 16 at n.5. To check: [[w.eisele-almost-to-the-presidency]]; [[w.johns-price-of-loyalty]]; [[w.gould-1968]]. Names: Humphrey, Harris, Mondale, Wirtz, McPherson, Murphy, Cousins, Moyers.'
     src:
       c: 4b868930
@@ -8739,15 +8806,15 @@ entries:
         - 'w.chester-american-melodrama 145–46: 1, 2'
         - 'w.humphrey-education-of-a-public-1976 369–70: 2'
         - 'w.white-making-of-the-president-1969 169, 270: 2'
-        - 'w.califano-triumph-and-tragedy-of 323: ?'
-        - 'w.bernstein-guns-or-butter 509: ?'
         - 'w.mann-walls-of-jericho 488: 2'
         - 'w.zaroulis-who-spoke-up 169: 2'
-        - 'w.schlesinger-robert-kennedy-and-his 883: ?'
-        - 'w.dallek-flawed-giant 546: ?'
-        - 'w.solberg-hubert-humphrey 332: 4'
+        - 'w.solberg-hubert-humphrey 332: 6, 7'
         - 'w.solberg-hubert-humphrey 332–33: 1, 5'
-        - 'w.aitken-nixon ch. 16 at n.5: 1, 2, 5, 4, 3'
+        - 'w.aitken-nixon ch. 16 at n.5: 1, 2, 5, 6, 7, 3'
+        - 'w.califano-triumph-and-tragedy-of 323: date'
+        - 'w.bernstein-guns-or-butter 509: 1, 2, 6'
+        - 'w.schlesinger-robert-kennedy-and-his 883: 2, 3'
+        - 'w.dallek-flawed-giant 546: 2'
     tags: [name:humphrey-hubert-h, name:harris-fred-r, name:mondale-walter-f, name:wirtz-w-willard, name:mcpherson-harry, name:murphy-charles-s, name:cousins-norman, name:moyers-bill, a:place:washington]
     short: Humphrey announces
     time_range:
@@ -8832,10 +8899,15 @@ entries:
         - 'w.wells-war-within 265: 1, 3'
         - 'w.zaroulis-who-spoke-up 169: 1, 3'
         - 'w.cohen-american-pharaoh 457: 1, 3'
-        - 'w.debenedetti-american-ordeal 218: ?'
-        - 'w.churchill-cointelpro-papers 217: ?'
+        - 'w.debenedetti-american-ordeal 218: 2, 4'
+        - 'w.churchill-cointelpro-papers 217: 2'
     tags: [state:il, city:chicago, a:place:chicago]
     aliases: [cal.1968-04-27.war-opposition-2]
+    variants:
+      - unit: '2'
+        witness: w.debenedetti-american-ordeal
+        reads: about 10,000 marching
+        at: '218'
   - id: cal.1968-04-27.vietnam-paris-2
     when: Apr. 27
     date: '1968-04-27'
@@ -9092,7 +9164,7 @@ entries:
         - 'w.zedong-mao-zedong-nianpu VI, Apr. 29, 1968: 1, 2'
         - 'w.jian-maos-china-and-the 234: 1'
         - 'w.zhou-enlai-nianpu-1949-2020 III, 224: 1'
-        - 'w.khoo-collateral-damage 39: ?'
+        - 'w.khoo-collateral-damage 39: 1'
     tags: [polity:prc, polity:drv, name:mao-zedong, name:pham-van-dong, name:zhou-enlai, vis:only:prc+drv]
   - id: cal.1968-04-29.china-leadership-2
     when: Apr. 29
@@ -9121,14 +9193,17 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [vietnam-hanoi, china-foreign]
-    c: 'Zhou Enlai''s fifth talk with Phạm Văn Đồng''s delegation, back from the Soviet Union, 15 Jia, Wanshou Road, 11 a.m., Kang Sheng present.{1} Zhou: the U.S. has long half-encircled China, and the Soviet Union now encircles it, Vietnam excepted. Đồng on the Soviet talks. Kang Sheng on the Cultural Revolution: Mao''s three-year plan from June 1966; Peng Zhen, Luo Ruiqing, Lu Dingyi and Yang Shangkun exposed in its first phase, Liu Shaoqi and Deng Xiaoping from June 1966 to January 1967.{2}'
+    c: 'Zhou Enlai''s fifth talk with Phạm Văn Đồng''s delegation, back from the Soviet Union, 15 Jia, Wanshou Road, 11 a.m., Kang Sheng present.{1} Zhou: the U.S. has long half-encircled China, and the Soviet Union now encircles it, Vietnam excepted. Đồng on the Soviet talks.{3} Kang Sheng on the Cultural Revolution: Mao''s three-year plan from June 1966; Peng Zhen, Luo Ruiqing, Lu Dingyi and Yang Shangkun exposed in its first phase, Liu Shaoqi and Deng Xiaoping from June 1966 to January 1967.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.zhou-enlai-waijiao-huodong]], 523–24 (Apr. 29, 1968; 11 a.m., 15 Jia, Wanshou Road, the fifth talk, Đồng briefing on his visit to the Soviet Union); [[w.77-conversations-between-chinese]], [127–31](https://www.wilsoncenter.org/sites/default/files/media/documents/publication/ACFB39.pdf#page=125) (doc. 34; Beijing, Apr. 29, 1968, no hour: after the delegation''s visit to the Soviet Union, 127 n.194; Zhou on the encirclement of China; Kang Sheng on the Cultural Revolution, its three-year plan from June 1966, its preparatory phase from December 1965 to June 1966, and the charges against Peng Zhen, Luo Ruiqing, Lu Dingyi, Yang Shangkun, Liu Shaoqi, Wang Guangmei and Deng Xiaoping; 128 n.195, Nguyễn Văn Đôn; 128 n.197, Yang Shangkun). [[w.khoo-collateral-damage]], 40–41 (Zhou, April 1968: the Americans half-encircle China; the Soviets encircle it too; "the circle is getting complete, except" Vietnam; which talk not given). Made public: 1993. To check: [[w.77-conversations-between-chinese]], 130 (cited by [[w.khoo-collateral-damage]], 41 n.213). See [[cal.1968-04-13.china-leadership-3]], [[cal.1968-04-29.china-leadership]] (Mao receives the delegation). Names: Zhou Enlai, Phạm Văn Đồng, Kang Sheng, Mao Zedong, Peng Zhen, Luo Ruiqing, Lu Dingyi, Yang Shangkun, Liu Shaoqi, Deng Xiaoping.'
     src:
       c: 99548eac
       rows:
         - 'w.zhou-enlai-waijiao-huodong 523–24: 1'
-        - 'https://www.wilsoncenter.org/sites/default/files/media/documents/publication/ACFB39.pdf#page=125: 1, 2'
-        - 'w.khoo-collateral-damage 40–41: ?'
+        - 'https://www.wilsoncenter.org/sites/default/files/media/documents/publication/ACFB39.pdf#page=125: 1, 3, 4'
+        - 'w.khoo-collateral-damage 40–41: 3'
     tags: [polity:prc, polity:drv, name:zhou-enlai, name:pham-van-dong, name:kang-sheng, name:mao-zedong, name:peng-zhen, name:luo-ruiqing, name:lu-dingyi, name:liu-shaoqi, name:deng-xiaoping, vis:only:prc+drv, name:yang-shangkun, a:polity:ussr, a:polity:prc]
     time_zone: Asia/Shanghai
   - id: cal.1968-04-29.china-leadership-5

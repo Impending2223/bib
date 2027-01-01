@@ -88,7 +88,7 @@ entries:
       c: c087d500
       rows:
         - 'w.report-of-the-department 74, 77: 1, 2'
-        - 'w.hsca-final-report 330: ?'
+        - 'w.hsca-final-report 330: 2'
     tags: [name:von-koss, name:ray-james-earl, a:place:las-vegas]
   - id: cal.1968-01-01.france
     when: Jan. 1
@@ -725,7 +725,7 @@ entries:
         - 'w.wells-war-within 230–31: 2'
         - 'w.zaroulis-who-spoke-up 149: 1, 2, 3'
         - 'w.debenedetti-american-ordeal 208: 1, 2'
-        - 'w.churchill-cointelpro-papers 175: ?'
+        - 'w.churchill-cointelpro-papers 175: 2'
     tags: [name:spock-benjamin, name:coffin-william-sloane-jr, name:goodman-mitchell, name:ferber-michael, name:raskin-marcus, state:ma, city:boston, a:place:boston]
     short: the Boston indictments
     time_range:
@@ -954,17 +954,30 @@ entries:
     date: '1968-01-05'
     place: prague
     thread: czechoslovakia
-    c: Prague. The Central Committee approves "the request of Comrade Antonin Novotny, the Czechoslovak President, to be relieved of his functions as First Secretary of the party"; Dubček, First Secretary of the Slovak party, succeeds him, the first Slovak to lead it. Novotný stays President. Tanjug reports it first; ČTK confirms it in the evening.{1} Under Dubček an attempt to liberalize the regime begins in January.{2}
+    c: Prague.{6} The Central Committee approves "the request of Comrade Antonin Novotny, the Czechoslovak President, to be relieved of his functions as First Secretary of the party";{7} Dubček, First Secretary of the Slovak party, succeeds him, the first Slovak to lead it.{4} Novotný stays President.{8} Tanjug reports it first; ČTK confirms it in the evening.{9} Under Dubček an attempt to liberalize the regime begins in January.{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '1'
+      '6': '3'
+      '7': '3'
+      '8': '5'
+      '9': '5'
     n: '"Novotny Deposed as Party Leader; Slovak Gets Post" (UPI), [*New York Times*, Jan. 6, 1968](https://timesmachine.nytimes.com/timesmachine/1968/01/06/issue.html), at 1, 6. [[w.khoo-collateral-damage]], 46 (the Central Committee meeting of Jan. 3–5: Dubček first secretary, Novotný kept as president); [[w.gaulle-discours-et-messages-5]], chronology, 1968; [[w.gaulle-lettres-notes-et-carnets-1987]], chronology, Jan. 3, 1968 (Dubček in Novotný''s place); [[w.brezhnev-rabochie-i-dnevnikovye]], I, 336 n.5 (the editors: the Jan. 5 plenum splits the posts and elects Dubček). Check: the Lettres'' chronology says Dubček replaced Novotný at the head of the government and the party, on Jan. 3. To check: [[w.ouimet-rise-and-fall-of]], 20 (cited by [[w.khoo-collateral-damage]], 46 n.9). Names: Novotný, Dubček. Check: the plenum''s days (Jan. 3–5).'
     src:
       c: 587fe355
       rows:
-        - 'https://timesmachine.nytimes.com/timesmachine/1968/01/06/issue.html: 1'
-        - 'w.khoo-collateral-damage 46: 1'
+        - 'https://timesmachine.nytimes.com/timesmachine/1968/01/06/issue.html: 6, 7, 4, 8, 9'
+        - 'w.khoo-collateral-damage 46: 6, 7, 4, 8, 9'
         - 'w.gaulle-discours-et-messages-5 chronology, 1968: 2'
-        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Jan. 3, 1968: ?'
-        - 'w.brezhnev-rabochie-i-dnevnikovye I, 336 n.5: ?'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Jan. 3, 1968: 4'
+        - 'w.brezhnev-rabochie-i-dnevnikovye I, 336 n.5: 7, 4, 8'
     tags: [name:novotny-antonin, name:dubcek-alexander, polity:cs, a:place:prague]
+    variants:
+      - unit: '4'
+        witness: w.gaulle-lettres-notes-et-carnets-1987
+        reads: dated Jan. 3
+        at: chronology, Jan. 3, 1968
   - id: cal.1968-01-05.vietnam
     when: Jan. 5
     date: '1968-01-05'
@@ -1308,9 +1321,9 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v20/d39: 3, 5, 6, 8, 9, 2'
         - 'w.poole-joint-chiefs-of-staff-2012 181–82: 3, 5, 6, 8, 9'
         - 'via w.poole-joint-chiefs-of-staff-2012 182 n.79: 3, 5, 6, 8, 9'
-        - 'w.drea-mcnamara-clifford-and-the-2011 451: ?'
-        - 'w.johnson-white-house-diary 613–15: ?'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v20/d41: 3, 6, 8, 9'
+        - 'w.drea-mcnamara-clifford-and-the-2011 451: 6, 8'
+        - 'w.johnson-white-house-diary 613–15: 3'
     tags: [name:eshkol-levi, name:johnson-lyndon-b, name:rusk-dean, name:mcnamara-robert-s, name:wheeler-earle, name:jarring-gunnar-v, a:place:lbj-ranch, a:polity:il]
     short: Eshkol at the Ranch
   - id: cal.1968-01-07.opinion
@@ -2446,12 +2459,12 @@ entries:
     src:
       c: 27b7aef9
       rows:
-        - 'w.branch-at-canaans-edge 673–74: ?'
         - 'via x.1993.swerdlow-amy-women-strike-for-peace: 1, 2'
         - 'w.bernstein-guns-or-butter 330: 1'
         - 'w.wells-war-within 228: 1'
         - 'w.zaroulis-who-spoke-up 149–50: 1, 2'
         - 'w.debenedetti-american-ordeal 207: 1, 2'
+        - 'w.branch-at-canaans-edge 673–74: 2'
     tags: [name:rankin-jeannette, city:washington]
     short: the Jeannette Rankin Brigade
   - id: cal.1968-01-15.desegregation-schools-boston
@@ -2855,7 +2868,7 @@ entries:
         - 'via w.jianguo-yilai-mao-zedong XIX, 213 n.2a: 1, 2'
         - 'via w.jianguo-yilai-mao-zedong XIX, 213 n.2b: 1, 2'
         - 'via w.jianguo-yilai-mao-zedong XIX, 213 n.2c: 1, 2'
-        - 'w.jian-zhou-enlai 583: ?'
+        - 'w.jian-zhou-enlai 583: 1, 2'
     tags: [polity:prc, name:mao-zedong, name:zhou-enlai, vis:only:prc, a:place:peking, a:place:shanghai, a:place:tianjin]
     variants:
       - unit: '2'
@@ -2950,7 +2963,6 @@ entries:
         - 'w.johnson-vantage-point 380: 1, 11'
         - 'w.dallek-flawed-giant 513–17: 1, 6, 8'
         - 'w.longley-lbjs-1968 23–28: 1, 2, 4, 6, 8, 11, 12'
-        - 'w.califano-triumph-and-tragedy-of 255–57: ?'
         - 'w.branch-at-canaans-edge 674: ?'
         - 'via x.1970.johnson-lady-bird-awhite-house-diary: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13'
         - 'via x.1968-01-18.new-york-times-jan-18-1968-2: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13'
@@ -2961,11 +2973,12 @@ entries:
         - 'via x.1968-01-09.califano-to-lbj-on-budget-message: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13'
         - 'w.kotz-judgment-days 380: 1'
         - 'w.schwartz-lyndon-johnson-and-europe 198: 9'
-        - 'w.mann-grand-delusion 570: ?'
         - 'w.dallek-flawed-giant 502: 11'
-        - 'w.johnson-white-house-diary 618–20: ?'
         - 'w.califano-triumph-and-tragedy-of 255: 14'
         - 'w.johnson-white-house-diary 618–19: 15'
+        - 'w.califano-triumph-and-tragedy-of 255–57: 14'
+        - 'w.mann-grand-delusion 570: 1'
+        - 'w.johnson-white-house-diary 618–20: 1, 15'
     tags: [name:johnson-lyndon-b, name:johnson-lady-bird, ok:note-substance]
     short: State of the Union
     to:
@@ -2985,17 +2998,20 @@ entries:
     date: '1968-01-17'
     place: washington
     thread: elections-1968-johnson
-    c: 'Johnson goes to the Capitol for the State of the Union without the statement withdrawing from the race, Christian''s, from Busby''s draft: "I have prayerfully concluded that I will not be a candidate for reelection."{1} He would not have read it, he writes; Christian told to keep it up to date.{2}'
+    c: 'Johnson goes to the Capitol for the State of the Union without the statement withdrawing from the race, Christian''s, from Busby''s draft: "I have prayerfully concluded that I will not be a candidate for reelection."{1} He would not have read it, he writes;{3} Christian told to keep it up to date.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: 'Annual Message to the Congress on the State of the Union, [1968–69 Pub. Papers 25](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=103) (Jan. 17, 1968) (the address). [[w.johnson-vantage-point]], 429–30; [[w.white-making-of-the-president-1969]], 107 (Busby''s and Christian''s draft, folded in Johnson''s pocket); [[w.shesol-mutual-contempt]], 432–33 (Busby''s draft; in the limousine after, to Christian: "I just didn''t think I could tell them ... ''Get to it. I''m leaving.''"); [[w.johnson-white-house-diary]], 619 (Mrs. Johnson, "Would he end with his statement? ... He ended on a strong high note"; he ended without it). [[w.longley-lbjs-1968]], 20–22, 28–29 (the address given without the statement, Christian''s draft). Before the address, 9:05 p.m.: [[cal.1968-01-17.program]]. See [[cal.1967-10-03.vietnam]]. Names: Johnson, Christian, Busby.'
     src:
       c: cd3658c1
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=103: 1'
-        - 'w.johnson-vantage-point 429–30: 1, 2'
+        - 'w.johnson-vantage-point 429–30: 1, 3, 4'
         - 'w.longley-lbjs-1968 20–22, 28–29: 1'
         - 'w.white-making-of-the-president-1969 107: 1'
-        - 'w.shesol-mutual-contempt 432–33: ?'
-        - 'w.johnson-white-house-diary 619: ?'
+        - 'w.shesol-mutual-contempt 432–33: 1, 3'
+        - 'w.johnson-white-house-diary 619: 1'
     tags: [name:johnson-lyndon-b, name:christian-george, name:busby-horace]
     time_range:
       - 1968-01-18T01:00Z
@@ -3198,13 +3214,15 @@ entries:
     place: washington
     thread: war-opposition
     also: [women]
-    c: 'The White House, Lady Bird Johnson''s Women Doers'' Luncheon on crime in the streets.{1} Eartha Kitt, a guest, to the President''s wife: the young rebel in the streets against the war and the draft (Check the words).{2} Johnson looks in; leaving, he is asked by Kitt what is to be done about parents too busy to look after their children, and answers that the Social Security bill allots millions for day-care centers. Mrs. Hughes of New Jersey rises to speak in defense of the war. Mrs. Johnson answers Kitt: the war "still doesn''t give us a free ticket not to try to work for better things."{4} The speakers: Margaret Moore of Indianapolis, Martha Coe, a VISTA worker in Atlanta, and Katherine Peden of the Advisory Commission on Civil Disorders.{3}'
+    c: 'The White House, Lady Bird Johnson''s Women Doers'' Luncheon on crime in the streets.{1} Eartha Kitt, a guest, to the President''s wife: the young rebel in the streets against the war and the draft (Check the words).{2} Johnson looks in; leaving, he is asked by Kitt what is to be done about parents too busy to look after their children, and answers that the Social Security bill allots millions for day-care centers. Mrs. Hughes of New Jersey rises to speak in defense of the war.{5} Mrs. Johnson answers Kitt: the war "still doesn''t give us a free ticket not to try to work for better things."{6} The speakers: Margaret Moore of Indianapolis, Martha Coe, a VISTA worker in Atlanta, and Katherine Peden of the Advisory Commission on Civil Disorders.{3}'
+    cut_from:
+      '5': '4'
+      '6': '4'
     n: '[[w.johnson-white-house-diary]], Jan. 18, 1968. [[w.califano-triumph-and-tragedy-of]], 258 (some fifty guests in the family dining room; Kitt: "The best of this country rebel in the street . . . take pot . . . get high . . . don''t want to go to school because they''re going to . . . be snatched off from their mothers to be shot in Vietnam"; Mrs. Johnson: the war "doesn''t give us a free ticket not to try to work for better things"); [[w.kotz-judgment-days]], 383–84 (Lady Bird Johnson: "that still does not give us a free ticket not to try to work for better things"; King praises Kitt); [[w.bernstein-guns-or-butter]], 472 ("You are a mother, too"; Mrs. Johnson''s diary); [[w.debenedetti-american-ordeal]], 207 (three days after the Rankin Brigade; the FBI had cleared her); [[w.barrett-uncertain-warriors]], 119 (Kitt''s challenge to Mrs. Johnson at a meeting of prominent women on crime; no day); [[w.johnson-white-house-diary]], 620–24 (Jan. 18: the luncheon from "a quarter of one" to "about five minutes of four"; speakers Margaret Moore of Indianapolis, Martha Coe, a VISTA worker in Atlanta, and Katherine Peden of the Advisory Commission on Civil Disorders; Johnson comes in, calls for support of the police, says the place to start is the home; leaving, Kitt asks "what do you do about delinquent parents" and Johnson answers that the Social Security bill allots millions for day-care centers; Kitt on welfare "four dollars," taxes, and "Boys I know across the nation feel it doesn''t pay to be a good guy. They figure with a record they don''t have to go off to Vietnam"; "You are a mother, too ... No wonder the kids rebel and take pot," her finger pointed at Mrs. Johnson, as "the papers later reported"; Mrs. Hughes of New Jersey in defense of the war; Bennetta Washington; Mrs. Johnson''s reply, "Because there is a war on ... that still doesn''t give us a free ticket not to try to work for better things"; she finds she was pale, voice trembling slightly, no tears); [[w.johnson-white-house-diary]], 621–22; [[w.johnson-white-house-diary]], 621–23. Made public: the CIA''s file on Kitt, [*New York Times*, Jan. 3, 1975](https://timesmachine.nytimes.com/timesmachine/1975/01/03/issue.html) (Check). Check: the words: Barrett, 119, has Kitt: "Boys I know across the nation feel it doesn''t pay to be a good guy. ... We send the best of this country off to be shot and maimed. ... No wonder the kids rebel and take pot.". Names: Lady Bird Johnson, Kitt, Peden.'
     src:
       c: 47ec6969
       rows:
         - 'w.johnson-white-house-diary Jan. 18, 1968: 1, 2'
-        - 'w.califano-triumph-and-tragedy-of 258: ?'
         - 'w.kotz-judgment-days 383–84: 1'
         - 'w.bernstein-guns-or-butter 472: 1, 2'
         - 'w.debenedetti-american-ordeal 207: 1, 2'
@@ -3212,7 +3230,8 @@ entries:
         - 'w.barrett-uncertain-warriors 119: 2'
         - 'w.johnson-white-house-diary 620–24: 1, 2'
         - 'w.johnson-white-house-diary 621–22: 3'
-        - 'w.johnson-white-house-diary 621–23: 4'
+        - 'w.johnson-white-house-diary 621–23: 5, 6'
+        - 'w.califano-triumph-and-tragedy-of 258: 1, 2, 6'
     tags: [name:johnson-lady-bird, name:kitt-eartha, city:washington, name:peden-katherine-graham, a:place:new-jersey, a:place:indianapolis, a:place:atlanta]
     time_range:
       - 1968-01-18T17:45Z
@@ -3394,14 +3413,17 @@ entries:
     also: [elections-1968]
     follows:
       - cal.1968-01-19.defense
-    c: 'New York, the day Johnson names Clifford for McNamara. Robert Kennedy, in the car to Westchester County with Newfield and Ronnie Eldridge: "He might just as well have appointed Attila the Hun!"{1} Before he would run, Johnson shown psychotic, or the Senate''s doves asking him, or "one more politician of the national stature of Unruh."{2}'
+    c: 'New York, the day Johnson names Clifford for McNamara.{3} Robert Kennedy, in the car to Westchester County with Newfield and Ronnie Eldridge: "He might just as well have appointed Attila the Hun!"{4} Before he would run, Johnson shown psychotic, or the Senate''s doves asking him, or "one more politician of the national stature of Unruh."{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.chester-american-melodrama]], 107–8; [[w.shesol-mutual-contempt]], 412 ("He might just as well have appointed Attila the Hun!"); [[w.schlesinger-robert-kennedy-and-his]], 838 ("if one more politician, on the level of Unruh, asks me to run, I''ll do it"; none of the Senate doves wants it); [[w.black-richard-m-nixon]], 512 ("Attila the Hun"). See [[cal.1968-01-19.defense]]. Chester (108) and Schlesinger (838) have the dinner after the cocktail party, that night. Names: Robert Kennedy, Clifford, McNamara, Unruh, Johnson, Newfield.'
     src:
       c: 02404fdc
       rows:
-        - 'w.chester-american-melodrama 107–8: 1, 2'
-        - 'w.shesol-mutual-contempt 412: ?'
-        - 'w.black-richard-m-nixon 512: ?'
+        - 'w.chester-american-melodrama 107–8: 3, 4, 2'
+        - 'w.shesol-mutual-contempt 412: 4'
+        - 'w.black-richard-m-nixon 512: 4'
     tags: [name:kennedy-robert-f, name:clifford-clark, name:mcnamara-robert-s, name:unruh-jesse-m, name:johnson-lyndon-b, name:newfield-jack, a:place:new-york-city]
     variants:
       - unit: '2'
@@ -3776,14 +3798,14 @@ entries:
         - 'via w.cosmas-joint-chiefs-of-staff 142 n.33a: 3, 5'
         - 'via w.cosmas-joint-chiefs-of-staff 142 n.33b: 3, 5'
         - 'w.westmoreland-soldier-reports 317, 339: 1, 3'
-        - 'w.branch-at-canaans-edge 676: ?'
         - 'via x.1968-01-24.5-000-men-massed-at-khesanh: 1, 2, 3, 4, 5'
-        - 'w.schlight-united-states-air-force 280: ?'
         - 'w.zaroulis-who-spoke-up 151: 3'
         - 'w.berman-lyndon-johnsons-war 140: 1, 3, 5'
         - 'w.lich-su-khang-chien-chong-my V, 79: 1, 3'
-        - 'w.buchanan-greatest-comeback 202: ?'
         - 'w.farrell-richard-nixon 320: ?'
+        - 'w.branch-at-canaans-edge 676: 1'
+        - 'w.schlight-united-states-air-force 280: 5'
+        - 'w.buchanan-greatest-comeback 202: 3'
     tags: [name:mcnamara-robert-s, name:westmoreland-william, name:johnson-lyndon-b, place:khe-sanh, a:place:khe-sanh, a:polity:drv]
     time_range:
       - 1968-01-20T16:00Z
@@ -4560,8 +4582,8 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=133: 1, 2, 3'
         - 'w.dallek-flawed-giant 517: 1, 3'
         - 'via w.dallek-flawed-giant 517 n.63: 1, 3'
-        - 'w.kotz-judgment-days 389: ?'
         - 'w.bernstein-guns-or-butter 498: 1, 2, 3'
+        - 'w.kotz-judgment-days 389: 1'
     tags: [name:johnson-lyndon-b, bill:civil-rights-1968, i:place:washington]
     time_range:
       - 1968-01-24T14:00Z
@@ -4582,16 +4604,19 @@ entries:
     time: 1968-01-24T18:00Z
     place: washington
     thread: japan-and-korea-pueblo
-    c: 'The National Security Council, 1 p.m., on the *Pueblo*. McNamara: the seizure planned, the Soviets told of it in advance;{1} the North Koreans "have no intention of returning the men or the ship." Wheeler: the ship''s "SOS"; no aircraft sent, the dark coming on and the defenses at Wonsan.{2} McNamara, for Moorer: less than 1 percent chance of error in the ship''s position, 15½ to 17½ miles from shore. Rostow: Bucher''s confession "appears to have been written by the Soviets." Johnson: tell Fulbright, "so that he will be more responsible about his statements."{3}'
+    c: 'The National Security Council, 1 p.m., on the *Pueblo*.{4} McNamara: the seizure planned, the Soviets told of it in advance;{5} the North Koreans "have no intention of returning the men or the ship." Wheeler: the ship''s "SOS"; no aircraft sent, the dark coming on and the defenses at Wonsan.{2} McNamara, for Moorer: less than 1 percent chance of error in the ship''s position, 15½ to 17½ miles from shore. Rostow: Bucher''s confession "appears to have been written by the Soviets." Johnson: tell Fulbright, "so that he will be more responsible about his statements."{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: 'FRUS 1964–68, XXIX, pt. 1, doc. [218](https://history.state.gov/historicaldocuments/frus1964-68v29p1/d218). [[w.longley-lbjs-1968]], 35–38 (the meeting; Longley cites it as doc. 213); [[w.drea-mcnamara-clifford-and-the-2011]], 487 (McNamara agrees with Johnson that Moscow knew of Pyongyang''s intentions in advance, on Thompson''s impressions; no meeting or day in the text, its n.11 citing the notes of the NSC of Jan. 24 at 480). Made public: FRUS 1964–68, XXIX, pt. 1 (2000). See [[cal.1968-01-23.japan-and-korea]]. Names: McNamara, Wheeler, Moorer, Rostow, Bucher, Fulbright, Johnson.'
     src:
       c: 0bc400b2
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v29p1/d218: 1, 2, 3'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v29p1/d218: 4, 5, 2, 3'
         - 'w.longley-lbjs-1968 35–38: 2, 3'
         - 'via w.longley-lbjs-1968 36 n.10: 2'
         - 'via w.longley-lbjs-1968 38 n.18: 3'
-        - 'w.drea-mcnamara-clifford-and-the-2011 487: ?'
+        - 'w.drea-mcnamara-clifford-and-the-2011 487: 5'
     tags: [name:mcnamara-robert-s, name:wheeler-earle, name:moorer-thomas, name:rostow-walt-w, name:bucher-lloyd-m, name:fulbright-j-william, name:johnson-lyndon-b, a:polity:ussr]
   - id: cal.1968-01-24.robert-kennedy-campaign
     when: Jan. 24
@@ -4904,7 +4929,7 @@ entries:
         - 'w.longley-lbjs-1968 39–40, 42–43: 1, 3, 4'
         - 'via w.longley-lbjs-1968 40 n.22a: 1, 3, 4'
         - 'via w.longley-lbjs-1968 43 n.27: 4'
-        - 'w.drea-mcnamara-clifford-and-the-2011 488: ?'
+        - 'w.drea-mcnamara-clifford-and-the-2011 488: 1'
     tags: [name:rusk-dean, name:mcnamara-robert-s, name:goldberg-arthur-j, name:rostow-walt-w, name:fulbright-j-william, name:russell-richard-b, name:kosygin-aleksei, name:johnson-lyndon-b]
   - id: cal.1968-01-25.japan-and-korea-pueblo-2
     when: Jan. 25
@@ -4920,7 +4945,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v29p1/d224: 1, 2'
         - 'w.longley-lbjs-1968 40: 1'
         - 'via w.longley-lbjs-1968 40 n.22b: 1'
-        - 'w.drea-mcnamara-clifford-and-the-2011 488, the footnote: ?'
+        - 'w.drea-mcnamara-clifford-and-the-2011 488, the footnote: 1'
     tags: [name:johnson-lyndon-b, name:kosygin-aleksei, name:rusk-dean, a:place:moscow, a:place:pueblo, a:polity:dprk]
   - id: cal.1968-01-25.elections-1968
     when: Jan. 25
@@ -5750,7 +5775,7 @@ entries:
         - 'w.berman-lyndon-johnsons-war 141: ?'
         - 'w.cosmas-joint-chiefs-of-staff 143: 1, 2'
         - 'via x.1968-01-29.jcsm-63-68-to-pres-29-jan: 1, 2'
-        - 'w.dallek-flawed-giant 502–03: ?'
+        - 'w.dallek-flawed-giant 502–03: 1, 2'
     tags: [name:wheeler-earle, name:westmoreland-william, name:johnson-lyndon-b, ok:note-substance, a:place:khe-sanh]
     time_range:
       - 1968-01-29T14:00Z
@@ -6126,12 +6151,12 @@ entries:
         - 'via w.cosmas-joint-chiefs-of-staff 145 n.43: 1, 2'
         - 'w.nguyen-hanois-war 108: 2'
         - 'w.clifford-counsel-to-the-president-2 472–73: 1'
-        - 'w.califano-triumph-and-tragedy-of 257: ?'
-        - 'w.branch-at-canaans-edge 680–81: ?'
         - 'via x.1968-01-30.tom-johnson-notes-of-meeting-jan: 1, 2'
         - 'w.lich-su-khang-chien-chong-my V, 80–82: 1, 2'
-        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Jan. 27–29, 1968: ?'
         - 'w.hsca-final-report 278: 3'
+        - 'w.califano-triumph-and-tragedy-of 257: 1, 2'
+        - 'w.branch-at-canaans-edge 680–81: 1'
+        - 'w.gaulle-lettres-notes-et-carnets-1987 chronology, Jan. 27–29, 1968: 1'
     tags: [place:da-nang, place:kontum, place:pleiku, place:nha-trang, place:ban-me-thuot, ok:note-substance, a:place:da-nang, a:place:kontum, a:place:pleiku, a:place:nha-trang, a:place:ban-me-thuot, name:king-martin-luther-jr]
     short: Tet
     time_range:
@@ -6145,6 +6170,10 @@ entries:
         witness: w.nixon-rn
         reads: the Tet offensive in Vietnam in February
         at: '298'
+      - unit: '1'
+        witness: w.gaulle-lettres-notes-et-carnets-1987
+        reads: dated Jan. 27–29
+        at: chronology, Jan. 27–29, 1968
   - id: cal.1968-01-30.defense-clifford
     when: Jan. 30
     date: '1968-01-30'
@@ -6188,17 +6217,20 @@ entries:
     also: [vietnam-tet]
     follows:
       - cal.1968-01-30.vietnam
-    c: 'Johnson with the Democratic leadership, 8:30 to 10:06 a.m., the attacks of Tet begun.{1} At the White House: Humphrey, McCormack, Albert, Boggs, Mansfield, Long, Fulbright, Sparkman, Byrd and Thomas Morgan; Rusk, McNamara, Wheeler and Harold Brown; O''Brien, Rostow, Sanders, Califano, Manatos and Tom Johnson.{5} Robert Byrd on Khe Sanh: 5,000 men against 40,000;{2} Johnson: the Joint Chiefs, in writing, prepared.{3} Wheeler: 5,900 American troops in the Khe Sanh garrison; 39,968 friendly forces against 38,590 enemy; 40 B-52 sorties and 500 tactical air sorties a day.{6} Russell Long: the response soft. Johnson: "There are 700 enemy dead now as a result of our actions in Vietnam. That is not soft."{4}'
+    c: 'Johnson with the Democratic leadership, 8:30 to 10:06 a.m., the attacks of Tet begun.{1} At the White House: Humphrey, McCormack, Albert, Boggs, Mansfield, Long, Fulbright, Sparkman, Byrd and Thomas Morgan; Rusk, McNamara, Wheeler and Harold Brown; O''Brien, Rostow, Sanders, Califano, Manatos and Tom Johnson.{5} Robert Byrd on Khe Sanh: 5,000 men against 40,000;{2} Johnson: the Joint Chiefs, in writing, prepared.{3} Wheeler: 5,900 American troops in the Khe Sanh garrison;{7} 39,968 friendly forces against 38,590 enemy; 40 B-52 sorties and 500 tactical air sorties a day.{8} Russell Long: the response soft. Johnson: "There are 700 enemy dead now as a result of our actions in Vietnam. That is not soft."{4}'
+    cut_from:
+      '7': '6'
+      '8': '6'
     n: '[FRUS 1964–68, VI, doc. 35](https://history.state.gov/historicaldocuments/frus1964-68v06/d35). [[w.barrett-uncertain-warriors]], 111–12 (Long; Johnson''s answer); [[w.berman-lyndon-johnsons-war]], 139, 143 (Byrd: "Are we prepared for this attack?"; Johnson: "I have it in writing that they are prepared"; Wheeler: 39,968 friendly against 38,590 enemy, "40 B-52 sorties and 500 tactical air sorties" a day; "This is ''68"); [[w.dallek-flawed-giant]], 503 (Johnson tells the congressional Democrats the Chiefs assured him of adequate forces at Khe Sanh: "I went around the table . . . I have it in writing that they are prepared"; not the hours, Byrd, Long or the enemy dead); [[w.berman-lyndon-johnsons-war]], 143. Made public: FRUS 1964–68, VI (2002). After [[cal.1968-01-30.vietnam]] (the sources above). See [[cal.1968-01-30.vietnam]]. Names: Johnson, Byrd, Long, Wheeler, Humphrey, McCormack, Albert, Boggs, Mansfield, Fulbright, Sparkman, Morgan, Rusk, McNamara, Harold Brown, O''Brien, Rostow, Sanders, Califano, Manatos, Tom Johnson.'
     src:
       c: 22f9c3a7
       rows:
         - 'w.barrett-uncertain-warriors 111–12: 1, 4'
         - 'via w.barrett-uncertain-warriors 112 n.11: 4'
-        - 'w.berman-lyndon-johnsons-war 139, 143: ?'
         - 'w.dallek-flawed-giant 503: 3'
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d35: 1, 5, 2, 3, 6, 4'
-        - 'w.berman-lyndon-johnsons-war 143: 6'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d35: 1, 5, 2, 3, 7, 8, 4'
+        - 'w.berman-lyndon-johnsons-war 143: 7, 8'
+        - 'w.berman-lyndon-johnsons-war 139, 143: 3, 8'
     tags: [name:johnson-lyndon-b, name:byrd-robert-c, name:long-russell-b, name:wheeler-earle, name:humphrey-hubert-h, name:mccormack-john-w, name:albert-carl, name:boggs-hale, name:mansfield-mike, name:fulbright-j-william, name:sparkman-john, name:morgan-thomas-e, name:rusk-dean, name:mcnamara-robert-s, name:brown-harold, name:obrien-lawrence-f, name:rostow-walt-w, name:sanders-h-barefoot-jr, name:califano-joseph-a-jr, name:manatos-mike-n, name:johnson-tom, a:place:khe-sanh]
   - id: cal.1968-01-30.republican-party-congress-2
     when: Jan. 30
@@ -6301,11 +6333,11 @@ entries:
       c: 1ee0a548
       rows:
         - 'w.barrett-uncertain-warriors 109: 1, 2, 3'
-        - 'w.clifford-counsel-to-the-president-2 472–73: ?'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d36: 1, 2, 3'
         - 'w.longley-lbjs-1968 55–56: 1'
         - 'w.dallek-flawed-giant 504: 3'
         - 'w.branch-at-canaans-edge 680–81: 4'
+        - 'w.clifford-counsel-to-the-president-2 472–73: 1, 3'
     tags: [name:rostow-walt-w, name:johnson-lyndon-b, a:place:saigon, a:place:pleiku]
     variants:
       - unit: '2'
@@ -6736,10 +6768,10 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d32: 1, 2'
         - 'w.nguyen-hanois-war 108: 1'
         - 'w.van-kien-dang-toan XXIX, 51: 1'
-        - 'w.van-kien-dang-toan XXIX, 1–41: ?'
         - 'w.van-kien-dang-toan XXIX, 69–161: ?'
         - 'w.lich-su-khang-chien-chong-my V, 43–44: 1, 2'
-        - 'w.khoo-collateral-damage 39: ?'
+        - 'w.van-kien-dang-toan XXIX, 1–41: 1'
+        - 'w.khoo-collateral-damage 39: 1'
     tags: [place:hanoi, a:place:hanoi, a:place:saigon, a:place:hue, a:place:da-nang]
     variants:
       - unit: '2'
@@ -6750,6 +6782,10 @@ entries:
         witness: w.lich-su-khang-chien-chong-my
         reads: the plenum met at Kim Bôi, Hòa Bình, to keep the strategic aim secret
         at: V, 43
+      - unit: '1'
+        witness: w.khoo-collateral-damage
+        reads: resolution passed in early January 1968, not December
+        at: '39'
   - id: cal.1968-01.mississippi
     when: Jan.
     date: 1968-01
@@ -6772,18 +6808,21 @@ entries:
     also: [japan-and-korea-pueblo]
     follows:
       - cal.1968-01-31.vietnam-tet
-    c: 'Breakfast with the congressional leaders on defense, 8:40 a.m.: Stennis, Margaret Chase Smith, Hayden, Milton Young, Mahon, Bow, Bates.{1} Johnson: "A desperate attack is being launched against us in Vietnam";{2} the North Koreans and Vietnam "a coordinated challenge";{3} "I ask you to measure your statements before you make them"; "We may have to extend enlistments. We may have to have 100 million dollars for Korea. We may need further call-ups."{4} Helms: the incursions along the DMZ and the *Pueblo* connected, to divert attention from Vietnam.{5}'
+    c: 'Breakfast with the congressional leaders on defense, 8:40 a.m.: Stennis, Margaret Chase Smith, Hayden, Milton Young, Mahon, Bow, Bates.{1} Johnson: "A desperate attack is being launched against us in Vietnam";{2} the North Koreans and Vietnam "a coordinated challenge";{3} "I ask you to measure your statements before you make them";{6} "We may have to extend enlistments. We may have to have 100 million dollars for Korea. We may need further call-ups."{7} Helms: the incursions along the DMZ and the *Pueblo* connected, to divert attention from Vietnam.{5}'
+    cut_from:
+      '6': '4'
+      '7': '4'
     n: 'FRUS 1964–68, VI, doc. [39](https://history.state.gov/historicaldocuments/frus1964-68v06/d39). [[w.longley-lbjs-1968]], 45, 57–58 (the breakfast); [[w.berman-lyndon-johnsons-war]], 147–48 (the Chiefs "I almost had to have them sign up in blood"; Wheeler on the attackers in civilian and police clothes; Berman has it in the evening); [[w.dallek-flawed-giant]], 505 (Jan. 31 with congressional leaders: "agents of the enemy" at work in this country; "The greatest source of Communist propaganda statements is our own statements"; asks the legislators to measure their statements; not the hours, the attendees, Korea or Helms). Made public: FRUS 1964–68, VI (2002). Check: Longley names Rivers at the breakfast (45, 57); FRUS''s list of those present does not. See [[cal.1968-01-30.vietnam]]. Names: Stennis, Margaret Chase Smith, Hayden, Milton Young, Mahon, Bow, Bates, Helms, Johnson.'
     src:
       c: 5a248836
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d39: 1, 2, 3, 4, 5'
-        - 'w.longley-lbjs-1968 45, 57–58: 2, 3, 4, 5'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d39: 1, 2, 3, 6, 7, 5'
+        - 'w.longley-lbjs-1968 45, 57–58: 2, 3, 6, 7, 5'
         - 'via w.longley-lbjs-1968 45 n.34a: 3, 5'
         - 'via w.longley-lbjs-1968 45 n.34b: 3, 5'
-        - 'via w.longley-lbjs-1968 58 n.7: 2, 4'
+        - 'via w.longley-lbjs-1968 58 n.7: 2, 6, 7'
         - 'w.berman-lyndon-johnsons-war 147–48: ?'
-        - 'w.dallek-flawed-giant 505: ?'
+        - 'w.dallek-flawed-giant 505: 1, 6'
     tags: [name:stennis-john-c, name:smith-margaret-chase, name:hayden-carl, name:young-milton-r, name:mahon-george-h, name:bow-frank-t, name:bates-william-h, name:helms-richard, name:johnson-lyndon-b, a:place:dmz]
   - id: cal.1968-01.democratic-party
     when: Jan.
@@ -6856,9 +6895,9 @@ entries:
       c: 83e4c8f6
       rows:
         - 'w.chester-american-melodrama 116: 1, 2'
-        - 'w.shesol-mutual-contempt 414–15: ?'
         - 'w.thomas-robert-kennedy 357: 2'
         - 'via x.1968-01-31.pete-hamill-to-robert-kennedy-letter-jan-31-1968: 2'
+        - 'w.shesol-mutual-contempt 414–15: 2'
     tags: [name:kennedy-robert-f, a:place:howth, a:polity:ie, name:pete-hamill]
   - id: cal.1968-01.program
     when: Jan., before the 17th

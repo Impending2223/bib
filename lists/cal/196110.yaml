@@ -103,8 +103,8 @@ entries:
     src:
       c: d5b86321
       rows:
-        - 'w.salinger-with-kennedy 199–200: ?'
         - 'w.beschloss-crisis-years 317–20: 2'
+        - 'w.salinger-with-kennedy 199–200: date'
     tags: [name:salinger-pierre, name:kennedy-john-f, name:rusk-dean, name:khrushchev-nikita-s, name:bolshakov-georgi, ok:fields-time, a:place:providence, name:bohlen-charles-e]
   - id: cal.1961-10-01.china-leadership
     when: Oct. 1
@@ -684,8 +684,8 @@ entries:
       c: 24c787bb
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d171: 1, 2'
-        - 'w.gaulle-lettres-notes-et-carnets-1986 413: ?'
         - 'w.gaulle-discours-et-messages-3 376: 3'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 413: 1'
     tags: [name:de-gaulle-charles, a:polity:fr, a:place:urals, name:gavin-james-m]
   - id: cal.1961-10-02.laos
     when: Oct. 2
@@ -3435,7 +3435,7 @@ entries:
       c: aae3dfe8
       rows:
         - 'w.thomas-robert-kennedy 157: 1, 2'
-        - 'w.sen-church-alleged-assassination-plots 128–29: ?'
+        - 'w.sen-church-alleged-assassination-plots 128–29: 1'
     tags: [name:kennedy-robert-f, name:maheu-robert-a, name:castro-fidel]
     time_range:
       - 1961-10-05T13:00Z
@@ -3560,10 +3560,10 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 323: 1, 2'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 542: 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 206: 2'
-        - 'w.chen-yi-nianpu 894: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1815: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 333: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 156: 2'
+        - 'w.chen-yi-nianpu 894: 2'
+        - 'w.zhu-de-nianpu-xinbian III, 1815: 2'
+        - 'w.qian-xiangli-lishi-de-bianju 333: 2'
     tags: [polity:prc, polity:np, name:zhou-enlai, name:mahendra-bir-bikram-shah-deva, a:place:peking, a:polity:prc, a:polity:np]
     time_zone: Asia/Shanghai
   - id: cal.1961-10-05.china-leadership-5
@@ -4474,24 +4474,26 @@ entries:
     place: washington
     thread: berlin-and-vienna
     also: [laos]
-    c: 'Gromyko at the White House. Berlin;{1} no movement.{2} A Friday evening, more than two hours in the Oval Room of the residence. Gromyko again puts West Berlin as an international zone; Kennedy: "You''re offering us an apple for an orchard." Kennedy gives him Krylov''s fable of the swan, the pike and the crab, a copy for Khrushchev too.{3} Gromyko agrees to bilateral talks through Thompson. Laos too is discussed (with Rusk, Kohler and Akalovsky; Menshikov, Semenov and Sukhodrev).{5} He takes up too a Berlin treaty and security.{8}'
+    c: 'Gromyko at the White House.{9} Berlin;{10} no movement.{2} A Friday evening, more than two hours in the Oval Room of the residence. Gromyko again puts West Berlin as an international zone; Kennedy: "You''re offering us an apple for an orchard." Kennedy gives him Krylov''s fable of the swan, the pike and the crab, a copy for Khrushchev too.{3} Gromyko agrees to bilateral talks through Thompson. Laos too is discussed (with Rusk, Kohler and Akalovsky; Menshikov, Semenov and Sukhodrev).{5} He takes up too a Berlin treaty and security.{8}'
     cut_from:
       '8': '7'
+      '9': '1'
+      '10': '1'
     n: '[FRUS 1961–63, XXIV, doc. 199](https://history.state.gov/historicaldocuments/frus1961-63v24/d199) (5 p.m.; participants). [FRUS 1961–63, XIV, doc. 170](https://history.state.gov/historicaldocuments/frus1961-63v14/d170). [[w.reeves-president-kennedy]], 239; [[w.sorensen-kennedy]], 599 ("You have offered to trade us an apple for an orchard"); [[w.odonnell-johnny-we-hardly-knew]], 345–46 (a Friday evening in October: Gromyko in the Oval Room of the residence for more than two hours; West Berlin as an international zone, Kennedy: "You''re offering us an apple for an orchard"; Krylov''s fable of the swan, the pike and the crab, a copy for Gromyko and one for Khrushchev; the troika); [[w.odonnell-johnny-we-hardly-knew]], 345–46; [[w.akten-zur-auswartigen-politik]], no. 2, 14 n.12. [[w.ddf-1962]], I, no. 1, 1–2 and n.2 (Gromyko''s New York and Washington talks of September and October, recalled); [[w.beschloss-crisis-years]], 321. [[w.aapd-1961]], no. 392, 1559 n.4. [[w.aapd-1961]], no. 410, 1626 n.8. To check: *Time*, Oct. 13, 1961 (cited by [[w.reeves-president-kennedy]], 239). See [[cal.1961-06-03.berlin-and-vienna]]. Names: Gromyko, Kennedy, Khrushchev, Thompson, Rusk, Kohler, Akalovsky, Menshikov, Semenov, Sukhodrev.'
     src:
       c: 9936be4e
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d170: 1, 2'
-        - 'w.reeves-president-kennedy 239: 1, 2'
-        - 'via w.reeves-president-kennedy 239 n.gromyko-came-to-the-white-house: 1, 2'
-        - 'w.sorensen-kennedy 599: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v14/d170: 9, 10, 2'
+        - 'w.reeves-president-kennedy 239: 9, 10, 2'
+        - 'via w.reeves-president-kennedy 239 n.gromyko-came-to-the-white-house: 9, 10, 2'
+        - 'w.sorensen-kennedy 599: 9, 10'
         - 'w.odonnell-johnny-we-hardly-knew 345–46: 3'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d199: 5'
-        - 'w.akten-zur-auswartigen-politik no. 2, 14 n.12: 1, 2, 3, 5, 8'
-        - 'w.ddf-1962 I, no. 1, 1–2 and n.2: ?'
-        - 'w.aapd-1961 no. 392, 1559 n.4: 1, 2, 3, 5'
-        - 'w.aapd-1961 no. 410, 1626 n.8: 1, 2, 3, 5'
-        - 'w.beschloss-crisis-years 321: 1'
+        - 'w.akten-zur-auswartigen-politik no. 2, 14 n.12: 9, 10, 2, 3, 5, 8'
+        - 'w.aapd-1961 no. 392, 1559 n.4: 9, 10, 2, 3, 5'
+        - 'w.aapd-1961 no. 410, 1626 n.8: 9, 10, 2, 3, 5'
+        - 'w.beschloss-crisis-years 321: 9, 10'
+        - 'w.ddf-1962 I, no. 1, 1–2 and n.2: 9'
     tags: [name:gromyko-andrei, name:kennedy-john-f, name:khrushchev-nikita-s, name:rusk-dean, name:kohler-foy-d, name:akalovsky-alexander, name:menshikov-mikhail, name:semenov-vladimir-s, name:sukhodrev-viktor-m, name:thompson-llewellyn-e, a:place:berlin, a:place:west-berlin, a:polity:la]
   - id: cal.1961-10-06.berlin-and-vienna-16
     when: Oct. 6
@@ -4639,7 +4641,7 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XVI, 130–31: 2'
         - 'w.deng-xiaoping-nianpu-1904 III, 1662: 2'
         - 'w.mao-zedong-zhuan V, ch. 68: 2'
-        - 'w.zhu-de-nianpu-xinbian III, 1815: ?'
+        - 'w.zhu-de-nianpu-xinbian III, 1815: 1, 2'
     tags: [polity:prc, name:mao-zedong, name:deng-xiaoping, name:peng-zhen, vis:only:prc, name:liu-jianxun, name:liu-zihou, name:wang-renzhong, a:place:hubei, a:place:guangxi, a:place:hebei]
     time_zone: Asia/Shanghai
   - id: cal.1961-10-06.china-leadership-2
@@ -4655,7 +4657,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 438: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 323: 1'
-        - 'w.chen-yi-nianpu 894–95: ?'
+        - 'w.chen-yi-nianpu 894–95: 1'
     tags: [polity:prc, polity:np, name:zhou-enlai, name:mahendra-bir-bikram-shah-deva, a:place:xian, a:place:sanmenxia, a:place:luoyang, a:place:peking]
     time_range:
       - 1961-10-05T22:00Z
@@ -5954,22 +5956,25 @@ entries:
     date: '1961-10-07'
     thread: china-mao
     also: [china-agriculture]
-    c: 'The Center''s directive on the basic accounting unit in the villages, titled and approved by Mao: by most accounts the team (the old small team), not the brigade, the better unit, ending production in one and distribution in the other; every level to inquire in person through late October and early November, a trial brigade or two a county, no general change;{1} the December work conference to decide.{2} Reports are due by the end of November; trials are not to spread yet, and are not to cost the brigades their draft animals and tools.{3}'
+    c: 'The Center''s directive on the basic accounting unit in the villages, titled and approved by Mao: by most accounts the team (the old small team), not the brigade, the better unit, ending production in one and distribution in the other;{4} every level to inquire in person through late October and early November, a trial brigade or two a county, no general change;{5} the December work conference to decide.{2} Reports are due by the end of November; trials are not to spread yet, and are not to cost the brigades their draft animals and tools.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 7, 1961. [[w.macfarquhar-origins-of-the-cultural]], III, 70 (the directive authorizing trials of team accounting); [[w.jianguo-yilai-mao-zedong]], XVI, 140–42 (Oct. 7, 1961; Mao''s notes on the draft, 1 a.m.: print it as it stands for the comrades; Peng Zhen to handle; his title and changes; the draft''s text, note 1); [[w.mao-zedong-zhuan]], V, ch. 68 (Oct. 7: the Center''s directive on the basic accounting unit issues after Mao''s revisions: the bureaus, provinces, prefectures and counties to study it in the second half of October and the first half of November, their first secretaries going down in person). [[w.peng-zhen-nianpu-1902]], IV, 155 (Oct. 7, 1961; Mao to Peng Zhen: print the Center''s directive on the basic accounting unit in the villages to the regional bureaus and provincial committees, for investigation and trials, reports by the end of November); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 738–43 (the directive printed in full, with the Handan record of Sept. 27 attached; sent with five Hebei papers, the Hubei report of Sept. 25 and its two enclosures, two Shandong papers and the Guangdong investigation group''s report of March on the Lixi brigade); [[w.nongye-jitihua-zhongyao-wenjian]], 518 (the directive, dated Oct. 7, 1961; Mao''s title and approval are not stated; the attachments are not printed (518 n.)); [[w.nongye-jitihua-zhongyao-wenjian]], 518; [[w.lin-yunhui-wutuobang-yundong]], 697; [[w.lin-yunhui-wutuobang-yundong]], 798; [[w.qian-xiangli-lishi-de-bianju]], 63 and n.16. Made public: 1997 ([[w.jianguo-yilai-zhongyao-wenxian]], XIV, 738–43). Printed for internal circulation: [[w.nongye-jitihua-zhongyao-wenjian]] (1981). Names: Mao Zedong, Peng Zhen.'
     src:
       c: f2bd49a0
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, Oct. 7, 1961: 1, 2'
-        - 'w.macfarquhar-origins-of-the-cultural III, 70: 1'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 70 n.170: 1'
-        - 'w.jianguo-yilai-mao-zedong XVI, 140–42: 1, 2'
-        - 'w.mao-zedong-zhuan V, ch. 68: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 155: 1'
-        - 'w.jianguo-yilai-zhongyao-wenxian XIV, 738–43: ?'
+        - 'w.zedong-mao-zedong-nianpu V, Oct. 7, 1961: 4, 5, 2'
+        - 'w.macfarquhar-origins-of-the-cultural III, 70: 4, 5'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 70 n.170: 4, 5'
+        - 'w.jianguo-yilai-mao-zedong XVI, 140–42: 4, 5, 2'
+        - 'w.peng-zhen-nianpu-1902 IV, 155: 4, 5'
         - 'w.nongye-jitihua-zhongyao-wenjian 518: 3'
-        - 'w.lin-yunhui-wutuobang-yundong 697: 1, 2, 3'
-        - 'w.lin-yunhui-wutuobang-yundong 798: 1, 2, 3'
-        - 'w.qian-xiangli-lishi-de-bianju 63 and n.16: 1, 2, 3'
+        - 'w.lin-yunhui-wutuobang-yundong 697: 4, 5, 2, 3'
+        - 'w.lin-yunhui-wutuobang-yundong 798: 4, 5, 2, 3'
+        - 'w.qian-xiangli-lishi-de-bianju 63 and n.16: 4, 5, 2, 3'
+        - 'w.mao-zedong-zhuan V, ch. 68: 4, 5'
+        - 'w.jianguo-yilai-zhongyao-wenxian XIV, 738–43: 4'
     tags: [polity:prc, name:mao-zedong, name:peng-zhen, vis:only:prc]
   - id: cal.1961-10-07.china-leadership-2
     when: Oct. 7
@@ -6582,19 +6587,24 @@ entries:
     date: '1961-10-08'
     thread: laos
     also: [australia-new-zealand]
-    c: The three princes agree on Souvanna as sole candidate for premier;{3} he will try to form a government of national unity. The United States, Britain, France and Australia agree on a plan to regroup, integrate and demobilize the Laotian forces into a new national army.{4} Also a 16-seat cabinet and a "truly neutral" center group, Phoumi to insist that half its seats go to neutrals not from Xieng Khouang; the premier and vice premier may each hold another portfolio. Phoumi plans to fly to Luang Prabang on Oct. 10 to seek a royal audience for Souvanna, possibly for the 11th; the makeup may take weeks, Souphanouvong refusing to go there. Brown is told on Oct. 8 to urge Phoumi to take Defense, or at least Interior, with Phoui Sananikone at Foreign Affairs, and to press for prior agreement on demobilizing and integrating the three forces.{2}
+    c: The three princes agree on Souvanna as sole candidate for premier;{3} he will try to form a government of national unity.{5} The United States, Britain, France and Australia agree on a plan to regroup, integrate and demobilize the Laotian forces into a new national army.{6} Also a 16-seat cabinet and a "truly neutral" center group, Phoumi to insist that half its seats go to neutrals not from Xieng Khouang; the premier and vice premier may each hold another portfolio. Phoumi plans to fly to Luang Prabang on Oct. 10 to seek a royal audience for Souvanna, possibly for the 11th;{7} the makeup may take weeks, Souphanouvong refusing to go there.{8} Brown is told on Oct. 8 to urge Phoumi to take Defense, or at least Interior, with Phoui Sananikone at Foreign Affairs, and to press for prior agreement on demobilizing and integrating the three forces.{9}
     cut_from:
       '3': '1'
       '4': '1'
+      '5': '4'
+      '6': '4'
+      '7': '2'
+      '8': '2'
+      '9': '2'
     n: '[FRUS 1961–63, XXIV, doc. 203](https://history.state.gov/historicaldocuments/frus1961-63v24/d203) (para. 1, telegrams 562 and 563 from Vientiane and 322 to Vientiane). [[w.kaplan-mcnamara-ascendancy-1961-1965]], 251; [[w.guan-vietnamese-communists-relations-with]], 207 (Ban Hin Heup; Souvanna Phouma to head a provisional coalition, its make-up not agreed; no meeting since, no venue agreed); [[w.ddf-1962]], I, no. 133, 437 n.4. Check: that Phoumi flew to Luang Prabang on Oct. 10 as planned. Names: Souvanna Phouma, Phoumi, Souphanouvong, Brown, Phoui Sananikone.'
     src:
       c: c923860c
       rows:
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 251: 3, 4'
-        - 'via x.1961-10-11.battle-executive-secretary-state-for-mcgeorge-bundy: 3, 4'
-        - 'w.guan-vietnamese-communists-relations-with 207: ?'
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d203: 2'
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 251: 3, 5, 6'
+        - 'via x.1961-10-11.battle-executive-secretary-state-for-mcgeorge-bundy: 3, 5, 6'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d203: 7, 8, 9'
         - 'w.ddf-1962 I, no. 133, 437 n.4: 3'
+        - 'w.guan-vietnamese-communists-relations-with 207: 3, 5, 8'
     tags: [name:souvanna-phouma, name:phoumi-nosavan, name:souphanouvong, name:brown-winthrop-g, name:phoui-sananikone, a:polity:us, a:polity:uk, a:polity:fr, a:polity:au, a:place:xieng-khouang, a:place:luang-prabang]
   - id: cal.1961-10-08.china-leadership
     when: Oct. 8
@@ -6898,11 +6908,11 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 438: 1, 2'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 542: 1'
-        - 'w.yang-shangkun-riji II, 76: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 156: 3'
         - 'w.chen-yi-nianpu 895: 4'
         - 'w.zhu-de-nianpu-xinbian III, 1815: 5'
         - 'w.lin-yunhui-wutuobang-yundong 798: 1, 2, 3, 4, 5'
+        - 'w.yang-shangkun-riji II, 76: 1'
     tags: [polity:prc, name:zhou-enlai, name:sun-yat-sen, name:liu-shaoqi, name:song-qingling, name:peng-zhen, name:chen-yi, name:zhu-de, a:polity:prc]
     time_zone: Asia/Shanghai
   - id: cal.1961-10-09.china-leadership-3
@@ -8868,14 +8878,14 @@ entries:
         - 'w.bissell-reflections-of-a-cold 150: 1, 2'
         - 'w.preston-war-council 90: 2'
         - 'via w.preston-war-council 90 n.41c: 2'
-        - 'w.futrell-united-states-air-force 76, 80: ?'
         - 'w.taylor-swords-and-plowshares 224–26: 2'
         - 'w.selverstone-kennedy-withdrawal 36: 2, 3'
-        - 'w.guan-vietnamese-communists-relations-with 205: ?'
         - 'w.moyar-triumph-forsaken 135: 1, 2, 4'
         - 'w.futrell-united-states-air-force 80: 5'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d204: 6'
         - 'w.freedman-kennedys-wars 327: 2'
+        - 'w.futrell-united-states-air-force 76, 80: 5'
+        - 'w.guan-vietnamese-communists-relations-with 205: 2, 3'
     tags: [name:taylor-maxwell, name:kennedy-john-f, name:rostow-walt-w, name:harriman-w-averell, name:mcnamara-robert-s, a:polity:la, a:place:saigon, name:rusk-dean, name:lemnitzer-lyman-l, name:dulles-allen-w, name:cottrell-sterling-j, name:wilson-donald-m, name:bissell-richard-m-jr, name:ball-george-w, name:gilpatric-roswell-l, name:bundy-mcgeorge, ok:fields-place]
     time_range:
       - 1961-10-11T10:00Z
@@ -8941,17 +8951,20 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [china-foreign]
-    c: 'Zhou Enlai, Oct. 11–14, receives U Nu. On the 12th, returning the call: experience comes from foreigners and, chiefly, from one''s own building; underdeveloped states build to be self-reliant; light industry first, which returns money quickly; heavy industry neither left out nor overdone.{1} On the 13th he signs the boundary protocol, which finally settles the boundary left by history, a peaceful and friendly one;{2} that evening at U Nu''s farewell dinner: another model of peaceful coexistence of states of different systems.{3} The joint communiqué is issued the 14th.{4}'
+    c: 'Zhou Enlai, Oct. 11–14, receives U Nu. On the 12th, returning the call: experience comes from foreigners and, chiefly, from one''s own building;{5} underdeveloped states build to be self-reliant; light industry first, which returns money quickly; heavy industry neither left out nor overdone.{6} On the 13th he signs the boundary protocol, which finally settles the boundary left by history, a peaceful and friendly one;{2} that evening at U Nu''s farewell dinner: another model of peaceful coexistence of states of different systems.{3} The joint communiqué is issued the 14th.{4}'
+    cut_from:
+      '5': '1'
+      '6': '1'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 439 (Oct. 11, 1961); [[w.zhou-enlai-waijiao-huodong]], 324 (Oct. 11, 1961; 晚7时, 人民大会堂, 会见并宴请); [[w.zhou-enlai-waijiao-huodong]], 324 (Oct. 12, 1961; 下午2时50分, 钓鱼台宾馆, 回访); [[w.zhou-enlai-waijiao-huodong]], 324 (Oct. 13, 1961; 下午, the Great Hall of the People; the protocol signed); [[w.zhou-enlai-waijiao-huodong]], 324–25 (Oct. 13, 1961; 晚上, the Great Hall of the People; U Nu''s farewell banquet); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 542 (Oct. 13, 1961; Liu attends the signing of the boundary protocol); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 207 (Oct. 13, 1961; Zhou and U Nu sign the Sino-Burmese boundary protocol for their governments, which finally settles the boundary left by history); [[w.chen-yi-nianpu]], 895–96 (Chen Yi present at Zhou''s meeting with U Nu the evening of Oct. 11, and at Zhou''s return call and talks at the guesthouse the afternoon of Oct. 12; at the signing of the boundary protocol at 6:20 p.m., Oct. 13; at U Nu''s farewell banquet in the banquet hall of the Great Hall of the People that evening). Made public: 1993. The time is the first day''s. Names: Zhou Enlai, U Nu.'
     src:
       c: 059136d4
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 439: 1, 2, 3, 4'
+        - 'w.zhou-enlai-nianpu-1949 II, 439: 5, 6, 2, 3, 4'
         - 'w.zhou-enlai-waijiao-huodong 324: 2'
         - 'w.zhou-enlai-waijiao-huodong 324–25: 3'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 542: 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 207: 2, 3, 4'
-        - 'w.chen-yi-nianpu 895–96: ?'
+        - 'w.chen-yi-nianpu 895–96: 5, 2, 3'
     tags: [polity:prc, polity:bu, name:zhou-enlai, name:u-nu, vis:only:prc+bu]
     time_zone: Asia/Shanghai
   - id: cal.1961-10-11.china-leadership-3
@@ -9860,19 +9873,23 @@ entries:
     place: peking
     thread: china-polemic
     also: [vietnam-hanoi, soviet-union]
-    c: 'The Yinian Tang.{1} The Politburo Standing Committee at 6 p.m.; then Mao, Liu Shaoqi, Zhou Enlai, Zhu De, Chen Yun, Lin Biao, Deng Xiaoping and Peng Zhen give a dinner for Hồ Chí Minh and Lê Duẩn on their way to the Soviet Twenty-second Congress. Mao: South Vietnam''s situation very good, the Vietnamese party''s work good. Hồ: forms of struggle there new to Vietnam, and to China.{2}'
+    c: 'The Yinian Tang.{1} The Politburo Standing Committee at 6 p.m.;{3} then Mao, Liu Shaoqi, Zhou Enlai, Zhu De, Chen Yun, Lin Biao, Deng Xiaoping and Peng Zhen give a dinner for Hồ Chí Minh and Lê Duẩn on their way to the Soviet Twenty-second Congress.{4} Mao: South Vietnam''s situation very good, the Vietnamese party''s work good. Hồ: forms of struggle there new to Vietnam, and to China.{5}'
+    cut_from:
+      '3': '2'
+      '4': '2'
+      '5': '2'
     n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 12, 1961. [[w.zhou-enlai-waijiao-huodong]], 324 (Oct. 12, 1961; 晚上, 会见并宴请胡志明、黎笋, with Mao Zedong and Liu Shaoqi); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 542 (Oct. 12, 1961; Liu, with Mao, Zhou Enlai, Zhu De, Chen Yun, Lin Biao and Deng Xiaoping, meets Hồ Chí Minh, chairman of the Vietnam Workers'' Party Central Committee and president of the DRV, and Lê Duẩn, first secretary); [[w.deng-xiaoping-nianpu-1904]], III, 1662 (Oct. 12, 1961; evening; Deng, with Mao, Liu, Zhou, Zhu De, Chen Yun, Lin Biao and others, meets Hồ and Lê Duẩn); [[w.peng-zhen-nianpu-1902]], IV, 157 (Oct. 12, 1961, evening; Peng Zhen, with Mao, Liu Shaoqi, Zhou Enlai, Zhu De, Chen Yun, Lin Biao, Deng Xiaoping and others, meets and dines Hồ Chí Minh and Lê Duẩn); [[w.guan-vietnamese-communists-relations-with]], 206 (Hồ and Lê Duẩn with Mao, Liu Shaoqi, Zhou Enlai, Zhu De, Chen Yun, Deng Xiaoping and Peng Zhen, "cordial"; a banquet after); [[w.zhu-de-nianpu-xinbian]], III, 1817 (Oct. 12, 1961, 6 p.m.; Zhu De 朱德 goes to the Yinian Tang 颐年堂 for the meeting); [[w.chen-yun-nianpu-xiuding]], III, 110 (evening: Chen Yun, with Liu Shaoqi, Zhou Enlai, Zhu De, Lin Biao, Deng Xiaoping and Peng Zhen, with Mao meets and gives a banquet for Hồ Chí Minh and Lê Duẩn 黎笋, passing through for the Soviet Twenty-second Congress). The meeting and the banquet were reported at the time: Guan has them, "cordial," from [[w.guo-ming-xiandai-zhong-yue-guanxi]], II, 439–40, a compilation of the speeches and press reports, itself printed for internal circulation ("neibu faxing": [[w.guan-vietnamese-communists-relations-with]], 7, 206 n.7a); they take no Made public (ruling 76(3)). Made public (the Standing Committee at 6 p.m.; the words of Mao and Hồ): [[w.zedong-mao-zedong-nianpu]], V, Oct. 12, 1961 (2013; marking not seen). To check: [[w.guo-ming-xiandai-zhong-yue-guanxi]], II, 439–40 (cited by [[w.guan-vietnamese-communists-relations-with]], 206 n.7a); [[w.zhu-de-nianpu]] (the 1986 edition); [[w.chen-yun-nianpu-1905]] (the 2000 first edition). Names: Mao Zedong, Liu Shaoqi, Zhou Enlai, Zhu De, Chen Yun, Lin Biao, Deng Xiaoping, Peng Zhen, Hồ Chí Minh, Lê Duẩn. Check: whether the 1986 edition of the Zhu De nianpu or the 2000 first edition of the Chen Yun nianpu prints the Standing Committee''s meeting or the words; if so, Made public moves to the earlier.'
     src:
       c: 3565f3c7
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, Oct. 12, 1961: 1, 2'
+        - 'w.zedong-mao-zedong-nianpu V, Oct. 12, 1961: 1, 3, 4, 5'
         - 'w.zhou-enlai-waijiao-huodong 324: 1'
-        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 542: 2'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1662: 2'
-        - 'w.peng-zhen-nianpu-1902 IV, 157: 2'
-        - 'w.guan-vietnamese-communists-relations-with 206: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1817: ?'
-        - 'w.chen-yun-nianpu-xiuding III, 110: 2'
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 542: 3, 4, 5'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1662: 3, 4, 5'
+        - 'w.peng-zhen-nianpu-1902 IV, 157: 3, 4, 5'
+        - 'w.chen-yun-nianpu-xiuding III, 110: 3, 4, 5'
+        - 'w.guan-vietnamese-communists-relations-with 206: 4'
+        - 'w.zhu-de-nianpu-xinbian III, 1817: 1, 3'
     tags: [polity:prc, polity:drv, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:chen-yun, name:lin-biao, name:deng-xiaoping, name:peng-zhen, name:ho-chi-minh, name:le-duan, vis:only:prc+drv, a:polity:rvn, a:polity:prc, a:polity:ussr]
     time_zone: Asia/Shanghai
   - id: cal.1961-10-12.china-leadership-2
@@ -11854,17 +11871,19 @@ entries:
     place: peking
     thread: china-coal
     part_of: cal.1961-10.china-leadership-2
-    c: 'Peking 北京. Chen Yun 陈云 closes the coal forum 煤炭座谈会: the coal departments'' work is good.{2} Output rose far above the First Five-Year Plan''s and served the three years of the leap; its fall is no sign that the work has got worse; the lessons, good and bad, to be summed up.{4} Output rose three years and fell this year; targets by conditions, not wishes; construction with its investment, materials and equipment, the north first for coal; piece wages for miners and extra grain, safety, some miners'' families to live at the mines, miners'' sons taken on; old technicians given posts and power; strong managers, the Party committee to restore rules wrongly scrapped.{3}'
+    c: 'Peking 北京.{5} Chen Yun 陈云 closes the coal forum 煤炭座谈会: the coal departments'' work is good.{6} Output rose far above the First Five-Year Plan''s and served the three years of the leap; its fall is no sign that the work has got worse; the lessons, good and bad, to be summed up.{4} Output rose three years and fell this year; targets by conditions, not wishes; construction with its investment, materials and equipment, the north first for coal; piece wages for miners and extra grain, safety, some miners'' families to live at the mines, miners'' sons taken on; old technicians given posts and power; strong managers, the Party committee to restore rules wrongly scrapped.{3}'
     cut_from:
       '2': '1'
       '3': '1'
+      '5': '2'
+      '6': '2'
     n: '[[w.chen-yun-tongzhi-wengao]], 177–83 (《在煤炭工作座谈会上的谈话》, dated October 1961); [[w.chen-yun-wenji]], III, 380 (at the forum''s end; the opening words, the coal departments'' work good); [[w.chen-yun-wenji]], III, 380–81. Printed for internal circulation: [[w.chen-yun-tongzhi-wengao]] (1980). Made public: 2005 ([[w.chen-yun-wenji]]). Check: [[w.chen-yun-wenji]], III, 380–81, prints the closing words as three points, which share with the talk of [[w.chen-yun-tongzhi-wengao]], 177–83, only the opening, that the work is good; whether one talk. See [[cal.1961-10.china-leadership-2]]. Names: Chen Yun. Check: the day; [[w.chen-yun-wenji]], III, 380, puts the words at the forum''s end, which [[w.jin-chongji-chen-yun-zhuan]], III, 1285, puts on Nov. 3, but the wengao dates the talk October 1961.'
     src:
       c: bcc70fe9
       rows:
-        - 'w.chen-yun-tongzhi-wengao 177–83: ?'
-        - 'w.chen-yun-wenji III, 380: ?'
-        - 'w.chen-yun-wenji III, 380–81: 2, 4'
+        - 'w.chen-yun-wenji III, 380–81: 5, 6, 4'
+        - 'w.chen-yun-tongzhi-wengao 177–83: 6'
+        - 'w.chen-yun-wenji III, 380: 6'
     tags: [polity:prc, vis:only:prc, name:chen-yun, a:place:peking]
   - id: cal.1961-10-14.laos-3
     when: Oct. 14
@@ -13478,8 +13497,6 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 126 n.42c: 4'
         - 'via w.macfarquhar-origins-of-the-cultural III, 126 n.42d: 4'
         - 'w.yang-shangkun-riji II, 78: 1'
-        - 'w.friedman-shadow-cold-war 77, 87: ?'
-        - 'w.guan-vietnamese-communists-relations-with 206: ?'
         - 'w.qian-xiangli-lishi-de-bianju 254: 4'
         - 'w.akten-zur-auswartigen-politik no. 10, 65 n.9: 1, 2, 3, 4'
         - 'w.aapd-1961 no. 140, 624 n.13: 1, 2, 3, 4'
@@ -13489,7 +13506,6 @@ entries:
         - 'w.hsca-final-report 26: 1, 2, 3, 4, 5'
         - 'w.akten-zur-auswartigen-politik no. 270, 1193 n.13: 6'
         - 'w.ddf-1962 I, no. 3, 6 n.3: 1'
-        - 'w.ddf-1962 I, no. 46, 129 n.3: ?'
         - 'w.akten-zur-auswartigen-politik no. 61, 301 n.67, 323 n.138: 1, 2, 3, 4, 5, 6'
         - 'w.akten-zur-auswartigen-politik no. 98, 496–97 n.42: 1, 2, 3, 4, 5, 6'
         - 'w.ddf-1962 I, no. 161, 520: 1, 2, 3, 4, 5, 6'
@@ -13504,6 +13520,9 @@ entries:
         - 'w.aapd-1961 no. 458, 1816 nn.7–8: 1, 2, 3, 4, 5, 6, 7'
         - 'w.ddf-1961 I, no. 226, 556 n.1: 2'
         - 'w.freedman-kennedys-wars 89: 2, 3'
+        - 'w.friedman-shadow-cold-war 77, 87: 1, 4'
+        - 'w.guan-vietnamese-communists-relations-with 206: 1, 4'
+        - 'w.ddf-1962 I, no. 46, 129 n.3: 1'
     tags: [name:khrushchev-nikita-s, a:place:moscow, a:polity:al, name:molotov-vyacheslav-mikhailovich, name:enver-hoxha]
   - id: cal.1961-10-17.berlin-and-vienna-4
     when: Oct. 17
@@ -14342,7 +14361,10 @@ entries:
     also: [soviet-union, china-mao-foreign, china-liu, comecon, albania]
     follows:
       - cal.1961-10-18.china-leadership-2
-    c: 'Zhongnanhai, Mao''s house by the pool.{1} Mao, Liu Shaoqi, Deng Xiaoping and Yang Shangkun on the passage the delegation would add to Zhou Enlai''s greetings to the Twenty-second Congress, against Khrushchev''s open attack on the Albanian party in his report: Mao agrees.{2} After the report Zhou had cabled for instructions from the embassy; Liu proposed saying the Chinese party did not agree with Khrushchev''s attack, and Mao, away from Beijing, agreed by telephone; both held that the party would attend no more meetings used as platforms "to oppose China".{3}'
+    c: 'Zhongnanhai, Mao''s house by the pool.{1} Mao, Liu Shaoqi, Deng Xiaoping and Yang Shangkun on the passage the delegation would add to Zhou Enlai''s greetings to the Twenty-second Congress, against Khrushchev''s open attack on the Albanian party in his report: Mao agrees.{2} After the report Zhou had cabled for instructions from the embassy;{4} Liu proposed saying the Chinese party did not agree with Khrushchev''s attack, and Mao, away from Beijing, agreed by telephone; both held that the party would attend no more meetings used as platforms "to oppose China".{5}'
+    cut_from:
+      '4': '3'
+      '5': '3'
     n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 18, 1961. [[w.lengxi-shinian-lunzhan-1956-1966]], 471–72 (after Khrushchev''s report, the delegation cabled Peking; Liu Shaoqi convened the Politburo, which decided to add to Zhou''s address a passage against the open attack on Albania; Wu drafted it; the Center amended it and Mao approved); [[w.yang-shangkun-riji]], II, 79 (Oct. 18, 1961; the passage the delegation cabled that afternoon, against Khrushchev''s open charges on the Albanian party; Liu Shaoqi, Deng Xiaoping, Lu Dingyi and others settle it in Yang''s office, 10 to 11:30 p.m., then take it to Mao, who agrees; sent at midnight); [[w.deng-xiaoping-nianpu-1904]], III, 1664 (Oct. 18, 1961; evening; Deng and Liu call those concerned on the delegation''s revised speech, Deng adding: disputes between brother parties and countries to be settled patiently, in the spirit of internationalism, by equality and consultation; one-sided public censure of a brother party no help to unity; disputes bared before the enemy "pain our friends and please our foes"; settled, taken to Mao, cabled to the delegation, which had proposed answering Khrushchev''s open charges against Albania); [[w.luthi-sino-soviet-split]], 207 (the two agree on the speech); [[w.luthi-sino-soviet-split]], 207. Made public: 1999. Check: Wu (471–72) has Liu Shaoqi convene the Politburo, which decided on the passage, with Mao approving the text after; this entry has Mao''s meeting with Liu, Deng and Yang. Check: Yang Shangkun''s diary has the passage settled first in his office by Liu Shaoqi, Deng Xiaoping and Lu Dingyi, 10 to 11:30 p.m., then approved at Mao''s and sent at midnight ([[w.yang-shangkun-riji]], II, 79). The order: after [[cal.1961-10-18.china-leadership-2]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 78, 79). To check: [[w.lengxi-shinian-lunzhan-1956-1966]], 471–75 (cited by [[w.luthi-sino-soviet-split]], 207 n.106). Names: Mao Zedong, Liu Shaoqi, Deng Xiaoping, Yang Shangkun, Zhou Enlai, Khrushchev.'
     src:
       c: '93594330'
@@ -14350,8 +14372,8 @@ entries:
         - 'w.zedong-mao-zedong-nianpu V, Oct. 18, 1961: 1, 2'
         - 'w.lengxi-shinian-lunzhan-1956-1966 471–72: 2'
         - 'w.yang-shangkun-riji II, 79: 2'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1664: ?'
-        - 'w.luthi-sino-soviet-split 207: 3'
+        - 'w.luthi-sino-soviet-split 207: 4, 5'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1664: 2, 4'
     tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:deng-xiaoping, name:zhou-enlai, name:khrushchev-nikita-s, vis:only:prc, name:yang-shangkun, a:place:peking, a:polity:prc, a:polity:al]
     time_range:
       - 1961-10-18T09:00Z
@@ -15451,24 +15473,27 @@ entries:
     place: moscow
     thread: china-zhou-foreign
     also: [soviet-union]
-    c: At the Congress Zhou Enlai speaks and reads the greeting signed by Mao.{1} The unity of the socialist camp and the world communist movement is a communists' internationalist duty;{2} disputes between brother parties to be settled patiently on equality and consultation; one-sided charges against any brother party do not help, and exposing disputes before the enemy only pains friends and pleases foes, and is no serious Marxist–Leninist attitude.{3} China hopes parties in dispute unite again on Marxism–Leninism and mutual respect of independence and equality.{4} Kang Sheng is of the delegation.{5} The Soviet leaders do not applaud once.{6}
+    c: At the Congress Zhou Enlai speaks and reads the greeting signed by Mao.{1} The unity of the socialist camp and the world communist movement is a communists' internationalist duty;{2} disputes between brother parties to be settled patiently on equality and consultation;{7} one-sided charges against any brother party do not help, and exposing disputes before the enemy only pains friends and pleases foes, and is no serious Marxist–Leninist attitude.{8} China hopes parties in dispute unite again on Marxism–Leninism and mutual respect of independence and equality.{4} Kang Sheng is of the delegation.{5} The Soviet leaders do not applaud once.{6}
+    cut_from:
+      '7': '3'
+      '8': '3'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 440 (Oct. 19, 1961); [[w.zhou-enlai-waijiao-huodong]], 325 (Oct. 19, 1961; 下午, 苏共第二十二次代表大会); [[w.lengxi-shinian-lunzhan-1956-1966]], 472 (the added passage, as Wu gives it: disputes between brother parties to be settled patiently, in the spirit of proletarian internationalism, equality and consultation; public one-sided charges against any brother party do not help unity or a settlement; to show disputes to the enemy is not serious Marxist-Leninist conduct; the speech of the 19th, not naming Khrushchev); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 208 (Oct. 19, 1961; Zhou at the Congress reads the greeting signed by Mao and speaks: unity of the fraternal parties and countries is the communists'' internationalist duty; disputes are to be settled patiently on proletarian internationalism, equality and consultation; one-sided public charges against a fraternal party do not help unity, and airing disputes before the enemy only grieves friends and pleases foes); [[w.yang-shangkun-riji]], II, 79 (Oct. 19, 1961; as the embassy telephones that night: Zhou spoke at the Congress that afternoon); [[w.friedman-shadow-cold-war]], 87 (on instructions from Mao and Liu Shaoqi, two days after Khrushchev''s opening, Zhou fires back, criticizing a public attack on a fellow party); [[w.guan-vietnamese-communists-relations-with]], 206 (the evening; quarrels in the camp to be settled between the parties, public denunciation no help to unity; the program against the 1957 Declaration and 1960 Statement on many points); [[w.qian-xiangli-lishi-de-bianju]], 255; [[w.akten-zur-auswartigen-politik]], no. 10, 65 n.9; [[w.kang-sheng-nianpu]], 298; [[w.kang-sheng-nianpu]], 297–98. [[w.luthi-sino-soviet-split]], 207 (the speech); [[w.luthi-sino-soviet-split]], 207; [[w.danhui-1959-1973]], 48 n.20. Check: [[w.jianguo-yilai-mao-zedong]], XVI, 147–48, dates the greeting signed by Mao Oct. 14, 1961, printed in *Renmin ribao* Oct. 20. Names: Zhou Enlai, Mao Zedong, Kang Sheng.'
     src:
       c: e025c89f
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 440: 1, 2, 3, 4'
+        - 'w.zhou-enlai-nianpu-1949 II, 440: 1, 2, 7, 8, 4'
         - 'w.zhou-enlai-waijiao-huodong 325: 1'
-        - 'w.lengxi-shinian-lunzhan-1956-1966 472: 3, 4'
-        - 'w.zhonghua-renmin-gongheguo-waijiao-2001 208: 1, 2, 3'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 472: 7, 8, 4'
+        - 'w.zhonghua-renmin-gongheguo-waijiao-2001 208: 1, 2, 7, 8'
         - 'w.yang-shangkun-riji II, 79: 1'
-        - 'w.friedman-shadow-cold-war 87: ?'
-        - 'w.guan-vietnamese-communists-relations-with 206: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 255: 1, 2, 3, 4'
-        - 'w.akten-zur-auswartigen-politik no. 10, 65 n.9: 1, 2, 3, 4'
-        - 'w.kang-sheng-nianpu 298: 1, 2, 3, 4'
+        - 'w.qian-xiangli-lishi-de-bianju 255: 1, 2, 7, 8, 4'
+        - 'w.akten-zur-auswartigen-politik no. 10, 65 n.9: 1, 2, 7, 8, 4'
+        - 'w.kang-sheng-nianpu 298: 1, 2, 7, 8, 4'
         - 'w.kang-sheng-nianpu 297–98: 5'
         - 'w.luthi-sino-soviet-split 207: 6'
         - 'w.danhui-1959-1973 48 n.20: 1'
+        - 'w.friedman-shadow-cold-war 87: 1, 8'
+        - 'w.guan-vietnamese-communists-relations-with 206: 7, 8'
     tags: [polity:prc, polity:ussr, name:zhou-enlai, name:mao-zedong, a:polity:prc, name:kang-sheng]
     time_range:
       - 1961-10-19T09:00Z
@@ -17163,7 +17188,7 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Oct. 21, 1961: 1, 2'
         - 'w.yang-shangkun-riji II, 80: 1'
-        - 'w.zhu-de-nianpu-xinbian III, 1818: ?'
+        - 'w.zhu-de-nianpu-xinbian III, 1818: 1'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, a:polity:fr, a:polity:be, a:polity:al]
     variants:
       - unit: '1'
@@ -18494,11 +18519,11 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 129 n.57b: 1'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 543: 1'
         - 'w.yang-shangkun-riji II, 81–82: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1666: ?'
-        - 'w.guan-vietnamese-communists-relations-with 206: ?'
-        - 'w.zhu-de-nianpu-xinbian III, 1818: ?'
         - 'w.luthi-sino-soviet-split 208: 4'
         - 'w.danhui-1959-1973 49, 50 n.29: 5, 1, 2, 3, 4'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1666: 1, 2'
+        - 'w.guan-vietnamese-communists-relations-with 206: 1'
+        - 'w.zhu-de-nianpu-xinbian III, 1818: 1'
     tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:deng-xiaoping, name:zhou-enlai, name:khrushchev-nikita-s, vis:only:prc, a:place:moscow, a:place:peking, a:polity:al, name:sudarikov]
     time_range:
       - 1961-10-24T04:00Z
@@ -22442,8 +22467,8 @@ entries:
         - 'w.zedong-mao-zedong-nianpu V, Oct. 30, 1961: 1, 2, 3'
         - 'w.lengxi-shinian-lunzhan-1956-1966 480: 2'
         - 'w.yang-shangkun-riji II, 84: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1667: ?'
         - 'w.danhui-1959-1973 50 n.31: 1, 2, 3'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1667: 2'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, a:polity:al]
     time_zone: Asia/Shanghai
   - id: cal.1961-10-30.china-leadership-2
@@ -22931,31 +22956,33 @@ entries:
     date: '1961-10-31'
     place: moscow
     thread: soviet-union
-    c: 'Twenty-Second Party Congress closes.{1} The new Party Program adopted;{8} Stalin''s body ordered out of the Lenin Mausoleum, removed that night.{9} Through the Congress, Khrushchev''s attacks on Stalin''s crimes, the anti-party group and the Albanian leadership. State''s assessment to all posts, Nov. 8: Khrushchev''s primacy in the bloc reasserted; Albania a thinly veiled challenge to the Chinese.{10} Khrushchev''s rule of two or three terms for officials excepts those like himself. The Congress also amends the Rules, votes and carries out the reburial, and sets foreign and economic tasks. Places are renamed too.{11}'
+    c: 'Twenty-Second Party Congress closes.{1} The new Party Program adopted;{8} Stalin''s body ordered out of the Lenin Mausoleum, removed that night.{9} Through the Congress, Khrushchev''s attacks on Stalin''s crimes, the anti-party group and the Albanian leadership.{12} State''s assessment to all posts, Nov. 8: Khrushchev''s primacy in the bloc reasserted; Albania a thinly veiled challenge to the Chinese.{13} Khrushchev''s rule of two or three terms for officials excepts those like himself. The Congress also amends the Rules, votes and carries out the reburial, and sets foreign and economic tasks. Places are renamed too.{11}'
     cut_from:
       '8': '2'
       '9': '2'
       '10': '2'
+      '12': '10'
+      '13': '10'
     n: 'FRUS 1961–63, V, doc. [127](https://history.state.gov/historicaldocuments/frus1961-63v05/d127); [[w.fursenko-khrushchevs-cold-war]], 410 (Stalin''s body out of the mausoleum, Oct. 30); [[w.friedman-shadow-cold-war]], 71, 87 (the new program: the national-liberation revolution does not end with political independence, which "will be shaky" without deep social and economic change; it blasts American "imperialism" and "neocolonialism" and the new American aid programs, naming Kennedy''s speech to Congress on loans; to surpass the United States economically by 1970, communism by 1980); [[w.qian-xiangli-lishi-de-bianju]], 254 (the decision on Stalin''s body; the renewed condemnation of the "anti-party group"); [[w.akten-zur-auswartigen-politik]], no. 11, 88 n.87; [[w.ideologicheskiye-komissii-tsk-kpss]], 256 n.9; [[w.gaulle-lettres-notes-et-carnets-1986]], 413 (the chronology: the Chinese and Albanian positions condemned); [[w.kang-sheng-nianpu]], 298 n.1340 (the removal of Stalin''s body, as foreign wire reports had it); [[w.ddf-1962]], II, no. 198, 529; [[w.taubman-khrushchev]], 514–15; [[w.taubman-khrushchev]], 515 (the removal that night). [[w.zubok-failed-empire]], 178; [[w.luthi-sino-soviet-split]], 207 (the body removed); [[w.danhui-1959-1973]], 48. Made public: FRUS 1961–63, V (1998). Check: Qian Xiangli, 254, has the Congress expel Molotov, Malenkov, Kaganovich and Bulganin from the Party; the Congress''s decision on them, and Bulganin''s part, to be read in the Soviet record. Check: [[w.kang-sheng-nianpu]], 298 n.1340, has Stalin''s body moved, by foreign reports, late one night on the eve of the October Revolution anniversary after the congress. Check: the day: Taubman has the resolution on the next-to-last day of the Congress and the removal that night. To check: [[w.pavlov-gosudarstvo-natsionalnoi-demokratii-i]], 30, 30 (cited by [[w.friedman-shadow-cold-war]], 71 n.38); “Proekt Programmy KPSS i Nekotorye Problemy Natsional’no-Osvoboditel’nogo Dvizheniia Narodov Azii i Afriki,” Narody Azii i Afriki 5 (1961): 8, 8 (cited by [[w.friedman-shadow-cold-war]], 87 n.115); Nikolai Barsukov, "Kommunisticheskiye illyuzy Khrushcheva: o razrabotke tret''yei programmy partii" (Khrushchev''s Communist Illusions: On the Drafting of the Third Party Programme), cited in Taubman, *Khrushchev*, 509–11; "Mysli vslukh: zamechaniya N. S. Khrushcheva na proyekt tret''yei programmy KPSS" (Thinking Aloud: N. S. Khrushchev''s Remarks on the Draft of the Third Programme of the CPSU), cited in Taubman, *Khrushchev*, 509–11; William Taubman, *Khrushchev: The Man and His Era* (2003) (cited by [[w.zubok-failed-empire]], 178 n.64). See [[cal.1961-10-17.berlin-and-vienna]]. Names: Khrushchev, Molotov, Brezhnev, Stalin.'
     src:
       c: '48354983'
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d127: 1, 8, 9, 10'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d127: 1, 8, 9, 12, 13'
         - 'w.fursenko-khrushchevs-cold-war 410: 1'
-        - 'w.friedman-shadow-cold-war 71, 87: ?'
         - 'via x.1963.v-i-pavlov-i-b-redko-gosudarstvo: ?'
         - 'via x.1961.proekt-programmy-kpss-i-nekotorye-problemy-natsionalno: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 254: 9, 10'
-        - 'w.akten-zur-auswartigen-politik no. 11, 88 n.87: 1, 8, 9, 10'
+        - 'w.qian-xiangli-lishi-de-bianju 254: 9, 12, 13'
+        - 'w.akten-zur-auswartigen-politik no. 11, 88 n.87: 1, 8, 9, 12, 13'
         - 'w.ideologicheskiye-komissii-tsk-kpss 256 n.9: 1'
-        - 'w.gaulle-lettres-notes-et-carnets-1986 413: ?'
-        - 'w.kang-sheng-nianpu 298 n.1340: ?'
         - 'w.ddf-1962 II, no. 198, 529: 9'
         - 'w.taubman-khrushchev 514–15: 9'
         - 'w.taubman-khrushchev 515: 11'
         - 'w.zubok-failed-empire 178: 8'
-        - 'w.luthi-sino-soviet-split 207: 9, 10'
+        - 'w.luthi-sino-soviet-split 207: 9, 12, 13'
         - 'w.danhui-1959-1973 48: 1'
+        - 'w.friedman-shadow-cold-war 71, 87: 8'
+        - 'w.gaulle-lettres-notes-et-carnets-1986 413: 12'
+        - 'w.kang-sheng-nianpu 298 n.1340: 9'
     tags: [name:khrushchev-nikita-s, ok:fields-time, name:molotov-vyacheslav-mikhailovich, name:brezhnev-leonid, name:stalin-joseph, a:polity:al]
     short: the Twenty-Second Congress
   - id: cal.1961-10-31.soviet-union-7
@@ -23054,9 +23081,9 @@ entries:
         - 'via w.asselin-hanois-road-to-the 113 n.145: 3'
         - 'via w.asselin-hanois-road-to-the 113 n.146: 3'
         - 'via x.1981.duiker-communist-road-to-power-220-21: 3'
-        - 'w.van-kien-dang-toan XXII, 656–730: ?'
         - 'w.lich-su-khang-chien-chong-my III, 51: 1, 2'
         - 'w.guan-vietnamese-communists-relations-with 203: ?'
+        - 'w.van-kien-dang-toan XXII, 656–730: 2'
     tags: [a:place:hanoi]
   - id: cal.1961-10-31.vietnam
     when: Oct. 31
@@ -23184,7 +23211,6 @@ entries:
         - 'w.zedong-mao-zedong-nianpu V, Oct. 24, 1961: 2'
         - 'w.zedong-mao-zedong-nianpu V, Oct. 18, 1961: 4'
         - 'w.zhou-enlai-nianpu-1949 II, 441, Oct. 23, 1961: 2'
-        - 'w.macfarquhar-origins-of-the-cultural III, 128–29: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 128 n.53a: 3'
         - 'via w.macfarquhar-origins-of-the-cultural III, 128 n.53b: 3'
         - 'via w.macfarquhar-origins-of-the-cultural III, 128 n.56a: 2'
@@ -23193,6 +23219,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 129 n.57a: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 129 n.57b: 2'
         - 'w.danhui-1959-1973 49: 1, 2, 3, 4'
+        - 'w.macfarquhar-origins-of-the-cultural III, 128–29: 2'
     tags: [name:zhou-enlai, name:khrushchev-nikita-s, a:place:moscow, a:polity:la]
     variants:
       - unit: '3'

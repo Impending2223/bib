@@ -99,10 +99,10 @@ entries:
       c: 7d626a4c
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 606: 1, 2'
-        - 'w.zhou-enlai-waijiao-huodong 383: ?'
-        - 'w.chen-yi-nianpu 1005: ?'
         - 'https://cn.govopendata.com/renminribao/1964/01/03/3/: 1'
         - 'https://cn.govopendata.com/renminribao/1964/01/03/1/: 2'
+        - 'w.zhou-enlai-waijiao-huodong 383: 1'
+        - 'w.chen-yi-nianpu 1005: 1, 2'
     tags: [name:zhou-enlai, polity:prc, polity:al, vis:only:prc@2, name:enver-hoxha, name:mehmet-shehu, a:place:tirana]
     time_zone: Europe/Tirane
   - id: cal.1964-01-01.china-leadership-2
@@ -406,8 +406,8 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 383: 1'
         - 'w.macfarquhar-origins-of-the-cultural III, 358: 1, 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 358 n.72: 1, 2'
-        - 'w.jian-zhou-enlai 501: ?'
         - 'https://cn.govopendata.com/renminribao/1964/01/03/1/: 1, 4'
+        - 'w.jian-zhou-enlai 501: 1, 2'
     tags: [name:zhou-enlai, polity:prc, polity:al, vis:only:prc+al, name:enver-hoxha, name:mehmet-shehu, name:chen-yi, name:kong-yuan, name:huang-zhen, name:tong-xiaopeng, name:qiao-guanhua, name:luo-shigao, name:beqir-balluku, name:toska, name:hysni-kapo, name:alia, name:rita-marko, name:spiro-koleka, a:place:tirana, a:polity:al, a:polity:prc, name:nesti-nase, name:behar-shtylla]
     time_zone: Europe/Tirane
   - id: cal.1964-01-02.china-leadership-2
@@ -423,7 +423,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 606: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 383: 1'
-        - 'w.chen-yi-nianpu 1005: ?'
+        - 'w.chen-yi-nianpu 1005: 1'
     tags: [name:zhou-enlai, polity:prc, polity:al, polity:cu, name:mehmet-shehu, a:place:tirana, a:polity:cu]
     time_range:
       - 1964-01-02T18:00Z
@@ -485,15 +485,20 @@ entries:
     place: peking
     thread: china-liu
     also: [cuba, china-foreign]
-    c: 'Deng Xiaoping 邓小平, with Liu Shaoqi 刘少奇, attends the reception the Cuban embassy 古巴驻中国使馆 gives for the fifth anniversary of Cuba''s liberation, and speaks: both countries face the task of defending their sovereignty and territorial integrity; the Chinese people will stand firm with the Cuban people and the peoples of the socialist camp, and with all who hold to revolution and love peace, to fight to the end against imperialism for world peace, national liberation, people''s democracy and socialism.{1} The Cuban ambassador, Pino Santos 皮诺·桑托斯, and his wife give it at the embassy in the evening. Peng Zhen 彭真, Li Fuchun 李富春, He Long 贺龙, Kang Sheng 康生, Luo Ruiqing 罗瑞卿, Guo Moruo 郭沫若 and Chen Shutong 陈叔通 also attend, with Li Siguang 李四光, the vice-ministers of foreign affairs Ji Pengfei 姬鹏飞 and Zeng Yongquan 曾涌泉, and the Cuban friendship delegation.{2} Pino Santos speaks before Deng: in five years land reform and the nationalization of the foreign monopolies, the big firms, foreign trade and the banks; illiteracy ended; the Bay of Pigs, the blockade "last October" and, on Dec. 22, a Cuban navy torpedo boat blown up at a pier off the Isle of Pines, the first such attack since Johnson took office; Cuba exports no revolution; it condemns the bar to the People''s Republic''s seat in the United Nations, backs Korea''s peaceful unification and the fight in South Vietnam, and opposes NATO, SEATO and the Alliance for Progress; he thanks China for its aid after the hurricane two months before.{3}'
+    c: 'Deng Xiaoping 邓小平, with Liu Shaoqi 刘少奇, attends the reception the Cuban embassy 古巴驻中国使馆 gives for the fifth anniversary of Cuba''s liberation, and speaks: both countries face the task of defending their sovereignty and territorial integrity;{4} the Chinese people will stand firm with the Cuban people and the peoples of the socialist camp, and with all who hold to revolution and love peace, to fight to the end against imperialism for world peace, national liberation, people''s democracy and socialism.{5} The Cuban ambassador, Pino Santos 皮诺·桑托斯, and his wife give it at the embassy in the evening.{6} Peng Zhen 彭真, Li Fuchun 李富春, He Long 贺龙, Kang Sheng 康生, Luo Ruiqing 罗瑞卿, Guo Moruo 郭沫若 and Chen Shutong 陈叔通 also attend, with Li Siguang 李四光, the vice-ministers of foreign affairs Ji Pengfei 姬鹏飞 and Zeng Yongquan 曾涌泉, and the Cuban friendship delegation.{7} Pino Santos speaks before Deng: in five years land reform and the nationalization of the foreign monopolies, the big firms, foreign trade and the banks; illiteracy ended; the Bay of Pigs, the blockade "last October" and, on Dec. 22, a Cuban navy torpedo boat blown up at a pier off the Isle of Pines, the first such attack since Johnson took office; Cuba exports no revolution; it condemns the bar to the People''s Republic''s seat in the United Nations, backs Korea''s peaceful unification and the fight in South Vietnam, and opposes NATO, SEATO and the Alliance for Progress; he thanks China for its aid after the hurricane two months before.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+      '6': '2'
+      '7': '2'
     n: '[[w.deng-xiaoping-nianpu-1904]], III, 1786 (Jan. 2, 1964); "Guba zhuzhongguo dashi Pinuo Sangtuosi juxing shengda zhaodaihui" 古巴驻中国大使皮诺·桑托斯举行盛大招待会 ("Cuba''s ambassador to China, Pino Santos, holds a grand reception"), [[w.renmin-ribao]], [Jan. 3, 1964, 1](https://cn.govopendata.com/renminribao/1964/01/03/1/). The words: 今晚 (Jan. 3, 1964, 1); 今天下午, 今晚 (Jan. 3, 1964, 3). "Deng Xiaoping daizongli de jianghua" 邓小平代总理的讲话 ("Acting Premier Deng Xiaoping''s speech"), [[w.renmin-ribao]], [Jan. 3, 1964, 3](https://cn.govopendata.com/renminribao/1964/01/03/3/); "Pinuo Sangtuosi dashi de jianghua" 皮诺·桑托斯大使的讲话 ("Ambassador Pino Santos''s speech"), [[w.renmin-ribao]], [Jan. 3, 1964, 3](https://cn.govopendata.com/renminribao/1964/01/03/3/). "Deng Xiaoping daizongli de jianghua" 邓小平代总理的讲话 ("Acting Premier Deng Xiaoping''s speech"), [[w.renmin-ribao]], [Jan. 3, 1964, 3](https://cn.govopendata.com/renminribao/1964/01/03/3/); "Pinuo Sangtuosi dashi de jianghua" 皮诺·桑托斯大使的讲话 ("Ambassador Pino Santos''s speech"), [[w.renmin-ribao]], [Jan. 3, 1964, 3](https://cn.govopendata.com/renminribao/1964/01/03/3/). [[w.kang-sheng-nianpu]], 332 (the reception; Kang Sheng, Liu Shaoqi, Deng Xiaoping and Peng Zhen invited). Check: the hour: Pino Santos''s speech thanks the guests for coming "this afternoon" (今天下午) and greets those at "tonight''s" reception (今晚); Xinhua''s report gives the evening. To check: Xinhua report (新华社讯) on the Cuban embassy reception, 1964-01-02 (cited by [[w.kang-sheng-nianpu]], 332 n.1554). Names: Deng Xiaoping, Liu Shaoqi, Peng Zhen, Li Fuchun, He Long, Kang Sheng, Luo Ruiqing, Guo Moruo, Chen Shutong, Li Siguang, Ji Pengfei, Zeng Yongquan, Pino Santos.'
     src:
       c: 7b77444a
       rows:
-        - 'w.deng-xiaoping-nianpu-1904 III, 1786: 1'
-        - 'https://cn.govopendata.com/renminribao/1964/01/03/1/: 1, 2'
-        - 'https://cn.govopendata.com/renminribao/1964/01/03/3/: 1, 3'
-        - 'w.kang-sheng-nianpu 332: ?'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1786: 4, 5'
+        - 'https://cn.govopendata.com/renminribao/1964/01/03/1/: 4, 5, 6, 7'
+        - 'https://cn.govopendata.com/renminribao/1964/01/03/3/: 4, 5, 3'
+        - 'w.kang-sheng-nianpu 332: 4, 7'
     tags: [polity:prc, name:deng-xiaoping, name:liu-shaoqi, name:peng-zhen, name:li-fuchun, name:he-long, name:kang-sheng, name:luo-ruiqing, name:guo-moruo, name:chen-shutong, name:li-siguang, name:ji-pengfei, name:zeng-yongquan, name:oscar-pino-santos, a:polity:cu, a:place:bay-of-pigs, a:polity:rvn, a:polity:prc]
     time_range:
       - 1964-01-02T11:00Z
@@ -2596,7 +2601,6 @@ entries:
         - 'w.white-suite-3505 289–90: 1, 2, 3'
         - 'w.white-making-of-the-president-1965 103–04: 1'
         - 'via w.white-making-of-the-president-1965 104 n.text: 1'
-        - 'w.goldberg-barry-goldwater 184: ?'
         - 'via w.goldberg-barry-goldwater 184 n.18: 1, 2, 3'
         - 'w.bernstein-guns-or-butter 128: 1'
         - 'w.novak-agony-of-the-g 310–12 & n.5: 1'
@@ -2604,6 +2608,7 @@ entries:
         - 'w.novak-agony-of-the-g 310: 4'
         - 'w.smith-on-his-own-terms 422: 1, 2, 5'
         - 'w.witcover-resurrection-of-richard-nixon 74: 1'
+        - 'w.goldberg-barry-goldwater 184: 1'
     tags: [name:goldwater-barry-m, name:rockefeller-nelson, a:place:concord-nh, a:place:grand-rapids, a:polity:cu, a:place:manchester]
     time_zone: America/New_York
   - id: cal.1964-01-07.economy
@@ -2851,14 +2856,17 @@ entries:
     follows:
       - cal.1964-01-07.china-africa-tour
       - cal.1964-01-07.china-leadership-7
-    c: 'Tirana, the Partisans'' Palace. Zhou Enlai attends the grand banquet given by the Albanian Party''s Central Committee and the Council of Ministers.{1} Hoxha and Zhou speak; the paper prints the texts on p. 3. More than 500 attend: members of the Albanian Party''s Central Committee and of the People''s Assembly''s presidium, ministers, heads of organizations, senior officers and figures of Tirana''s circles, with Luo Shigao 罗士高, the Chinese ambassador, the embassy''s diplomats and the Chinese experts'' representatives. Envoys of other states also attend.{2}'
+    c: 'Tirana, the Partisans'' Palace.{3} Zhou Enlai attends the grand banquet given by the Albanian Party''s Central Committee and the Council of Ministers.{4} Hoxha and Zhou speak; the paper prints the texts on p. 3. More than 500 attend: members of the Albanian Party''s Central Committee and of the People''s Assembly''s presidium, ministers, heads of organizations, senior officers and figures of Tirana''s circles, with Luo Shigao 罗士高, the Chinese ambassador, the embassy''s diplomats and the Chinese experts'' representatives. Envoys of other states also attend.{2}'
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: '[[w.zhou-enlai-waijiao-huodong]], 384 (Jan. 7, 1964; 晚上); [[w.chen-yi-nianpu]], 1007 (Jan. 7, 1964, evening; Chen Yi present); "A''erbaniya dang he zhengfu shengyan huanying Zhou zongli" 阿尔巴尼亚党和政府盛宴欢迎周总理 ("The Albanian Party and government give a grand banquet to welcome Premier Zhou"), [[w.renmin-ribao]], [Jan. 9, 1964, 1](https://cn.govopendata.com/renminribao/1964/01/09/1/). The order: after [[cal.1964-01-07.china-africa-tour]] and [[cal.1964-01-07.china-leadership-7]], the printed order alone ([[w.chen-yi-nianpu]], 1006, 1007). See [[cal.1964-01-01.china-leadership]]. Names: Zhou Enlai, Luo Shigao, Hoxha.'
     src:
       c: b481139b
       rows:
-        - 'w.zhou-enlai-waijiao-huodong 384: 1'
-        - 'w.chen-yi-nianpu 1007: ?'
+        - 'w.zhou-enlai-waijiao-huodong 384: 3, 4'
         - 'https://cn.govopendata.com/renminribao/1964/01/09/1/: 2'
+        - 'w.chen-yi-nianpu 1007: 4'
     tags: [polity:prc, polity:al, name:zhou-enlai, a:place:tirana, name:luo-shigao, name:enver-hoxha]
     time_range:
       - 1964-01-07T18:00Z
@@ -3325,14 +3333,14 @@ entries:
         - 'w.bernstein-guns-or-butter 97: 1, 2'
         - 'w.bernstein-guns-or-butter 161: 5'
         - 'w.bernstein-guns-or-butter 252–53: 7'
-        - 'w.albert-little-giant-1990 287: ?'
         - 'w.johnson-white-house-diary 34–35: 11'
         - 'w.bernstein-guns-or-butter 34: 12'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v11/d10: 10'
         - 'w.ambrose-nixon vol. 2, 41: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v08/d5: 13'
-        - 'w.black-richard-m-nixon 459: ?'
         - 'w.schoultz-that-infernal-little-cuban 217: 2'
+        - 'w.albert-little-giant-1990 287: 1, 2'
+        - 'w.black-richard-m-nixon 459: 2'
     tags: [name:johnson-lyndon-b, name:mccormack-john-w, name:hayden-carl]
     short: State of the Union
     to:
@@ -3633,7 +3641,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 608: 1, 2, 3'
         - 'w.zhou-enlai-waijiao-huodong 384: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 312: 1, 2'
-        - 'w.chen-yi-nianpu 1007: ?'
+        - 'w.chen-yi-nianpu 1007: 1'
     tags: [name:zhou-enlai, polity:prc, polity:al, name:mehmet-shehu, a:polity:prc, a:polity:al, a:place:durres, a:place:huangpu-guangdong]
     time_zone: Europe/Tirane
   - id: cal.1964-01-08.china-leadership-4
@@ -4036,21 +4044,25 @@ entries:
     date: '1964-01-09'
     place: washington
     thread: civil-rights-bill
-    c: Smith's Rules Committee opens hearings on the civil rights bill, as he promised in December.{1} Met at 10:30 a.m. in H-313; Brown late, with the Republican National Committee. Celler states the bill; members examine him on its origin and the Attorney General's testimony, voting, State action, commerce, private clubs, Titles III to VI; adjourned 4:05 p.m.{2}
+    c: Smith's Rules Committee opens hearings on the civil rights bill, as he promised in December.{1} Met at 10:30 a.m. in H-313; Brown late, with the Republican National Committee.{3} Celler states the bill;{4} members examine him on its origin and the Attorney General's testimony, voting, State action, commerce, private clubs, Titles III to VI; adjourned 4:05 p.m.{5}
+    cut_from:
+      '3': '2'
+      '4': '2'
+      '5': '2'
     n: 'Daily Digest, [110 Cong. Rec. D7](https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt20/pdf/GPO-CRECB-1964-pt20-1.pdf#page=5) (Jan. 9, 1964). [[w.caro-passage-of-power]], 558; [[w.zelizer-fierce-urgency-of-now]], 92–93 (Celler the first witness: "Patience is finite"); [[w.bernstein-guns-or-butter]], 49 (33 witnesses, nine days of hearings over most of the month); [[w.whalen-longest-debate]], 90–92 (Celler the first witness; Smith: the bill "as full of booby traps as a dog is full of fleas"); [[w.civil-rights-rules-hearings-hr-7152]], 1 (Jan. 9, 1964: the committee met at 10:30 a.m., Smith presiding; Celler confirms he wants a rule on H.R. 7152, and the bill as reported is printed, 2–88); [[w.civil-rights-rules-hearings-hr-7152]], 1, 89, 145; [[w.purdum-idea-whose-time-has-2014]], 171, 178 (the hearings open Jan. 9, as promised on Dec. 18, in H-313; Smith: "booby traps"; Celler for the bill, "you can no more stop it than you can stop the tide"); [[w.risen-bill-of-the-century]], 150 (Jan. 9, Room H-313, fifty reporters; Smith opens the hearings as promised, the night after the State of the Union; Celler the first witness). To check: [[w.loevy-to-end-all-segregation]]; [[w.dierenfield-keeper-of-the-rules]]. See [[cal.1963-12-09.civil-rights-bill]]. Names: Smith, Celler, Brown, Robert Kennedy.'
     src:
       c: 7063c7e9
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt20/pdf/GPO-CRECB-1964-pt20-1.pdf#page=5: 1'
         - 'w.caro-passage-of-power 558: 1'
-        - 'w.zelizer-fierce-urgency-of-now 92–93: ?'
         - 'w.bernstein-guns-or-butter 49: 1'
         - 'w.whalen-longest-debate 90–92: 1'
         - 'via x.1964-01-09.rules-hearings-hr-7152: 1'
         - 'w.civil-rights-rules-hearings-hr-7152 1: 1'
         - 'w.purdum-idea-whose-time-has-2014 171, 178: 1'
         - 'w.risen-bill-of-the-century 150: 1'
-        - 'w.civil-rights-rules-hearings-hr-7152 1, 89, 145: 2'
+        - 'w.civil-rights-rules-hearings-hr-7152 1, 89, 145: 3, 4, 5'
+        - 'w.zelizer-fierce-urgency-of-now 92–93: 4'
     tags: [name:smith-howard-w, name:celler-emanuel, name:brown-clarence-j, name:kennedy-robert-f]
     time_range:
       - 1964-01-09T14:00Z
@@ -4267,8 +4279,8 @@ entries:
       rows:
         - 'w.whalen-longest-debate 91: 1, 2'
         - 'via x.undated.whalen-interviews-1981-84: 1, 2'
-        - 'w.purdum-idea-whose-time-has-2014 178: ?'
         - 'w.risen-bill-of-the-century 150: 2'
+        - 'w.purdum-idea-whose-time-has-2014 178: 2'
     tags: [name:smith-howard-w, name:lindsay-john-v]
   - id: cal.1964-01-09.goldwater-4
     when: Jan. 9
@@ -4351,15 +4363,18 @@ entries:
     time: 1964-01-09T16:00Z
     thread: china-africa-tour
     also: [middle-east, china-zhou-foreign, tunisia]
-    c: Zhou and Chen Yi call on President Bourguiba;{1} first private talk. Supports Tunisia's struggle for full independence, economic too; thanks Tunisia for its support of China's seat in the United Nations. Asian-African states share the aim of ending colonial backwardness; differences of system or method can be respected; contacts matter.{2}
+    c: Zhou and Chen Yi call on President Bourguiba;{1} first private talk.{3} Supports Tunisia's struggle for full independence, economic too; thanks Tunisia for its support of China's seat in the United Nations. Asian-African states share the aim of ending colonial backwardness; differences of system or method can be respected; contacts matter.{4}
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 608 (Jan. 9, 1964); [[w.zhou-enlai-waijiao-huodong]], 384–85 (Jan. 9, 1964; 下午5时, 迎太基宫); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 313 (Jan. 9–10, 1964; Zhou and Chen Yi visit Tunisia officially at President Bourguiba''s invitation; Zhou exchanges views with Bourguiba on relations between the two countries and on the international situation); [[w.chen-yi-nianpu]], 1007 (Jan. 9, 1964, afternoon, Chen Yi with Zhou calls on Bourguiba at the presidential palace at Carthage 迦太基; evening, in Zhou''s talks with him). Made public: 1993. Names: Zhou Enlai, Chen Yi, Bourguiba.'
     src:
       c: 107c481a
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 608: 1, 2'
+        - 'w.zhou-enlai-nianpu-1949 II, 608: 1, 3, 4'
         - 'w.zhou-enlai-waijiao-huodong 384–85: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 313: 1'
-        - 'w.chen-yi-nianpu 1007: ?'
+        - 'w.chen-yi-nianpu 1007: 1, 3'
     tags: [name:zhou-enlai, name:chen-yi, name:bourguiba-habib-ben-ali, polity:prc, polity:tn, vis:only:prc+tn, a:polity:tn, a:polity:prc]
     time_zone: Africa/Tunis
   - id: cal.1964-01-09.china-leadership-3
@@ -4375,14 +4390,19 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 608–09: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 385: 1'
-        - 'w.chen-yi-nianpu 1007: ?'
-        - 'w.friedman-shadow-cold-war 117: ?'
+        - 'w.chen-yi-nianpu 1007: 1'
+        - 'w.friedman-shadow-cold-war 117: 1'
     tags: [name:zhou-enlai, name:bourguiba-habib-ben-ali, polity:prc, polity:tn, vis:only:prc+tn, a:place:tunis, a:polity:prc, a:polity:tn]
     time_range:
       - 1964-01-09T18:00Z
       - 1964-01-09T21:00Z
     time_band: evening
     time_zone: Africa/Tunis
+    variants:
+      - unit: '1'
+        witness: w.friedman-shadow-cold-war
+        reads: no serious Chinese reaction
+        at: '117'
   - id: cal.1964-01-09.china-leadership-5
     when: Jan. 9
     date: '1964-01-09'
@@ -4395,7 +4415,7 @@ entries:
       c: 265f027e
       rows:
         - 'w.zhou-enlai-waijiao-huodong 384: 1, 2'
-        - 'w.chen-yi-nianpu 1007: ?'
+        - 'w.chen-yi-nianpu 1007: 2'
     tags: [polity:prc, polity:tn, name:zhou-enlai, name:ladgham-bahi, a:place:tunis]
     time_range:
       - 1964-01-09T11:00Z
@@ -5212,9 +5232,9 @@ entries:
         - 'via x.1964-01-10.johnson-richard-russell-telephone-1325: 2'
         - 'w.dallek-flawed-giant 95: 2'
         - 'via w.dallek-flawed-giant 95 n.89b: 2'
-        - 'w.salinger-with-kennedy 334–35: ?'
         - 'w.mcpherson-political-education 219: 4'
         - 'w.salinger-with-kennedy 335: 5'
+        - 'w.salinger-with-kennedy 334–35: 2, 5'
     tags: [name:chiari-roberto-f, name:johnson-lyndon-b, name:mann-thomas-c, name:vance-cyrus, name:martin-edwin-m, name:manning-robert-j, name:dungan-ralph-a, name:mcpherson-harry, name:salinger-pierre]
     short: Panama breaks relations
     time_range:
@@ -5465,7 +5485,7 @@ entries:
       c: 31a27174
       rows:
         - 'w.zhou-enlai-waijiao-huodong 385: 1, 2, 3'
-        - 'w.chen-yi-nianpu 1008: ?'
+        - 'w.chen-yi-nianpu 1008: 2'
     tags: [polity:prc, polity:tn, name:zhou-enlai, name:ladgham-bahi, name:slim-mongi, name:bourguiba-habib-jr, a:place:tunis]
     time_range:
       - 1964-01-10T18:00Z
@@ -6043,9 +6063,9 @@ entries:
       c: c3fbdda8
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 609: 1, 2, 3'
-        - 'w.zhou-enlai-waijiao-huodong 385: ?'
         - 'w.jianguo-yilai-mao-zedong XVII, 179: 2'
-        - 'w.chen-yi-nianpu 1008: ?'
+        - 'w.zhou-enlai-waijiao-huodong 385: 1, 2'
+        - 'w.chen-yi-nianpu 1008: 1'
     tags: [name:zhou-enlai, name:nkrumah-kwame, polity:prc, polity:gh, vis:only:prc+gh]
     time_range:
       - 1964-01-11T19:00Z
@@ -6420,9 +6440,9 @@ entries:
         - 'w.zedong-mao-zedong-nianpu V, Jan. 12, 1964: 1, 2, 3'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 314: 1, 3'
         - 'w.jianguo-yilai-mao-zedong XVII, 183–85: 1, 2, 3'
-        - 'w.yang-shangkun-riji II, 342: ?'
         - 'w.qian-xiangli-lishi-de-bianju 521: 1, 2, 3'
         - 'w.mao-zedong-waijiao-wenxuan 510–12: 4'
+        - 'w.yang-shangkun-riji II, 342: 1'
     tags: [name:mao-zedong, polity:prc, polity:us, a:place:canal-zone, a:polity:cu, a:polity:roc, a:polity:jp, a:place:indian-ocean, a:polity:pa]
   - id: cal.1964-01-12.china-leadership-2
     when: Jan. 12
@@ -6438,7 +6458,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 609–10: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 386: 1'
-        - 'w.chen-yi-nianpu 1008: ?'
+        - 'w.chen-yi-nianpu 1008: 1'
     tags: [name:zhou-enlai, name:nkrumah-kwame, polity:prc, polity:gh, vis:only:prc+gh, a:place:accra, a:polity:prc]
     time_zone: Africa/Accra
   - id: cal.1964-01-12.china-leadership-3
@@ -6742,7 +6762,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 610: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 386: 1'
-        - 'w.chen-yi-nianpu 1008: ?'
+        - 'w.chen-yi-nianpu 1008: 1'
     tags: [name:zhou-enlai, name:nkrumah-kwame, polity:prc, polity:gh, vis:only:prc+gh, a:place:sahara, a:polity:prc]
     time_zone: Africa/Accra
   - id: cal.1964-01-13.china-leadership-3
@@ -6757,7 +6777,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 610–11: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 386: 1'
-        - 'w.chen-yi-nianpu 1008: ?'
+        - 'w.chen-yi-nianpu 1008: 1'
     tags: [name:zhou-enlai, name:nkrumah-kwame, polity:prc, polity:gh]
     time_range:
       - 1964-01-13T19:00Z
@@ -6820,7 +6840,7 @@ entries:
       rows:
         - 'w.yang-shangkun-riji II, 342: 1, 2'
         - 'w.deng-xiaoping-nianpu-1904 III, 1790: 2'
-        - 'w.qian-xiangli-lishi-de-bianju 521: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 521: 2'
     tags: [polity:prc, a:place:peking, a:polity:pa]
     time_zone: Asia/Shanghai
   - id: cal.1964-01-13.china-leadership-7
@@ -8041,17 +8061,20 @@ entries:
     date: '1964-01-15'
     place: washington
     thread: civil-rights-bill
-    c: 'McCulloch before Rules: the bill "comprehensive in scope but moderate in application." Smith asks who wrote it; McCulloch: he, the committee''s staff and "duly constituted and appointed and confirmed people in the Department of Justice."{1} Bolling: "Without his effort ... there would be no bill before us."{2} The committee met at 10:30 a.m., recessed at 12:15 to 2 p.m., and at 5 p.m. to the next morning, Willis to testify.{3} Asked whether it came in Justice envelopes, McCulloch says he conferred with members all that Sunday and had one minute, for his "receding red hair".{4}'
+    c: 'McCulloch before Rules: the bill "comprehensive in scope but moderate in application."{5} Smith asks who wrote it; McCulloch: he, the committee''s staff and "duly constituted and appointed and confirmed people in the Department of Justice."{6} Bolling: "Without his effort ... there would be no bill before us."{2} The committee met at 10:30 a.m., recessed at 12:15 to 2 p.m., and at 5 p.m. to the next morning, Willis to testify.{3} Asked whether it came in Justice envelopes, McCulloch says he conferred with members all that Sunday and had one minute, for his "receding red hair".{4}'
+    cut_from:
+      '5': '1'
+      '6': '1'
     n: '[[w.whalen-longest-debate]], 93–94; [[w.purdum-idea-whose-time-has-2014]], 178–79 (McCulloch before Rules on Jan. 15; Smith on who wrote it; "I assisted"; not Bolling); [[w.risen-bill-of-the-century]], 152 (McCulloch before Rules, a day and a half; his swimming-pool and park passage; the "receding red hair" answer to Smith; not the entry''s words or the day); [[w.civil-rights-rules-hearings-hr-7152]], 203–12, 223, 251–52, 258. See [[cal.1964-01-09.civil-rights-bill]]. Names: McCulloch, Smith, Bolling.'
     src:
       c: 819d17b0
       rows:
-        - 'w.whalen-longest-debate 93–94: 1, 2'
-        - 'via x.1964-01-09.rules-hearings-hr-7152: 1, 2'
-        - 'w.purdum-idea-whose-time-has-2014 178–79: 1'
-        - 'w.risen-bill-of-the-century 152: ?'
+        - 'w.whalen-longest-debate 93–94: 5, 6, 2'
+        - 'via x.1964-01-09.rules-hearings-hr-7152: 5, 6, 2'
+        - 'w.purdum-idea-whose-time-has-2014 178–79: 5, 6'
         - 'w.civil-rights-rules-hearings-hr-7152 203, 223, 258: 3'
         - 'w.civil-rights-rules-hearings-hr-7152 203–12, 251–52: 4'
+        - 'w.risen-bill-of-the-century 152: 5, 4'
     tags: [name:mcculloch-william-m, name:smith-howard-w, name:bolling-richard]
     time_range:
       - 1964-01-15T14:00Z
@@ -8112,12 +8135,17 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 387: 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 315: 2'
         - 'w.jian-zhou-enlai 502: 2'
-        - 'w.chen-yi-nianpu 1009: ?'
-        - 'w.friedman-shadow-cold-war 117–18: ?'
         - 'via x.1964.shijie-zhishi-zhou-enlai-trip-to-africa: ?'
         - 'w.danhui-1959-1973 215: 4'
+        - 'w.chen-yi-nianpu 1009: 1'
+        - 'w.friedman-shadow-cold-war 117–18: 2'
     tags: [name:zhou-enlai, name:nkrumah-kwame, polity:prc, polity:gh, polity:ml, a:polity:gh, a:polity:prc, a:polity:ml, name:chen-yi]
     time_zone: Africa/Accra
+    variants:
+      - unit: '2'
+        witness: w.friedman-shadow-cold-war
+        reads: at a farewell banquet, not answering the news agency
+        at: 117–18
   - id: cal.1964-01-15.china-leadership-2
     when: Jan. 15
     date: '1964-01-15'
@@ -9247,9 +9275,9 @@ entries:
       c: 9feeda28
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 612: 1, 2'
-        - 'w.zhou-enlai-waijiao-huodong 387: ?'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 315: 1'
-        - 'w.chen-yi-nianpu 1009: ?'
+        - 'w.zhou-enlai-waijiao-huodong 387: 1, 2'
+        - 'w.chen-yi-nianpu 1009: 1'
     tags: [name:zhou-enlai, name:keita-modibo, polity:prc, polity:ml, a:place:bamako, a:polity:ml]
     time_zone: Africa/Accra
   - id: cal.1964-01-16.china-leadership-3
@@ -10104,27 +10132,34 @@ entries:
     place: peking
     thread: china-mao-foreign
     also: [soviet-union, china-foreign]
-    c: 'Mao, Zhongnanhai, the Yinian Tang, afternoon: receives Anna Louise Strong, and Frank Coe, Sol Adler, Israel Epstein and Sidney Rittenberg, translators of his works; Kang Sheng, Wu Lengxi, Yuan Shuipai present. Guerrillas must learn to destroy the enemy one column at a time. Asks two questions: does the U.S. watch the Soviet Union or China now, and is it preparing a third world war? Adler: Soviet Union the enemy in the short term, China in the long.{6} Mao: the U.S. looks down on China, which it thinks has only hand grenades, no atomic bomb.{8} Mao: the view stands; the U.S. has always entered the world wars last; two "third worlds", the U.S. resisted in both.{7} The U.S. hand stretched too far: ten fingers on ten fleas, not one caught.{5} Coe: where does the struggle with revisionism stand? Mao: the counteroffensive, like July 1947 in the civil war.{3} Mao: passive from the 20th Congress to last July; now the counteroffensive, "havoc in heaven"; the CPSU unstable inside, Khrushchev''s days hard.{4} Khrushchev said China is five men to one pair of trousers; he said it when he was himself short of trousers. Of the twelve socialist countries no great majority backs him: Romania differs with him, Poland half. After the 20th Congress China helped him to the first half of 1958. In 1958, on the naval base, Mao told him to take the whole coast; he would go to the hills as a guerrilla. In 1959 Khrushchev took a "neutral" line on the Sino-Indian border; on his next visit he raised Taiwan and the American prisoners; no agreement. Mao told the Soviet ambassador "last March": if China is what they say, criticize freely; a pen-and-ink lawsuit hurts nothing; their latest letter quotes it. Stopping the argument needs a fair agreement both sides accept; the sides are the parties of several tens of countries.{9}'
+    c: 'Mao, Zhongnanhai, the Yinian Tang, afternoon: receives Anna Louise Strong, and Frank Coe, Sol Adler, Israel Epstein and Sidney Rittenberg, translators of his works; Kang Sheng, Wu Lengxi, Yuan Shuipai present.{15} Guerrillas must learn to destroy the enemy one column at a time. Asks two questions: does the U.S. watch the Soviet Union or China now, and is it preparing a third world war? Adler: Soviet Union the enemy in the short term, China in the long.{16} Mao: the U.S. looks down on China, which it thinks has only hand grenades, no atomic bomb.{8} Mao: the view stands;{10} the U.S. has always entered the world wars last; two "third worlds", the U.S. resisted in both.{11} The U.S. hand stretched too far: ten fingers on ten fleas, not one caught.{5} Coe: where does the struggle with revisionism stand? Mao: the counteroffensive, like July 1947 in the civil war.{3} Mao: passive from the 20th Congress to last July;{12} now the counteroffensive, "havoc in heaven";{13} the CPSU unstable inside, Khrushchev''s days hard.{14} Khrushchev said China is five men to one pair of trousers; he said it when he was himself short of trousers. Of the twelve socialist countries no great majority backs him: Romania differs with him, Poland half. After the 20th Congress China helped him to the first half of 1958. In 1958, on the naval base, Mao told him to take the whole coast; he would go to the hills as a guerrilla. In 1959 Khrushchev took a "neutral" line on the Sino-Indian border; on his next visit he raised Taiwan and the American prisoners; no agreement. Mao told the Soviet ambassador "last March": if China is what they say, criticize freely; a pen-and-ink lawsuit hurts nothing; their latest letter quotes it. Stopping the argument needs a fair agreement both sides accept; the sides are the parties of several tens of countries.{9}'
     cut_from:
       '2': '1'
       '3': '1'
       '6': '2'
       '7': '2'
+      '10': '7'
+      '11': '7'
+      '12': '4'
+      '13': '4'
+      '14': '4'
+      '15': '6'
+      '16': '6'
     n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 17, 1964. [[w.qian-xiangli-lishi-de-bianju]], 359–60; [[w.qian-xiangli-lishi-de-bianju]], 360 (Mao to a foreign guest on Jan. 17: the CPSU is unstable inside, Khrushchev''s days are not easy; stopping the argument needs a public agreement both sides accept); [[w.mao-zedong-waijiao-wenxuan]], 513–17 (Jan. 17, 1964, an extract of the talk: the United States joins world wars last; its hand stretched too far, ten fingers on ten fleas; two "third worlds"; the counterattack, the air of "havoc in heaven"); [[w.mao-zedong-waijiao-wenxuan]], 514; [[w.qian-xiangli-lishi-de-bianju]], 469 and n.78 (the ten fingers and ten fleas; [[w.mao-zedong-waijiao-wenxuan]], 514); [[w.qian-xiangli-lishi-de-bianju]], 468 n.73 (Mao: we have now gone over to the counterattack, with the air of "havoc in heaven," and broken their rules; [[w.mao-zedong-waijiao-wenxuan]], 516); [[w.mao-zedong-waijiao-wenxuan]], 513; [[w.mao-zedong-waijiao-wenxuan]], 514–17; [[w.kang-sheng-nianpu]], 332 (the meeting and the answer to Coe); [[w.danhui-1959-1973]], 100–01. Made public: abroad, [[w.qian-xiangli-lishi-de-bianju]], 359–60 (2008); in China, 2013. Check: Made public: the *Mao Zedong waijiao wenxuan* (1994), 513–17, prints an extract of the talk, before the 2013 the note gives for China. Check: the talk''s "last March" (去年三月间, [[w.mao-zedong-waijiao-wenxuan]], 517) is taken for Mao''s talk with Chervonenko of [[cal.1963-02-23.china-leadership-2]], where "the sky will not fall" is said; the tree has no talk of Mao''s with the Soviet ambassador in March 1963. To check: [[w.zedong-mao-zedong-nianpu]], V, 305–07 (cited by [[w.kang-sheng-nianpu]], 333 n.1560). Names: Mao Zedong, Kang Sheng, Wu Lengxi, Anna Louise Strong, Frank Coe, Sol Adler, Israel Epstein, Sidney Rittenberg, Yuan Shuipai, Khrushchev.'
     src:
       c: d41a0764
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, Jan. 17, 1964: 6, 7, 3'
-        - 'w.qian-xiangli-lishi-de-bianju 359–60: 3, 4'
+        - 'w.zedong-mao-zedong-nianpu V, Jan. 17, 1964: 15, 16, 10, 11, 3'
+        - 'w.qian-xiangli-lishi-de-bianju 359–60: 3, 12, 13, 14'
         - 'w.qian-xiangli-lishi-de-bianju 360: ?'
-        - 'w.mao-zedong-waijiao-wenxuan 513–17: ?'
         - 'w.mao-zedong-waijiao-wenxuan 514: 5'
         - 'w.qian-xiangli-lishi-de-bianju 469 and n.78: 5'
-        - 'w.qian-xiangli-lishi-de-bianju 468 n.73: 4'
+        - 'w.qian-xiangli-lishi-de-bianju 468 n.73: 12, 13, 14'
         - 'w.mao-zedong-waijiao-wenxuan 513: 8'
         - 'w.mao-zedong-waijiao-wenxuan 514–17: 9'
-        - 'w.kang-sheng-nianpu 332: ?'
-        - 'w.danhui-1959-1973 100–01: 6, 8, 7, 5, 3, 4, 9'
+        - 'w.danhui-1959-1973 100–01: 15, 16, 8, 10, 11, 5, 3, 12, 13, 14, 9'
+        - 'w.mao-zedong-waijiao-wenxuan 513–17: 11, 5, 13'
+        - 'w.kang-sheng-nianpu 332: 15, 3'
     tags: [name:mao-zedong, name:kang-sheng, polity:prc, vis:only:prc, name:anna-louise-strong, name:frank-coe, name:israel-epstein, name:sidney-rittenberg, name:sol-adler, name:wu-lengxi, name:yuan-shuipai, name:khrushchev-nikita-s, a:polity:il, a:polity:ussr, a:polity:prc, a:polity:ro, a:polity:pl, a:polity:roc]
   - id: cal.1964-01-17.china-leadership-2
     when: Jan. 17 or 18
@@ -11014,7 +11049,7 @@ entries:
         - 'w.branch-pillar-of-fire 210: 3'
         - 'w.kotz-judgment-days 91–93: 3'
         - 'w.zelizer-fierce-urgency-of-now 93–94: 3'
-        - 'w.risen-bill-of-the-century 153–54: ?'
+        - 'w.risen-bill-of-the-century 153–54: 1'
     tags: [name:johnson-lyndon-b, name:wilkins-roy, name:farmer-james, name:king-martin-luther-jr, name:young-whitney-m-jr]
     aliases: [cal.1964-01-18.poverty]
     variants:
@@ -11593,7 +11628,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 613: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 387–88: 1'
-        - 'w.chen-yi-nianpu 1010: ?'
+        - 'w.chen-yi-nianpu 1010: 1'
     tags: [name:zhou-enlai, name:keita-modibo, polity:prc, polity:ml, a:polity:ml, a:polity:sd]
     time_zone: Africa/Bamako
   - id: cal.1964-01-19.china-leadership-3
@@ -12440,8 +12475,8 @@ entries:
         - 'w.whalen-longest-debate 95–97: 2'
         - 'via x.1964-01-21.valenti-to-johnson: 2'
         - 'via x.undated.rauh-unpublished-manuscript: 2'
-        - 'w.purdum-idea-whose-time-has-2014 176–77: ?'
-        - 'w.risen-bill-of-the-century 154: ?'
+        - 'w.purdum-idea-whose-time-has-2014 176–77: 1, 2'
+        - 'w.risen-bill-of-the-century 154: 1'
     tags: [name:johnson-lyndon-b, name:rauh-joseph-l-jr, name:mitchell-clarence-jr]
   - id: cal.1964-01-21.china-leadership
     when: Jan. 21
@@ -12473,9 +12508,9 @@ entries:
       c: 763d542b
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 614: 1, 2'
-        - 'w.zhou-enlai-waijiao-huodong 388: ?'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 316–17: 1'
-        - 'w.chen-yi-nianpu 1010: ?'
+        - 'w.zhou-enlai-waijiao-huodong 388: 1'
+        - 'w.chen-yi-nianpu 1010: 1'
     tags: [name:zhou-enlai, name:toure-ahmed-sekou, polity:prc, polity:gn, a:place:conakry, a:polity:gn]
     time_range:
       - 1964-01-21T06:00Z
@@ -12497,7 +12532,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 614: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 388: 1'
-        - 'w.chen-yi-nianpu 1010: ?'
+        - 'w.chen-yi-nianpu 1010: 1'
     tags: [name:zhou-enlai, name:toure-ahmed-sekou, polity:prc, polity:gn, a:polity:prc]
     time_range:
       - 1964-01-21T19:00Z
@@ -13497,17 +13532,20 @@ entries:
     date: '1964-01-22'
     place: washington
     thread: vietnam-air-war
-    c: 'The Joint Chiefs to McNamara, JCSM-46-64: to ensure victory "the United States must be prepared to put aside many of the self-imposed restrictions which now limit our efforts."{1} Air attacks on the North;{2} American combat forces in the war, South and North.{3} The Chiefs hold success or failure in Vietnam crucial to the whole American position in Southeast Asia, and ask: one American command for the program and, for now, the war''s tactical direction; charge of operations against the North; flights over Laos and Cambodia as needed; Saigon''s ground operations in Laos; support for its bombing and mining of the North and for commando raids; bombing of key Northern targets; American forces as needed in the South and in direct action on the North. McNamara sends Rusk a copy Jan. 28.{4}'
+    c: 'The Joint Chiefs to McNamara, JCSM-46-64: to ensure victory "the United States must be prepared to put aside many of the self-imposed restrictions which now limit our efforts."{1} Air attacks on the North;{2} American combat forces in the war, South and North.{3} The Chiefs hold success or failure in Vietnam crucial to the whole American position in Southeast Asia, and ask: one American command for the program and, for now, the war''s tactical direction; charge of operations against the North; flights over Laos and Cambodia as needed; Saigon''s ground operations in Laos; support for its bombing and mining of the North and for commando raids; bombing of key Northern targets; American forces as needed in the South and in direct action on the North.{5} McNamara sends Rusk a copy Jan. 28.{6}'
+    cut_from:
+      '5': '4'
+      '6': '4'
     n: '[FRUS 1964–68, I, doc. 17](https://history.state.gov/historicaldocuments/frus1964-68v01/d17) (editorial note; the items a–j). [[w.mcnamara-in-retrospect]], ch. 4 at nn.14–16 (the words; the proposals; McNamara and Rusk brief the President, who asks the Chiefs for specific proposals). [[w.futrell-united-states-air-force]], 198; [[w.lich-su-khang-chien-chong-my]], III, 331–32 (Taylor''s memorandum to McNamara of Jan. 22, 1964: bomb the North with American air power, and go from training the South Vietnamese to fighting the war in both Vietnams with American forces); [[w.freedman-kennedys-wars]], 408. To check: JCSM-46-64, Jan. 22, 1964, [[w.pentagon-papers]], III, 496–99 (cited by [[w.mcnamara-in-retrospect]], ch. 4 n.14). See [[cal.1963-11-26.vietnam]]. Names: McNamara. Check: the place.'
     src:
       c: b7ea1492
       rows:
-        - 'w.mcnamara-in-retrospect ch. 4 at nn.14–16: ?'
         - 'via x.1964-01-22.jcsm-46-64-the-joint-chiefs-to-mcnamara: 1, 2'
         - 'w.futrell-united-states-air-force 198: 1, 2, 3'
         - 'w.lich-su-khang-chien-chong-my III, 331–32: 2, 3'
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v01/d17: 4'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v01/d17: 5, 6'
         - 'w.freedman-kennedys-wars 408: 3'
+        - 'w.mcnamara-in-retrospect ch. 4 at nn.14–16: 1, 2, 3, 5'
     tags: [name:mcnamara-robert-s, name:rusk-dean, a:polity:us, a:polity:la, a:polity:kh, a:place:saigon]
     time_range:
       - 1964-01-22T14:00Z
@@ -14535,7 +14573,10 @@ entries:
     date: '1964-01-23'
     place: washington
     thread: civil-rights-bill
-    c: 'Smith gives in, Republicans on Rules having met with its Democrats: the hearings to end Jan. 30, the bill "will be voted out."{1} In the afternoon sitting Smith, opposed to the haste and to the bill, sets out the agreement: a final House vote by Feb. 11 at the latest. Brown says the minority will not let debate be cut off; Colmer and Elliott oppose the bill; Madden gives up testifying to speed it, and tells Avery the waiver does not reach his Taft-Hartley comments; Smith and Brown clear up whether it must end by that Saturday; twenty-six witnesses remain.{2}'
+    c: 'Smith gives in, Republicans on Rules having met with its Democrats: the hearings to end Jan. 30, the bill "will be voted out."{1} In the afternoon sitting Smith, opposed to the haste and to the bill, sets out the agreement: a final House vote by Feb. 11 at the latest.{3} Brown says the minority will not let debate be cut off; Colmer and Elliott oppose the bill; Madden gives up testifying to speed it, and tells Avery the waiver does not reach his Taft-Hartley comments; Smith and Brown clear up whether it must end by that Saturday; twenty-six witnesses remain.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.caro-passage-of-power]], 560; [[w.kotz-judgment-days]], 100 (the deal with Halleck and McCulloch: the bill to the floor Jan. 31, the vote Feb. 10); [[w.whalen-longest-debate]], 97 (twenty-six witnesses still to come); [[w.purdum-idea-whose-time-has-2014]], 180 (Smith gives in two days after Jan. 21, the Republicans led by Brown; the vote to come Thursday, Jan. 30; not "will be voted out"); [[w.risen-bill-of-the-century]], 155 (after a closed meeting of Rules Smith announces the hearings will end by Jan. 30, "this bill is going to the floor"; the House to take it up Jan. 31 and finish by Feb. 11; Brown''s thanks; not the words "will be voted out"); [[w.civil-rights-rules-hearings-hr-7152]], 462–65 (pt. 2). To check: [*New York Times*, Jan. 24, 1964](https://timesmachine.nytimes.com/timesmachine/1964/01/24/issue.html) (cited by [[w.caro-passage-of-power]], 560). Check: the Rules Committee''s record. See [[cal.1964-01-09.civil-rights-bill]]. Names: Smith, Johnson, Brown, Colmer, Elliott, Madden, Avery.'
     src:
       c: db1a8385
@@ -14544,9 +14585,9 @@ entries:
         - 'via w.caro-passage-of-power 560 n.i-have-been-here: 1'
         - 'w.kotz-judgment-days 100: 1'
         - 'w.whalen-longest-debate 97: 1'
-        - 'w.purdum-idea-whose-time-has-2014 180: ?'
-        - 'w.risen-bill-of-the-century 155: ?'
-        - 'w.civil-rights-rules-hearings-hr-7152 462–65: 2'
+        - 'w.civil-rights-rules-hearings-hr-7152 462–65: 3, 4'
+        - 'w.purdum-idea-whose-time-has-2014 180: 1'
+        - 'w.risen-bill-of-the-century 155: 1, 3'
     tags: [name:smith-howard-w, name:johnson-lyndon-b, name:brown-clarence-j, name:colmer-william-m, name:elliott-carl-a, name:madden-ray-j, name:avery-william-h]
     time_range:
       - 1964-01-23T14:00Z
@@ -14561,33 +14602,36 @@ entries:
     thread: economy
     follows:
       - cal.1964-01-23.baker-2
-    c: 'Finance adopts Dirksen''s amendment repealing the excises on jewelry, furs, handbags and luggage, 12–5, $450 million a year; Anderson, Hartke and Ribicoff revive their own.{1} Johnson by telephone: the three to withdraw them;{2} Harry Byrd to allow one motion on all the amendments.{3} The afternoon vote strikes them, 9–8, Byrd''s the ninth: "My vote."{4}'
+    c: 'Finance adopts Dirksen''s amendment repealing the excises on jewelry, furs, handbags and luggage, 12–5, $450 million a year;{5} Anderson, Hartke and Ribicoff revive their own.{6} Johnson by telephone: the three to withdraw them;{2} Harry Byrd to allow one motion on all the amendments.{3} The afternoon vote strikes them, 9–8, Byrd''s the ninth: "My vote."{4}'
+    cut_from:
+      '5': '1'
+      '6': '1'
     n: '[Johnson and Smathers, 12:34 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-george-smathers-january-23-1964), Conversation WH6401-19-1489 (Miller Center); [Anderson, 1:05 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-clinton-anderson-january-23-1964), WH6401-19-1490; [Hartke, 1:11 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-vance-hartke-january-23-1964), WH6401-19-1492; [Ribicoff, 1:14 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-abraham-ribicoff-and-office-conversation), WH6401-19-1493; [Byrd, 1:17 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-harry-byrd-january-23-1964), WH6401-19-1495; [Byrd to the operator](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-harry-byrd), WH6401-19-1496; [Byrd, 5:40 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-harry-byrd-january-23-1964-0), WH6401-20-1510 (Miller Center). [[w.caro-passage-of-power]], 554–57; [[w.kotz-judgment-days]], 101–02 (the calls at lunch, Hartke and Ribicoff; the 2 p.m. vote, 9–8); [[w.taking-charge]], 177–78; [[w.taking-charge]], 178; [[w.taking-charge]], 178–79; [[w.goodwin-remembering-america]], 262–65 (from the transcripts: Long''s surprise amendment, some $450 million in excises on jewelry, furs, handbags and luggage; Smathers to Johnson at 12:34; Johnson''s calls to Anderson at 1:05, to Hartke, to Ribicoff at 1:28, to Byrd at 1:47, for a general motion on all the repealers; the committee''s 9–8 vote that afternoon; the calls of thanks at 4:30, 5:36 and 5:40, Byrd: "it was only one vote"; not the 12–5 vote, Dirksen, or "My vote"). Check: Kotz gives Dirksen''s amendment carried 10–7, $445 million (101). Check: Bernstein, 37, has the committee approve H.R. 8363 as amended this day, 12 to 5, Bennett joining the four against. Check: the amendment''s mover. [[w.goodwin-remembering-america]], 262, has the surprise amendment, some $450 million in excises on luxury items, moved by Russell Long. The order: after [[cal.1964-01-23.baker-2]], the printed order alone ([[w.taking-charge]], 176, 177–78, 178, 178–79, under the day''s heading). See [[cal.1964-01-07.economy]]. Names: Dirksen, Clinton Anderson, Hartke, Ribicoff, Johnson, Byrd, Smathers.'
     src:
       c: c925d822
       rows:
-        - 'https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-george-smathers-january-23-1964: 1'
+        - 'https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-george-smathers-january-23-1964: 5, 6'
         - 'https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-clinton-anderson-january-23-1964: 2'
         - 'https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-vance-hartke-january-23-1964: 2'
         - 'https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-abraham-ribicoff-and-office-conversation: 2'
         - 'https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-harry-byrd-january-23-1964: 3'
         - 'https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-harry-byrd: 4'
         - 'https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-harry-byrd-january-23-1964-0: 4'
-        - 'w.caro-passage-of-power 554: 1'
+        - 'w.caro-passage-of-power 554: 5, 6'
         - 'w.caro-passage-of-power 555–56: 2, 3, 4'
-        - 'via w.caro-passage-of-power 554 n.in-a-panicky: 1'
+        - 'via w.caro-passage-of-power 554 n.in-a-panicky: 5, 6'
         - 'via w.caro-passage-of-power 555 n.his-solution-would-require: 2'
         - 'via w.caro-passage-of-power 556 n.i-hope: 3, 4'
         - 'w.kotz-judgment-days 101–02: 2, 4'
         - 'via w.kotz-judgment-days 101 n.48: 2'
         - 'via w.kotz-judgment-days 102 n.49: 2'
-        - 'w.taking-charge 177–78: 1, 2'
-        - 'via x.1964-01-23.johnson-abraham-ribicoff-telephone-1314: 1, 2'
+        - 'w.taking-charge 177–78: 5, 6, 2'
+        - 'via x.1964-01-23.johnson-abraham-ribicoff-telephone-1314: 5, 6, 2'
         - 'w.taking-charge 178: 2'
         - 'via x.1964-01-23.johnson-harry-byrd-telephone-1317: 2'
         - 'w.taking-charge 178–79: 4'
         - 'via x.1964-01-23.johnson-harry-byrd-telephone-1740: 4'
-        - 'w.goodwin-remembering-america 262–65: ?'
+        - 'w.goodwin-remembering-america 262–65: 5, 2, 3, 4'
     tags: [name:dirksen-everett, name:anderson-clinton-p, name:hartke-rupert-v, name:ribicoff-abraham, name:johnson-lyndon-b, name:byrd-harry-f, name:smathers-george-a]
     time_range:
       - 1964-01-23T14:00Z
@@ -14595,6 +14639,11 @@ entries:
     time_band: workday daytime
     time_zone: America/New_York
     range_basis: kind
+    variants:
+      - unit: '5'
+        witness: w.goodwin-remembering-america
+        reads: Long's amendment, not Dirksen's
+        at: 262–65
   - id: cal.1964-01-23.republican-party
     when: Jan. 23
     date: '1964-01-23'
@@ -15591,7 +15640,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 614–15: 1, 2, 3'
         - 'w.zhou-enlai-waijiao-huodong 389: 2'
         - 'w.zhou-enlai-waijiao-huodong 389–90: 2'
-        - 'w.chen-yi-nianpu 1010: ?'
+        - 'w.chen-yi-nianpu 1010: 1'
     tags: [name:zhou-enlai, name:toure-ahmed-sekou, polity:prc, polity:gn, vis:only:prc+gn, a:place:labe, a:place:conakry, a:polity:gn, a:polity:prc]
     time_range:
       - 1964-01-24T06:00Z
@@ -17108,10 +17157,6 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 366 n.113a: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 366 n.113b: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 366 n.113c: 1'
-        - 'w.yang-shangkun-riji II, 347: ?'
-        - 'w.jian-zhou-enlai 508: ?'
-        - 'w.friedman-shadow-cold-war 116: ?'
-        - 'w.chang-friends-and-enemies 261: ?'
         - 'w.gaulle-discours-et-messages-vol xxi: 1, 2, 3, 4, 5'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v12/d315: 1'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v30/d8: 3'
@@ -17119,6 +17164,10 @@ entries:
         - 'w.gaulle-discours-et-messages-5 Feb. 21, 1966, on Vietnam, n.43: 1, 2, 3, 4, 5'
         - 'w.gaulle-discours-et-messages-vol 163 n.1: 1, 2, 3, 4, 5'
         - 'w.gaulle-discours-et-messages-vol 230 n.1: 6'
+        - 'w.yang-shangkun-riji II, 347: 1'
+        - 'w.jian-zhou-enlai 508: 1'
+        - 'w.friedman-shadow-cold-war 116: 1'
+        - 'w.chang-friends-and-enemies 261: 1'
     tags: [name:johnson-lyndon-b, name:de-gaulle-charles, name:chiang-kai-shek, a:polity:fr, a:polity:prc, a:place:paris, a:place:taipei, a:place:bonn, a:place:washington]
     short: France recognizes Peking
   - id: cal.1964-01-27.elections-1964
@@ -17272,15 +17321,18 @@ entries:
     time: 1964-01-28T01:55Z
     place: washington
     thread: baker
-    c: 'Johnson with Jenkins, Moyers, Fortas and Valenti, 8:55 p.m.: a statement in Jenkins''s name to stave off his testifying on television?{1} Sorensen, O''Donnell and O''Brien against more statements; Fortas for it.{2}'
+    c: 'Johnson with Jenkins, Moyers, Fortas and Valenti, 8:55 p.m.: a statement in Jenkins''s name to stave off his testifying on television?{1} Sorensen, O''Donnell and O''Brien against more statements;{3} Fortas for it.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[Johnson and Walter Jenkins, 8:55 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-walter-jenkins-abe-fortas-bill-moyers-george), Conversation WH6401-23-1593 (Miller Center). [[w.taking-charge]], 186–89; [[w.sorensen-counselor]], 386 (Sorensen advises Johnson on Jan. 27 how to respond to the Baker scandal; Johnson that night to his confidants in the Oval Office, as Sorensen later learned: "the smartest man I''ve met in this White house is Sorensen," who thought him a "numbskull" for following the advice to get out in front of the press; not the hour or the others present). Names: Johnson, Jenkins, Moyers, Fortas, Valenti, Sorensen, O''Donnell, O''Brien.'
     src:
       c: 8c273d53
       rows:
         - 'https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-walter-jenkins-abe-fortas-bill-moyers-george: 1'
-        - 'w.taking-charge 186–89: 1, 2'
-        - 'via x.1964-01-27.johnson-walter-jenkins-telephone-2055: 1, 2'
-        - 'w.sorensen-counselor 386: ?'
+        - 'w.taking-charge 186–89: 1, 3, 4'
+        - 'via x.1964-01-27.johnson-walter-jenkins-telephone-2055: 1, 3, 4'
+        - 'w.sorensen-counselor 386: 1, 3'
     tags: [name:johnson-lyndon-b, name:jenkins-walter-w, name:moyers-bill, name:fortas-abe, name:valenti-jack, name:sorensen-theodore-c, name:odonnell-kenneth-p, name:obrien-lawrence-f]
   - id: cal.1964-01-27.robert-kennedy
     when: Jan. 27
@@ -17329,8 +17381,8 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Jan. 27, 1964: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 317: 1'
-        - 'w.yang-shangkun-riji II, 347: ?'
         - 'w.kang-sheng-nianpu 333: 1'
+        - 'w.yang-shangkun-riji II, 347: 1'
     tags: [name:mao-zedong, name:kang-sheng, polity:prc, polity:jp, polity:us, name:liao-chengzhi, name:wu-lengxi, name:saionji-kinkazu, a:place:okinawa, name:suzuki-kazuo, name:takano-yoshihisa]
   - id: cal.1964-01-27.china-leadership-2
     when: Jan. 27
@@ -18068,10 +18120,10 @@ entries:
     src:
       c: 649ac555
       rows:
-        - 'w.zhou-enlai-nianpu-1949 II, 616–17: ?'
-        - 'w.zhou-enlai-waijiao-huodong 390: ?'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 318: 1'
-        - 'w.chen-yi-nianpu 1011–12: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 616–17: date'
+        - 'w.zhou-enlai-waijiao-huodong 390: 1, 2'
+        - 'w.chen-yi-nianpu 1011–12: 1, 2'
     tags: [name:zhou-enlai, name:abboud-ibrahim, polity:prc, polity:sd, vis:only:prc+sd, a:polity:sd, a:place:khartoum]
     time_range:
       - 1964-01-28T04:00Z
@@ -19900,7 +19952,6 @@ entries:
         - 'w.westmoreland-soldier-reports 63: 1, 2'
         - 'w.bernstein-guns-or-butter 339: 1, 2'
         - 'w.selverstone-kennedy-withdrawal 217: 1, 2'
-        - 'w.schlesinger-robert-kennedy-and-his 727: ?'
         - 'w.lich-su-khang-chien-chong-my III, 327: 1, 2'
         - 'w.lich-su-khang-chien-chong-my III, 320 n.1: 2'
         - 'w.gaulle-discours-et-messages-vol xxi: 1, 2, 3, 4, 5'
@@ -19908,8 +19959,9 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v01/d23: 7'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v01/d25: 8'
         - 'w.ambrose-nixon vol. 2, 42: 1, 2, 3, 4, 5, 6, 7, 8'
-        - 'w.black-richard-m-nixon 459: ?'
         - 'w.freedman-kennedys-wars 402: 2'
+        - 'w.schlesinger-robert-kennedy-and-his 727: 2, 4'
+        - 'w.black-richard-m-nixon 459: 2'
     tags: [name:nguyen-khanh, name:duong-van-minh, name:tran-van-don, name:le-van-kim, name:lodge-henry-cabot, name:harkins-paul-d, name:johnson-lyndon-b, place:saigon, name:wilson-jasper, a:place:saigon, a:polity:fr, ok:fields-time]
     short: Khánh's coup
   - id: cal.1964-01-30.desegregation-schools-cleveland
@@ -19936,7 +19988,6 @@ entries:
         - 'w.mann-walls-of-jericho 389: 2'
         - 'w.kotz-judgment-days 100: 2'
         - 'via w.kotz-judgment-days 100 n.46: 2'
-        - 'w.zelizer-fierce-urgency-of-now 95: ?'
         - 'w.bernstein-guns-or-butter 49: 2'
         - 'w.whalen-longest-debate 99: 1, 2'
         - 'via x.1964-01-30.rules-executive-session-transcript: 1, 2'
@@ -19944,6 +19995,7 @@ entries:
         - 'w.albert-little-giant-1990 285–86: 2'
         - 'w.purdum-idea-whose-time-has-2014 184: 2'
         - 'w.legislative-history-of-titles 10: 1, 2'
+        - 'w.zelizer-fierce-urgency-of-now 95: 1, 2'
     tags: [name:smith-howard-w]
     time_range:
       - 1964-01-30T14:00Z
@@ -20037,20 +20089,22 @@ entries:
     also: [vietnam-hanoi, soviet-union, china-foreign]
     follows:
       - cal.1964-01-30.china-leadership-8
-    c: 'Mao, Beijing, the Hall of the People, afternoon: receives Lê Duẩn, heading the Workers'' Party delegation to Moscow, with a dinner;{4} Li Fuchun, Li Xiannian, Kang Sheng, Yang Shangkun, Wu Xiuquan present. Mao: Soviet experts withdrawn and contracts torn up, China''s self-reliance began; he has told Hồ Chí Minh to rely on neither the Soviet Union nor China. China has its dark side, the two roads.{5} Which road wins in politics, economy and culture is not yet settled.{3} If China turns revisionist, the Vietnamese party is to oppose it as it opposed Moscow.{2} Lê Đức Thọ is with him; Lê Duẩn reiterates that the party sides with China in the conflict.{6}'
+    c: 'Mao, Beijing, the Hall of the People, afternoon: receives Lê Duẩn, heading the Workers'' Party delegation to Moscow, with a dinner;{4} Li Fuchun, Li Xiannian, Kang Sheng, Yang Shangkun, Wu Xiuquan present.{7} Mao: Soviet experts withdrawn and contracts torn up, China''s self-reliance began; he has told Hồ Chí Minh to rely on neither the Soviet Union nor China. China has its dark side, the two roads.{8} Which road wins in politics, economy and culture is not yet settled.{3} If China turns revisionist, the Vietnamese party is to oppose it as it opposed Moscow.{2} Lê Đức Thọ is with him; Lê Duẩn reiterates that the party sides with China in the conflict.{6}'
     cut_from:
       '4': '1'
       '5': '1'
+      '7': '5'
+      '8': '5'
     n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 30, 1964. [[w.yang-shangkun-riji]], II, 347 (Jan. 30, 1964; Yang at Mao''s reception and dinner for Lê Duẩn, afternoon: 下午参加主席接见和宴请黎笋同志等; the place and the delegation''s errand not named); [[w.mao-zedong-zhuan]], VI, ch. 72 (Jan. 30 Mao to the Vietnamese Workers'' Party delegation returning from Moscow: if China produces revisionism, what will you do? Oppose it as you opposed the Soviet Union (n.35)). [[w.kang-sheng-nianpu]], 333 (the reception and dinner; Mao''s words on revisionism and the two roads); [[w.kang-sheng-nianpu]], 333; [[w.danhui-1959-1973]], 136. Made public: [[w.shangkun-yang-shangkun-riji-2]], II, 347 (2001, the first edition; marking not seen), the reception and dinner, as the 2017 edition''s page gives it ([[w.yang-shangkun-riji]], II, 347); [[w.mao-zedong-zhuan]], VI, ch. 72 (2011; copyright page seen: no 内部 mark), Mao''s words on China turning revisionist; [[w.zedong-mao-zedong-nianpu]], V, Jan. 30, 1964 (2013; marking not seen), the rest of Mao''s words. The order: after [[cal.1964-01-30.china-leadership-8]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 347, its order on the page). To check: Mao Zedong 毛泽东, talk with the delegation of the Vietnam Workers'' Party 越南劳动党 on its visit to the Soviet Union, Jan. 30, 1964 (record 谈话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.35); [[w.xianzhi-mao-zedong-zhuan-1949]] (the 2003 first edition); [[w.zedong-mao-zedong-nianpu]], V, 310–11 (cited by [[w.kang-sheng-nianpu]], 333 n.1563). Names: Mao Zedong, Lê Duẩn, Li Fuchun, Li Xiannian, Kang Sheng, Hồ Chí Minh, Yang Shangkun, Wu Xiuquan, Lê Đức Thọ. Check: whether the 2003 first edition of the *Mao Zedong zhuan* prints Mao''s words on China turning revisionist; if so, Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003; marking not seen) for them. Check: whether the press reported the reception at the time; if so, only Mao''s words take "Made public:".'
     src:
       c: b6a62429
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, Jan. 30, 1964: 4, 5, 2'
-        - 'w.yang-shangkun-riji II, 347: ?'
+        - 'w.zedong-mao-zedong-nianpu V, Jan. 30, 1964: 4, 7, 8, 2'
         - 'w.mao-zedong-zhuan VI, ch. 72: 2'
         - 'via w.mao-zedong-zhuan VI, ch.72 n.35: 2'
         - 'w.kang-sheng-nianpu 333: 3'
         - 'w.danhui-1959-1973 136: 4, 6'
+        - 'w.yang-shangkun-riji II, 347: 4, 7'
     tags: [name:mao-zedong, name:le-duan, name:li-fuchun, name:li-xiannian, name:kang-sheng, name:ho-chi-minh, polity:prc, polity:drv, vis:only:prc+drv, name:wu-xiuquan, name:yang-shangkun, a:place:peking, a:place:moscow, a:polity:prc, a:polity:ussr, name:le-duc-tho]
   - id: cal.1964-01-30.china-leadership-2
     when: Jan. 30
@@ -21779,8 +21833,8 @@ entries:
         - 'w.whalen-longest-debate 113–14: 1, 2, 3, 4'
         - 'via x.undated.whalen-interviews-1981-84: 2'
         - 'via x.undated.rauh-unpublished-manuscript: 3'
-        - 'w.purdum-idea-whose-time-has-2014 187–88: ?'
-        - 'w.risen-bill-of-the-century 157–58: ?'
+        - 'w.purdum-idea-whose-time-has-2014 187–88: 2'
+        - 'w.risen-bill-of-the-century 157–58: 2'
   - id: cal.1964-01.transition-and-staff
     when: Jan.
     date: 1964-01
@@ -21795,16 +21849,19 @@ entries:
     place: peking
     thread: china-polemic
     also: [soviet-union, china-mao-foreign, china-economy]
-    c: 'Mao, Zhongnanhai, the Yinian Tang: twice presides over the Politburo Standing Committee on the reply to the CPSU Central Committee''s letter of Nov. 29, 1963 (trade, the border, an end to open polemics). Mao: the letter was forced out of Moscow; Khrushchev is going downhill, the 22nd Congress his peak; the polemic goes on, six commentaries written, seventh to tenth to come; no end to it, no international meeting; the letter still to be answered, with care.{1} On the People''s Daily: more scholarly articles, in philosophy, economics, history, literature and art; less news of meetings.{2} The four causes the members see for the letter: Khrushchev''s fear of the open polemic; the splits and doubts among the parties that followed him; the United States in transition after Kennedy''s death on Nov. 22; trouble at home, in the virgin lands and in industry and agriculture. Mao: the counter-offensive "a ten-year plan," about one commentary a month.{3} Liu Shaoqi 刘少奇 and others settle what to say to parties that ask: the polemic is not China''s doing; China has the right to reply; watch deeds; a fair agreement first, the CPSU to admit its error and withdraw its texts. Liu: the left parties are in good heart; pursue the weakened foe.{4}'
+    c: 'Mao, Zhongnanhai, the Yinian Tang: twice presides over the Politburo Standing Committee on the reply to the CPSU Central Committee''s letter of Nov. 29, 1963 (trade, the border, an end to open polemics).{5} Mao: the letter was forced out of Moscow; Khrushchev is going downhill, the 22nd Congress his peak; the polemic goes on, six commentaries written, seventh to tenth to come; no end to it, no international meeting; the letter still to be answered, with care.{6} On the People''s Daily: more scholarly articles, in philosophy, economics, history, literature and art; less news of meetings.{2} The four causes the members see for the letter: Khrushchev''s fear of the open polemic; the splits and doubts among the parties that followed him; the United States in transition after Kennedy''s death on Nov. 22; trouble at home, in the virgin lands and in industry and agriculture. Mao: the counter-offensive "a ten-year plan," about one commentary a month.{3} Liu Shaoqi 刘少奇 and others settle what to say to parties that ask: the polemic is not China''s doing; China has the right to reply; watch deeds; a fair agreement first, the CPSU to admit its error and withdraw its texts. Liu: the left parties are in good heart; pursue the weakened foe.{4}'
+    cut_from:
+      '5': '1'
+      '6': '1'
     n: '[[w.zedong-mao-zedong-nianpu]], V, Jan., early, 1964 ("1月上旬"); [[w.lengxi-shinian-lunzhan-1956-1966]], 657–62 (after New Year''s Day Mao called two Standing Committee meetings on the letter of Nov. 29; Mao''s four causes for it (Khrushchev fears the open polemic; the parties that followed him split or doubt him; the United States in transition after Kennedy''s death on Nov. 22; trouble at home, the virgin lands and the industrial and agricultural parties); the letter forced out of him, and two-faced, to shift to China the blame for a bad relation; the 22nd Congress his peak, since then downhill; the counter-offensive begun, six commentaries written and the seventh to tenth to come, "a ten-year plan", about one a month; no haste to reply, no halt to the polemic, no international meeting; the foreign, foreign-trade, finance-trade, culture-education and planning offices and the General Staff to study the letter''s questions, the writers its call to stop; Liu Shaoqi and others on what to say to parties that ask (the polemic not China''s doing; the right to reply; watch deeds; a fair agreement, the CPSU to admit its error and withdraw its texts); Liu: the left parties are in good heart, "pursue the weakened foe"); [[w.deng-xiaoping-nianpu-1904]], III, 1787 (Jan. 1964; 1月初; Deng twice attends the Politburo 政治局 Standing Committee 政治局常委会 meetings Mao Zedong 毛泽东 presides over on dealing with the CPSU Central Committee''s 中央 letter of Nov. 29, 1963); [[w.lengxi-shinian-lunzhan-1956-1966]], 658, 661; [[w.lengxi-shinian-lunzhan-1956-1966]], 660–62. Made public: 1999. To check: the CPSU letter of Nov. 29, 1963 (named by [[w.zedong-mao-zedong-nianpu]], V, Jan., early, 1964). Names: Mao Zedong, Khrushchev, Liu Shaoqi, Kennedy.'
     src:
       c: 0e62e97d
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, Jan., early, 1964: 1, 2'
-        - 'w.lengxi-shinian-lunzhan-1956-1966 657–62: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1787: ?'
+        - 'w.zedong-mao-zedong-nianpu V, Jan., early, 1964: 5, 6, 2'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 657–62: 5, 6'
         - 'w.lengxi-shinian-lunzhan-1956-1966 658, 661: 3'
         - 'w.lengxi-shinian-lunzhan-1956-1966 660–62: 4'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1787: 5'
     tags: [name:mao-zedong, name:khrushchev-nikita-s, polity:prc, vis:only:prc, name:liu-shaoqi, name:kennedy-john-f, a:place:moscow, a:polity:us, a:polity:prc]
   - id: cal.1964-01.china-leadership-2
     when: Jan., late
@@ -22240,9 +22297,9 @@ entries:
         - 'w.macfarquhar-origins-of-the-cultural III, 440: 1, 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 440 n.62: 1, 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 440 n.63b: 1, 2'
-        - 'w.yang-jisheng-tiandi-fanfu I, 107: ?'
         - 'w.pu-weihua-zalan-jiu-shijie 10: 2'
         - 'w.qian-xiangli-lishi-de-bianju 412: 1'
+        - 'w.yang-jisheng-tiandi-fanfu I, 107: 1, 2'
     tags: [polity:prc, name:jiang-qing, vis:only:prc, name:wu-han, name:li-xifan, a:place:peking]
     variants:
       - unit: '1'

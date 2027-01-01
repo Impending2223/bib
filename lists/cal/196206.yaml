@@ -931,12 +931,12 @@ entries:
         - 'w.gaulle-lettres-notes-et-carnets-1986 239: 3, 4'
         - 'w.ddf-1962 I, no. 172, 554–71: 3, 4'
         - 'w.ddf-1962 I, no. 172, 554–56: 2'
-        - 'w.akten-zur-auswartigen-politik no. 271, 1195 n.10: ?'
         - 'w.ddf-1962 II, no. 4, 14 and 14 n.1: 3, 4, 2'
         - 'w.ddf-1962 II, no. 86, 235 n.1: 3, 4, 2'
         - 'w.akten-zur-auswartigen-politik no. 221, 996 n.23: 3'
         - 'w.ddf-1962 I, no. 168, 547 n.2: 3, 4, 2'
         - 'w.ddf-1962 II, no. 200, 536 n.2: 3'
+        - 'w.akten-zur-auswartigen-politik no. 271, 1195 n.10: 3'
     tags: [name:de-gaulle-charles, name:macmillan-harold, name:de-zulueta-philip-f, name:etienne-burin-des-roziers, a:polity:uk, a:place:brussels]
     aliases: [cal.1962-06-02.european-community]
     time_range:
@@ -1277,8 +1277,8 @@ entries:
       rows:
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 556–57: 1, 2'
         - 'w.yang-shangkun-riji II, 179: 1'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1708: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 199: 1'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1708: 1'
     tags: [polity:prc, polity:drv, name:liu-shaoqi, name:ho-chi-minh, vis:only:prc+drv, a:polity:prc]
     time_zone: Asia/Shanghai
   - id: cal.1962-06-03.china
@@ -2148,7 +2148,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 206 n.84a: 1, 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 206 n.84b: 1, 2'
         - 'w.yang-jisheng-mubei I, 429: 1'
-        - 'w.dikotter-maos-great-famine 240 n.55: ?'
+        - 'w.dikotter-maos-great-famine 240 n.55: 1'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc, a:place:canton, a:place:hong-kong, name:zeng-sheng]
   - id: cal.1962-06-05.china-leadership
     when: June 5
@@ -2502,15 +2502,18 @@ entries:
     date: '1962-06-05'
     thread: elections-1962
     also: [congress, republican-party]
-    c: 'Some old supporters give: Jack Drown, Abplanalp, Rebozo, Charlie Daniel of South Carolina and Leonard Firestone, but the primary is run on a tight budget. Two right-wingers, Howard Jarvis and Lloyd Wright, challenge Senator Kuchel for the Republican nomination, drawing the right wing''s interest from the governor''s race;{1} Murray Chotiner manages Wright''s campaign and Ronald Reagan speaks for Wright.{2} Wright, a divorce lawyer, Reagan his campaign''s chairman after declining to run himself, advocates an offensive nuclear strike on the Soviet Union; Jarvis, loud and angry, puts himself "to the right of Barry Goldwater."{3}'
+    c: 'Some old supporters give: Jack Drown, Abplanalp, Rebozo, Charlie Daniel of South Carolina and Leonard Firestone, but the primary is run on a tight budget.{4} Two right-wingers, Howard Jarvis and Lloyd Wright, challenge Senator Kuchel for the Republican nomination, drawing the right wing''s interest from the governor''s race;{5} Murray Chotiner manages Wright''s campaign and Ronald Reagan speaks for Wright.{2} Wright, a divorce lawyer, Reagan his campaign''s chairman after declining to run himself, advocates an offensive nuclear strike on the Soviet Union; Jarvis, loud and angry, puts himself "to the right of Barry Goldwater."{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
     n: '[[w.ambrose-nixon-1987]], 656; [[w.perlstein-before-the-storm]], 166. Names: Drown, Abplanalp, Rebozo, Daniel, Firestone, Jarvis, Wright, Kuchel, Chotiner, Reagan, Goldwater. Check: the days.'
     src:
       c: 5d0ea26f
       rows:
-        - 'w.ambrose-nixon-1987 656: 1, 2'
+        - 'w.ambrose-nixon-1987 656: 4, 5, 2'
         - 'via w.ambrose-nixon-1987 657 n.24: 2'
         - 'w.perlstein-before-the-storm 166: 3'
-        - 'via x.1961-07-24.nixon-to-jarvis: B'
+        - 'via x.1961-07-24.nixon-to-jarvis: 5'
     tags: [name:jack-drown, name:abplanalp-robert, name:rebozo-charles-g, name:charles-e-daniel, name:firestone-leonard-k, name:howard-jarvis, name:lloyd-wright, name:kuchel-thomas-h, name:chotiner-murray-m, name:reagan-ronald, state:ca, ok:fields-place, name:goldwater-barry-m, a:place:south-carolina, a:polity:ussr]
   - id: cal.1962.elections-1962-5
     when: By June 5
@@ -2731,7 +2734,12 @@ entries:
     date: '1962-06-06'
     place: longsheng
     thread: china-leadership
-    c: 'Tao Zhu and Wang Renzhong inspect Longsheng xian, Guangxi, for two days;{1} they condemn independent operation in principle, sort the team systems into five types, and lay down four criteria for collective agriculture: collective ownership of the principal means of production, unified production plans, collective labor, unified distribution of income.{2} The record counts the county''s teams: 60 to 70 percent basically collective, 20 to 30 basically individual and about 10 percent wholly so, not the 60 to 70 percent first thought to have gone it alone. The forum met the evening of the 7th, after visits to two teams of Duping brigade, Rixin commune; a few percent of households farming alone for a time "is not to be feared."{3}'
+    c: 'Tao Zhu and Wang Renzhong inspect Longsheng xian, Guangxi, for two days;{1} they condemn independent operation in principle, sort the team systems into five types, and lay down four criteria for collective agriculture: collective ownership of the principal means of production, unified production plans, collective labor, unified distribution of income.{2} The record counts the county''s teams: 60 to 70 percent basically collective, 20 to 30 basically individual and about 10 percent wholly so, not the 60 to 70 percent first thought to have gone it alone.{6} The forum met the evening of the 7th, after visits to two teams of Duping brigade, Rixin commune;{7} a few percent of households farming alone for a time "is not to be feared."{5}'
+    cut_from:
+      '4': '3'
+      '5': '3'
+      '6': '4'
+      '7': '4'
     n: '[[w.macfarquhar-origins-of-the-cultural]], III, 222–23; [[w.jianguo-yilai-mao-zedong]], XVI, 316–18 (note 2 to Mao''s note of July 22, 1962, from the record of the forum on consolidating the production teams'' collective economy held by Tao Zhu 陶铸 and Wang Renzhong 王任重 at Longsheng 龙胜, Guangxi 广西, June 6–7: of the county''s teams about 60 to 70 percent basically collective, 20 to 30 percent basically individual, about 10 percent wholly so, not the 60 to 70 percent once thought to have gone it alone; five forms of management; four tests of a collective economy; voluntariness and example, no forcible "correction" of individual households); [[w.yang-jisheng-mubei]], II, 830 (June 6–7, 1962: Tao Zhu and Wang Renzhong, secretaries of the Central-South Bureau, hear reports at Longsheng county, Guilin prefecture, and hold a symposium; their record finds most cadres and masses for the socialist road, and the estimate of 60 or even 70 percent of teams gone it alone too high, the lines being unclear); [[w.nongye-jitihua-zhongyao-wenjian]], 590–95 (the record of the forum, held the evening of June 7 after visits of June 6–7 (590), with its figures (591), five forms (591–92), four tests (593) and its policy (593–95)); [[w.nongye-jitihua-zhongyao-wenjian]], 590–91, 594; [[w.qian-xiangli-lishi-de-bianju]], 207 (Tao Zhu and Wang Renzhong hold forums on baochan daohu at Longsheng and keep a record; no day). Made public: abroad, [[w.macfarquhar-origins-of-the-cultural]], III, 222–23 (1997); in Hong Kong, [[w.yang-jisheng-mubei]], II, 830 (2008); on the mainland, [[w.jianguo-yilai-mao-zedong]], XVI, 316–18 (2023). Printed for internal circulation: [[w.nongye-jitihua-zhongyao-wenjian]], xia, 591–92, 593 (1981; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 222 n.67, 223 n.68). Check: the Wengao (XVI, 316 n.2) dates the forum June 6–7; the entry may take those days by edit. To check: Record of the forum on consolidating the production teams'' collective economy held by Tao Zhu and Wang Renzhong at Longsheng, Guangxi, June 6–7, 1962 (cited by [[w.jianguo-yilai-mao-zedong]], XVI, 316 n.2a). Names: Tao Zhu, Wang Renzhong. Check: the days.'
     src:
       c: b5b5240e
@@ -2743,9 +2751,9 @@ entries:
         - 'via w.jianguo-yilai-mao-zedong XVI, 316 n.2a: 1, 2'
         - 'w.yang-jisheng-mubei II, 830: 1'
         - 'via w.yang-jisheng-mubei II, 830 n.t1: 1'
-        - 'w.nongye-jitihua-zhongyao-wenjian 590–95: ?'
-        - 'w.nongye-jitihua-zhongyao-wenjian 590–91, 594: 3'
-        - 'w.qian-xiangli-lishi-de-bianju 207: ?'
+        - 'w.nongye-jitihua-zhongyao-wenjian 590–91, 594: 6, 7, 5'
+        - 'w.nongye-jitihua-zhongyao-wenjian 590–95: 1, 2, 6, 7'
+        - 'w.qian-xiangli-lishi-de-bianju 207: 1, 7'
     tags: [polity:prc, name:tao-zhu, vis:only:prc, name:wang-renzhong, a:place:longsheng, a:place:guangxi]
   - id: cal.1962-06-06.china-leadership-5
     when: June 6
@@ -3299,7 +3307,7 @@ entries:
         - 'via w.perlstein-before-the-storm 168 n.1: 1, 4'
         - 'via w.johns-vietnams-second-front 27 n.64: 3'
         - 'w.white-suite-3505 63–64: 1'
-        - 'w.wolff-minutes-of-the-senate 922–24: ?'
+        - 'w.wolff-minutes-of-the-senate 922–24: 1'
     tags: [name:laird-melvin-r, name:hickenlooper-bourke-b, a:polity:la]
     short: the Joint Committee on Republican Principles' declaration
     time_range:
@@ -5039,9 +5047,9 @@ entries:
         - 'w.zedong-mao-zedong-nianpu V, June 10, 1962: 1, 2'
         - 'w.jian-zhou-enlai 473: ?'
         - 'w.chang-friends-and-enemies 226: ?'
-        - 'w.chen-yun-nianpu-xiuding III, 134: ?'
         - 'w.teiwes-tragedy-of-lin-biao 196: 1'
         - 'w.qian-xiangli-lishi-de-bianju 516: 1'
+        - 'w.chen-yun-nianpu-xiuding III, 134: 1, 2'
     tags: [polity:prc, polity:roc, vis:only:prc, a:place:fujian, a:place:guangdong, a:place:zhejiang]
   - id: cal.1962-06-10.china-leadership-2
     when: June 10
@@ -5189,20 +5197,23 @@ entries:
     time: 1962-06-11T15:30Z
     place: new-haven
     thread: economy
-    c: Yale commencement. The myths of the budget, the debt, and business confidence.{1} The problems of the decade, "so complicated and so technical that only a handful of people really understand them," leave the average man "a bunch of outdated if not meaningless slogans."{2}
+    c: Yale commencement.{3} The myths of the budget, the debt, and business confidence.{4} The problems of the decade, "so complicated and so technical that only a handful of people really understand them," leave the average man "a bunch of outdated if not meaningless slogans."{2}
+    cut_from:
+      '3': '1'
+      '4': '1'
     n: 'Commencement Address at Yale University, [1962 Pub. Papers 470](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=530) (June 11, 1962). [[w.sorensen-kennedy]], 468; [[w.sundquist-politics-and-policy]], 43; [[w.cq-weekly-report]], Nov. 1, 1963, 1885 (the speech). [[w.zelizer-taxing-america]], 193 (the speech; the balanced budget''s myth); [[w.akten-zur-auswartigen-politik]], no. 279, 1248 n.11 (the speech). [[w.schlesinger-thousand-days-1965]], 644–46; [[w.beschloss-crisis-years]], 402. [[w.reeves-president-kennedy]], 320–22. See [[cal.1961-01-05.economy]]. Check: the hour, the Papers'' 11:30 a.m., read at Eastern daylight time; New Haven''s clock in June 1962 not settled.'
     src:
       c: 0e54a269
       rows:
-        - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=530: 1'
-        - 'w.schlesinger-thousand-days-1965 645–46: 1'
-        - 'w.zelizer-taxing-america 193: 1'
-        - 'w.reeves-president-kennedy 320–22: 1'
-        - 'w.sorensen-kennedy 468: 1'
-        - 'w.sundquist-politics-and-policy 43: 1'
-        - 'w.cq-weekly-report Nov. 1, 1963, 1885: ?'
-        - 'w.akten-zur-auswartigen-politik no. 279, 1248 n.11: ?'
-        - 'w.beschloss-crisis-years 402: 1, 2'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=530: 3, 4'
+        - 'w.schlesinger-thousand-days-1965 645–46: 3, 4'
+        - 'w.zelizer-taxing-america 193: 3, 4'
+        - 'w.reeves-president-kennedy 320–22: 3, 4'
+        - 'w.sorensen-kennedy 468: 3, 4'
+        - 'w.sundquist-politics-and-policy 43: 3, 4'
+        - 'w.beschloss-crisis-years 402: 3, 4, 2'
+        - 'w.cq-weekly-report Nov. 1, 1963, 1885: 3'
+        - 'w.akten-zur-auswartigen-politik no. 279, 1248 n.11: 3'
     tags: [name:kennedy-john-f]
   - id: cal.1962-06-11.students
     when: June 11–15
@@ -5271,17 +5282,25 @@ entries:
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 255: 1, 3, 4'
         - 'w.poole-joint-chiefs-of-staff 137: 1'
         - 'w.lich-su-khang-chien-chong-my III, 133: 1'
-        - 'w.guan-vietnamese-communists-relations-with 225: ?'
         - 'w.ddf-1962 I, no. 186, 606 n.1: 1'
-        - 'w.ddf-1962 I, no. 193, 663 n.2: ?'
-        - 'w.akten-zur-auswartigen-politik no. 275, 1225 n.17: ?'
         - 'w.freedman-kennedys-wars 350: 1, 3'
+        - 'w.guan-vietnamese-communists-relations-with 225: 1'
+        - 'w.ddf-1962 I, no. 193, 663 n.2: 1'
+        - 'w.akten-zur-auswartigen-politik no. 275, 1225 n.17: 1'
     tags: [name:phoumi-nosavan, name:sarit-thanarat, name:souvanna-phouma, name:souphanouvong, a:polity:pathet-lao]
     variants:
       - unit: '1'
         witness: w.lich-su-khang-chien-chong-my
         reads: the three Lao parties agree June 12 to sign and form the coalition government
         at: III, 133
+      - unit: '1'
+        witness: w.guan-vietnamese-communists-relations-with
+        reads: June 12
+        at: '225'
+      - unit: '1'
+        witness: w.ddf-1962
+        reads: June 12
+        at: I, no. 193, 663 n.2
   - id: cal.1962-06-11.china-leadership
     when: June 11
     date: '1962-06-11'
@@ -5296,10 +5315,10 @@ entries:
       c: '85078168'
       rows:
         - 'w.zedong-mao-zedong-nianpu V, June 11, 1962: 2, 3'
-        - 'w.macfarquhar-origins-of-the-cultural III, 272 n.65: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 272 n.65b: 3'
         - 'via w.jianguo-yilai-mao-zedong XVI, 299 n.2: 3'
         - 'w.jianguo-yilai-mao-zedong XVI, 298–300: 3, date'
+        - 'w.macfarquhar-origins-of-the-cultural III, 272 n.65: 3'
     tags: [polity:prc, polity:roc, name:mao-zedong, vis:only:prc, a:place:changsha, a:polity:roc]
     time_range:
       - 1962-06-11T11:00Z
@@ -7410,20 +7429,24 @@ entries:
     also: [testing-npt, defense-missiles]
     follows:
       - cal.1962-06-13.europe-and-the-alliance
-    c: 'Paris, restricted session of the North Atlantic Council. Stikker announces that from June 21 he will ask the Council to study a multilateral MRBM force in three steps: number and kind of missiles, cost, political questions.{2} The political step takes in the consequences of a positive decision in principle.{4} Finletter approves and states American policy: the force is not necessary, but the United States will cooperate if the Council finds it useful, with 200 to 250 sea-based missiles, SACEUR''s ideas to be weighed on targets, and a cost of about $2 billion borne mainly by the European members without hampering conventional efforts. Leusse reports that Norstad might not share that view and that the discussion seemed bound to fail, the Americans not favoring the force.{3} By a French staff paper, Finletter has set out the terms, should the Europeans wish to share the distant-target missions: multilateral ownership and control, naval deployment, multinational crews, the effort added to conventional ones; otherwise the targets pass to U.S. strategic forces.{5} By Walther''s report, Finletter''s grounds are that there is no urgent military need, the missiles serving only in a general atomic war, to be fought as one, and American forces can destroy 90 percent of Soviet atomic power even after a surprise, even with the tactical air forces outdated or decimated, and stop or crush any non-nuclear attack; each crew is to be of at least three nations, MC 26/4''s non-nuclear goals are not to suffer, and the $2 billion covers ships, infrastructure and some five years'' upkeep. Stikker''s third step takes in the results of accepting the force wholly, partly or not; he calls the American paper an essential contribution, but one member''s view, to be answered by the others and set against NATO''s military authorities.{6}'
+    c: 'Paris, restricted session of the North Atlantic Council. Stikker announces that from June 21 he will ask the Council to study a multilateral MRBM force in three steps: number and kind of missiles, cost, political questions.{2} The political step takes in the consequences of a positive decision in principle.{4} Finletter approves and states American policy: the force is not necessary, but the United States will cooperate if the Council finds it useful, with 200 to 250 sea-based missiles, SACEUR''s ideas to be weighed on targets, and a cost of about $2 billion borne mainly by the European members without hampering conventional efforts.{7} Leusse reports that Norstad might not share that view and that the discussion seemed bound to fail, the Americans not favoring the force.{8} By a French staff paper, Finletter has set out the terms, should the Europeans wish to share the distant-target missions: multilateral ownership and control, naval deployment, multinational crews, the effort added to conventional ones; otherwise the targets pass to U.S. strategic forces.{5} By Walther''s report, Finletter''s grounds are that there is no urgent military need, the missiles serving only in a general atomic war, to be fought as one, and American forces can destroy 90 percent of Soviet atomic power even after a surprise, even with the tactical air forces outdated or decimated, and stop or crush any non-nuclear attack;{9} each crew is to be of at least three nations, MC 26/4''s non-nuclear goals are not to suffer, and the $2 billion covers ships, infrastructure and some five years'' upkeep. Stikker''s third step takes in the results of accepting the force wholly, partly or not; he calls the American paper an essential contribution, but one member''s view, to be answered by the others and set against NATO''s military authorities.{10}'
     cut_from:
       '2': '1'
       '3': '1'
+      '7': '3'
+      '8': '3'
+      '9': '6'
+      '10': '6'
     n: '[[w.ddf-1962]], I, no. 182, 593 n.2; no. 187, 647 n.5. [[w.ddf-1962]], I, no. 194, 664 n.3. [[w.akten-zur-auswartigen-politik]], no. 307, 1364 n.5 and 1367 (Finletter''s statement). [[w.ddf-1962]], II, no. 1, 1–2 and 2 n.1. [[w.akten-zur-auswartigen-politik]], no. 248, 1114–15 and n.2. [[w.akten-zur-auswartigen-politik]], no. 375, 1625 and n.6 (the wording as Walther quotes it on Oct. 5). [[w.akten-zur-auswartigen-politik]], no. 468, 2009 and n.7 (Finletter: no pressing military need for medium-range missiles in Europe). [[w.akten-zur-auswartigen-politik]], no. 326, 1433 n.15. Made public: [[w.ddf-1962]] (1998). To check: FRUS 1961–63, XIII, 407–11, which prints the instructions Finletter read (cited by [[w.akten-zur-auswartigen-politik]], 1115 n.2). See [[cal.1962-07-05.europe-and-the-alliance-5]]. Names: Stikker, Finletter, Leusse, Norstad, Sahm, Walther.'
     src:
       c: e04046a8
       rows:
-        - 'w.ddf-1962 I, no. 182, 593 n.2: 2, 3'
+        - 'w.ddf-1962 I, no. 182, 593 n.2: 2, 7, 8'
         - 'w.ddf-1962 I, no. 194, 664 n.3: 4'
         - 'w.ddf-1962 II, no. 1, 1–2 and 2 n.1: 5'
-        - 'w.akten-zur-auswartigen-politik no. 248, 1114–15 and n.2: 6'
-        - 'w.akten-zur-auswartigen-politik no. 468, 2009 and n.7: ?'
-        - 'w.akten-zur-auswartigen-politik no. 326, 1433 n.15: 2, 4, 3, 5, 6'
+        - 'w.akten-zur-auswartigen-politik no. 248, 1114–15 and n.2: 9, 10'
+        - 'w.akten-zur-auswartigen-politik no. 326, 1433 n.15: 2, 4, 7, 8, 5, 9, 10'
+        - 'w.akten-zur-auswartigen-politik no. 468, 2009 and n.7: 7, 9'
     tags: [name:stikker-dirk-u, name:finletter-thomas-k, name:leusse-pierre-de, name:norstad-lauris, polity:us, name:gebhard-von-walther, name:ulrich-sahm, a:place:paris, a:polity:us, a:polity:ussr]
     aliases: [cal.1962-06-15.europe-and-the-alliance-4, cal.1962-06-15.europe-and-the-alliance-5, cal.1962-06-15.europe-and-the-alliance-19, cal.1962-06-15.europe-and-the-alliance-6, cal.1962-06-15.europe-and-the-alliance-21, cal.1962-06-15.europe-and-the-alliance-22]
   - id: cal.1962-06-15.europe-and-the-alliance-2
@@ -7783,7 +7806,10 @@ entries:
     when: June 16
     date: '1962-06-16'
     thread: china-leadership
-    c: 'Peng Dehuai sends Mao and his colleagues an 80,000-word statement rejecting the charges that he joined anti-party groups, took part in the Gao Gang–Rao Shushi plot or erred in dealings with foreigners, and calls for a full investigation;{1} he proposes that the interpreters'' records of his 1959 trip be examined.{2} The statement answers Liu Shaoqi''s report and speech at the January conference. Its five parts: Lushan, his talks with Zhou Xiaozhou and Zhang Wentian and why he wrote to Mao on July 14, 1959; Gao Gang; his ten contacts with foreigners, above all the tour of eight East European countries before Lushan; his record, merits and errors; the "bourgeois military line" charged in October 1960. He denies any subversion with foreigners and any clique to usurp the Party.{3}'
+    c: 'Peng Dehuai sends Mao and his colleagues an 80,000-word statement rejecting the charges that he joined anti-party groups, took part in the Gao Gang–Rao Shushi plot or erred in dealings with foreigners, and calls for a full investigation;{1} he proposes that the interpreters'' records of his 1959 trip be examined.{2} The statement answers Liu Shaoqi''s report and speech at the January conference. Its five parts: Lushan, his talks with Zhou Xiaozhou and Zhang Wentian and why he wrote to Mao on July 14, 1959; Gao Gang; his ten contacts with foreigners, above all the tour of eight East European countries before Lushan; his record, merits and errors; the "bourgeois military line" charged in October 1960.{4} He denies any subversion with foreigners and any clique to usurp the Party.{5}'
+    cut_from:
+      '4': '3'
+      '5': '3'
     n: '[[w.macfarquhar-origins-of-the-cultural]], III, 180; [[w.macfarquhar-origins-of-the-cultural]], III, 281 (Peng''s immensely long apologia reaches the Central Committee on June 16; Mao dismisses it out of hand as an unjustified attempt to reverse the Lushan verdict; nobody gainsays him); [[w.yang-shangkun-riji]], II, 185 (June 18, 1962; Peng hands his statement to Yang Shangkun, June 18); [[w.yang-jisheng-mubei]], II, 1126 (Peng Dehuai sends the Center and Mao an appeal of about 80,000 characters on June 16); [[w.yang-jisheng-tiandi-fanfu]], I, 77 (the "80,000-character letter": he never formed an anti-Party clique nor had "illicit relations with a foreign country"); [[w.dikotter-cultural-revolution]], 18 n.12 (Peng''s appeal for rehabilitation; Mao, instead, escalates the charges at the plenum: collusion with reactionary forces the world over); [[w.peng-dehuai-nianpu]], 772–75 (June 16, 1962: Peng Dehuai 彭德怀 finishes the letter to "the Chairman and the Center" 主席并中央, the "eighty-thousand-character letter" 八万言书, written because of Liu Shaoqi''s 刘少奇 report and speech at the January conference, to ask the Center to clear up his case by the facts, not to attack the leaders or plot against the Party; its five parts: Lushan 庐山, his talks there with Zhou Xiaozhou 周小舟 and Zhang Wentian 张闻天 and why he wrote to Mao on July 14, 1959, and the "military club" 军事俱乐部, which he would not invent; Gao Gang 高岗 and the "Gao–Rao alliance"; his ten contacts with foreigners, above all the tour of eight East European countries before Lushan; his history, merits and errors, and "great-power chauvinism" in Korea; the "bourgeois military line" charged at the Military Commission''s enlarged meeting of October 1960, answered under army-building, the command system, strategy and the militia); [[w.peng-dehuai-nianpu]], 772–75; [[w.lin-yunhui-wutuobang-yundong]], 508 and 508 n.94 (Peng''s letter of June 16, 1962 to Mao and the Center, from which the book quotes his grief at the charge of illicit dealings with foreigners); [[w.qian-xiangli-lishi-de-bianju]], 270 (the 80,000 words); [[w.qian-xiangli-lishi-de-bianju]], 223–25; [[w.qian-xiangli-lishi-de-bianju]], 270 (the letter of 80,000 characters, passed by Yang Shangkun to Deng Xiaoping); [[w.danhui-1959-1973]], 62 n.89. Made public: [[w.jin-1949-1989-niande-zhongguo]], 497–98 (1989; copyright page seen: no 内部 mark; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 180 nn.203–4 for the statement and its five parts); [[w.al-zhongguo-gongchan-dang-zhizheng]], 221 (1989; marking not seen; n.112). Check: the day handed over: Peng Dehuai''s chronology has him take it to Yang Shangkun at Zhongnanhai the same day (775); Yang''s diary has Peng bring it, "over sixty thousand characters," the evening of June 18 ([[w.yang-shangkun-riji]], II, 184–85). To check: [[w.dehuai-peng-dehuai-zishu-memoirs]], chs. 14–15 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 180 n.204); [[w.jin-1949-1989-niande-zhongguo]], 498 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 180 n.203); Peng Dehuai, letter to the Central Committee, received June 16, 1962, in [[w.al-zhongguo-gongchan-dang-zhizheng]], 221 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 281 n.112). Names: Peng Dehuai, Mao Zedong, Liu Shaoqi, Zhou Xiaozhou, Zhang Wentian, Gao Gang, Rao Shushi. Check: whether [[w.dehuai-peng-dehuai-zishu-memoirs]] (Renmin chubanshe, 1981, by MacFarquhar''s bibliography, III, 681; the card has no year), whose chs. 14–15 n.204 says are based on the 1962 statement, prints it as such; if so, Made public: that work (1981; marking not seen).'
     src:
       c: ff3e2954
@@ -7792,15 +7818,15 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 180 n.203: 1, 2'
         - 'w.macfarquhar-origins-of-the-cultural III, 281: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 281 n.112: 1'
-        - 'w.yang-shangkun-riji II, 185: ?'
         - 'w.yang-jisheng-mubei II, 1126: 1'
-        - 'w.yang-jisheng-tiandi-fanfu I, 77: ?'
-        - 'w.dikotter-cultural-revolution 18 n.12: ?'
-        - 'w.peng-dehuai-nianpu 772–75: 3'
-        - 'w.lin-yunhui-wutuobang-yundong 508 and 508 n.94: ?'
+        - 'w.peng-dehuai-nianpu 772–75: 4, 5'
         - 'w.qian-xiangli-lishi-de-bianju 270: 1'
-        - 'w.qian-xiangli-lishi-de-bianju 223–25: 1, 2, 3'
-        - 'w.danhui-1959-1973 62 n.89: 1, 2, 3'
+        - 'w.qian-xiangli-lishi-de-bianju 223–25: 1, 2, 4, 5'
+        - 'w.danhui-1959-1973 62 n.89: 1, 2, 4, 5'
+        - 'w.yang-shangkun-riji II, 185: 1'
+        - 'w.yang-jisheng-tiandi-fanfu I, 77: 1, 5'
+        - 'w.dikotter-cultural-revolution 18 n.12: 1'
+        - 'w.lin-yunhui-wutuobang-yundong 508 and 508 n.94: 1'
     tags: [polity:prc, name:peng-dehuai, name:mao-zedong, vis:only:prc, name:liu-shaoqi, name:zhou-xiaozhou, name:zhang-wentian, name:gao-gang, a:place:lushan, name:rao-shushi]
     variants:
       - unit: '1'
@@ -8400,7 +8426,7 @@ entries:
       c: 987a9488
       rows:
         - 'w.yang-shangkun-riji II, 185: 1, 2'
-        - 'w.peng-dehuai-nianpu 775: ?'
+        - 'w.peng-dehuai-nianpu 775: 1, 2'
     tags: [polity:prc, name:peng-dehuai, vis:only:prc, name:yang-shangkun]
     time_zone: Asia/Shanghai
     variants:
@@ -9113,12 +9139,17 @@ entries:
       c: f59d07ea
       rows:
         - 'w.gaulle-lettres-notes-et-carnets-1986 418: 1'
-        - 'w.ddf-1962 I, no. 177, 581 n.3: ?'
         - 'w.ddf-1962 I, no. 186, 605 n.1 and 612–17: 1'
         - 'w.ddf-1962 II, no. 14, 60 n.4: 2'
         - 'w.akten-zur-auswartigen-politik no. 264, 1164 n.7: 3'
+        - 'w.ddf-1962 I, no. 177, 581 n.3: 2'
     tags: [name:de-gaulle-charles, name:rusk-dean, name:couve-de-murville-maurice, name:gavin-james-m, name:kohler-foy-d, name:constantin-andronikof, name:pompidou-georges-j-r, a:place:berlin, a:place:paris, a:polity:it, a:polity:uk, a:polity:pt]
     time_zone: Europe/Paris
+    variants:
+      - unit: '2'
+        witness: w.ddf-1962
+        reads: visit June 19-28
+        at: I, no. 177, 581 n.3
   - id: cal.1962-06-19.china-leadership-8
     when: June 19
     date: '1962-06-19'
@@ -10611,8 +10642,8 @@ entries:
     src:
       c: 2882112c
       rows:
-        - 'w.prezidium-tsk-kpss-1954 I, 568–69: ?'
         - 'w.prezidium-tsk-kpss-1954 I, 1103 n.1: 2'
+        - 'w.prezidium-tsk-kpss-1954 I, 568–69: 1, 2'
     tags: [name:brezhnev-leonid, name:mikoyan-anastas, name:suslov-mikhail-a, name:kosygin-aleksei, polity:ussr]
   - id: cal.1962-06-21.china-leadership
     when: June 21
@@ -11286,13 +11317,13 @@ entries:
       rows:
         - 'w.akten-zur-auswartigen-politik no. 232, 1044 n.28: 4, 5'
         - 'w.akten-zur-auswartigen-politik no. 277, 1239 n.35: 2'
-        - 'w.akten-zur-auswartigen-politik no. 279, 1246 n.6: ?'
         - 'w.ddf-1962 II, no. 4, 30 n.3: 3'
         - 'w.akten-zur-auswartigen-politik no. 244, 1101 n.16: 5'
         - 'w.akten-zur-auswartigen-politik no. 264, 1164–65 and n.1: 6'
         - 'w.akten-zur-auswartigen-politik no. 261, 1152 n.2: 2'
         - 'w.akten-zur-auswartigen-politik no. 257, 1138 n.4: 4, 5, 2, 3, 6'
         - 'w.akten-zur-auswartigen-politik no. 326, 1432 n.11: 4, 5, 2, 3, 6'
+        - 'w.akten-zur-auswartigen-politik no. 279, 1246 n.6: 5'
     tags: [name:rusk-dean, name:adenauer-konrad, name:schroder-gerhard, name:krapf-franz, name:carstens-karl, name:dobrynin-anatoly, ok:fields-time, ok:fields-place, a:place:bonn, a:polity:de, a:place:west-berlin, a:place:berlin, a:polity:uk]
     aliases: [cal.1962-06-21.west-germany, cal.1962-06-22.west-germany-4, cal.1962-06-21.west-germany-2]
   - id: cal.1962-06-22.india-and-china-kashmir
@@ -11909,24 +11940,26 @@ entries:
     place: warsaw
     thread: china
     also: [taiwan]
-    c: Warsaw. At Chinese request, at twenty-four hours' notice, the Sino-American ambassadorial talks meet. Over tea at his residence, Wang Bingnan warns John Moors Cabot, the American ambassador, against supporting a Kuomintang invasion.{3} Cabot assures him that Washington will not support any attempt by the Taiwan regime to attack the mainland.{4} By Qian, Wang stresses that China holds the United States to be acting behind Chiang and wholly responsible for his adventure; Cabot lets it be known that the United States would join China to stop Chiang.{2}
+    c: Warsaw. At Chinese request, at twenty-four hours' notice, the Sino-American ambassadorial talks meet.{5} Over tea at his residence, Wang Bingnan warns John Moors Cabot, the American ambassador, against supporting a Kuomintang invasion.{6} Cabot assures him that Washington will not support any attempt by the Taiwan regime to attack the mainland.{4} By Qian, Wang stresses that China holds the United States to be acting behind Chiang and wholly responsible for his adventure; Cabot lets it be known that the United States would join China to stop Chiang.{2}
     cut_from:
       '3': '1'
       '4': '1'
+      '5': '3'
+      '6': '3'
     n: 'Special National Intelligence Estimate 13-5/1-62 (July 5, 1962) (paragraph 2), [FRUS 1961–63, XXII, doc. 141](https://history.state.gov/historicaldocuments/frus1961-63v22/d141). [[w.macfarquhar-origins-of-the-cultural]], III, 272; [[w.jian-zhou-enlai]], 474–75 (June 23, tea at Wang''s: on Zhou''s instructions, America "playing with fire"; Cabot: no permission for an attack on the mainland, contact to be kept; Wang: invading Taiwan "nonexistent"; Wang''s report to Peking after); [[w.chang-friends-and-enemies]], 226 (the American position told the Chinese Communists); [[w.qian-xiangli-lishi-de-bianju]], 334; [[w.qian-xiangli-lishi-de-bianju]], 441–42 n.18 (through the Warsaw talks the United States tells China it will not back an attack by Chiang on the mainland; if Chiang moves, the two countries together to stop him; Wang Bingnan, *Zhong Mei huitan jiunian huigu*, 89–90; [[w.wang-bingnan-zhongmei-huitan-jiunian-huigu]]). Made public: 1975. To check: [[w.bingnan-nine-years-of-sino]], 48–50 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 272 n.68a); [[w.whiting-chinese-calculus-of-deterrence]], 68 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 272 n.68b); Clough to Rusk, June 21, 1962, no. 799.00/6-2162, in USSD 1960–63 Internal, reel 6 (cited by [[w.jian-zhou-enlai]], 474 n.44a); Clough to Rusk, June 22, 1962, no. 792.00/6-2262 (cited by [[w.jian-zhou-enlai]], 474 n.44b); Wang to Foreign Ministry, June 23, 1962 (cited by [[w.jian-zhou-enlai]], 475 n.45a); [[w.wang-bingnan-zhongmei-huitan-jiunian-huigu]], 86–90 (cited by [[w.jian-zhou-enlai]], 475 n.45b); [[w.foreign-relations-of-the]], XXII, 273–75 (Cabot to the Department of State, June 23, 1962) (cited by [[w.jian-zhou-enlai]], 475 n.45c). See [[cal.1962-06.china-leadership-8]]. Names: John M. Cabot, Wang Bingnan.'
     src:
       c: a6042581
       rows:
-        - 'w.macfarquhar-origins-of-the-cultural III, 272: 3, 4'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 272 n.68a: 3, 4'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 272 n.68b: 3, 4'
-        - 'w.jian-zhou-enlai 474–75: ?'
+        - 'w.macfarquhar-origins-of-the-cultural III, 272: 5, 6, 4'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 272 n.68a: 5, 6, 4'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 272 n.68b: 5, 6, 4'
         - 'via x.1962-06-21.clough-to-rusk: ?'
         - 'via x.1962-06-22.clough-to-rusk: ?'
         - 'via x.1962-06-23.wang-bingnan-to-foreign-ministry-cabot-talk: ?'
-        - 'w.chang-friends-and-enemies 226: ?'
         - 'w.qian-xiangli-lishi-de-bianju 334: 2'
         - 'w.qian-xiangli-lishi-de-bianju 441–42 n.18: 4'
+        - 'w.jian-zhou-enlai 474–75: 6, 4'
+        - 'w.chang-friends-and-enemies 226: 4'
     tags: [polity:prc, polity:us, vis:only:prc+us, name:cabot-john-m, name:wang-bingnan, a:place:warsaw, a:place:washington, a:polity:roc, a:polity:prc, a:polity:us]
   - id: cal.1962-06-23.china-leadership-4
     when: June 23
@@ -12373,7 +12406,7 @@ entries:
         - 'w.jian-zhou-enlai 465: 1'
         - 'w.chen-yun-nianpu-xiuding III, 135: 1'
         - 'w.qian-xiangli-lishi-de-bianju 204: 2, 3'
-        - 'w.jin-chongji-chen-yun-zhuan III, 1332 and n.3: ?'
+        - 'w.jin-chongji-chen-yun-zhuan III, 1332 and n.3: 1, 2, 3'
     tags: [polity:prc, vis:only:prc, name:chen-yun, name:liu-shaoqi, name:deng-xiaoping, a:place:peking]
   - id: cal.1962-06-24.china-zhou
     when: June 24
@@ -13593,8 +13626,8 @@ entries:
         - 'w.reeves-president-kennedy 325–26: 1, 2, 3'
         - 'w.sorensen-kennedy 364: 1, 2'
         - 'w.sorensen-counselor 166: 1'
-        - 'w.chang-friends-and-enemies 226: ?'
         - 'w.sorensen-counselor 165: 5'
+        - 'w.chang-friends-and-enemies 226: 7'
     tags: [name:kennedy-edward-m, name:kennedy-john-f, name:sorensen-theodore-c, a:place:massachusetts, a:polity:roc]
     aliases: [cal.1962-06-27.china]
   - id: cal.1962-06-27.china-2
@@ -14014,7 +14047,7 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=584: 1, 2, 3'
         - 'https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg121.pdf: 1'
         - 'w.bernstein-guns-or-butter 251: 3'
-        - 'w.hr-rep-88-914 104: ?'
+        - 'w.hr-rep-88-914 104: 1'
     tags: [name:kennedy-john-f, name:fulbright-j-william, name:walter-francis-e, a:polity:us]
     short: the refugee assistance act
     time_range:
@@ -14105,9 +14138,9 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 487: 1'
         - 'w.zhou-enlai-waijiao-huodong 331: 1'
-        - 'w.chen-yi-nianpu 922: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 203: 1'
         - 'w.kang-sheng-nianpu 303: 2'
+        - 'w.chen-yi-nianpu 922: 2'
     tags: [polity:prc, polity:dprk, name:zhou-enlai, vis:only:prc+dprk, name:han-ik-su, name:pak-kum-chol, a:polity:prc, name:kang-sheng, name:peng-zhen, name:chen-yi]
     time_zone: Asia/Shanghai
   - id: cal.1962-06-28.china
@@ -14421,12 +14454,12 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v12: 1'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10-12mSupp/d206: 2'
-        - 'w.ddf-1962 I, no. 172, 564 n.3: ?'
         - 'https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=392: 3'
         - 'w.cq-weekly-report Dec. 20, 1963, 2210: 1, 2, 3'
         - 'w.hsca-final-report 27: 1, 2, 3'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d351: 4'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d355: 1'
+        - 'w.ddf-1962 I, no. 172, 564 n.3: 1'
     tags: [name:kennedy-john-f, name:lopez-mateos-adolfo, a:place:mexico-city, a:place:colorado-river]
     short: Kennedy in Mexico City
   - id: cal.1962-06-29.economy
