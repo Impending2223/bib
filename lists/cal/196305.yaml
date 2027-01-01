@@ -983,7 +983,7 @@ entries:
       c: dbe4294e
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 561–62: 1, 2, 3'
-        - 'w.peng-zhen-nianpu-1902 IV, 261: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 261: 1, 2'
     tags: [polity:prc, name:deng-xiaoping, name:peng-zhen, name:lu-dingyi, name:kang-sheng, name:tan-zhenlin, name:li-fuchun, name:bo-yibo, name:chen-boda, name:mao-zedong, vis:only:prc, name:fan-ruoyu, name:liao-luyan, name:wu-lengxi, name:yao-zhen, a:place:peking, a:place:hangzhou, a:place:nanjing]
     time_range:
       - 1963-05-01T22:00Z
@@ -3740,7 +3740,6 @@ entries:
         - 'w.mao-zedong-zhuan VI, ch. 72: 1, 3, 4, 5, 8'
         - 'via w.mao-zedong-zhuan VI, ch.72 n.8: 1, 3, 4, 5, 8'
         - 'w.jian-zhou-enlai 488: 4'
-        - 'w.peng-zhen-nianpu-1902 IV, 262–63: ?'
         - 'w.teiwes-tragedy-of-lin-biao 199: ?'
         - 'w.lengxi-shinian-lunzhan-1956-1966 562: 1, 2, 10'
         - 'w.macfarquhar-origins-of-the-cultural III, 339: 2, 11'
@@ -3754,12 +3753,17 @@ entries:
         - 'w.mao-zedong-zhuan V, ch. 71: 2'
         - 'w.luthi-sino-soviet-split 242: 1, 2'
         - 'w.danhui-1959-1973 100: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14'
+        - 'w.peng-zhen-nianpu-1902 IV, 262–63: 1, 2, 3, 4, 5, 6, 12'
     tags: [polity:prc, name:mao-zedong, name:peng-zhen, name:chen-boda, name:zhou-enlai, name:deng-xiaoping, vis:only:prc, name:hu-yaobang, name:jiang-hua, name:liu-shaoqi, name:wu-lengxi, a:place:hangzhou]
     variants:
       - unit: '2'
         witness: w.shaoqi-liu-shaoqi-nianpu-chronology
         reads: the small meeting at Hangzhou, May 2–12, with some Politburo members and the regional bureau secretaries, drew up the draft decision on current problems in rural work
         at: '578'
+      - unit: '2'
+        witness: w.peng-zhen-nianpu-1902
+        reads: May 7–12
+        at: IV, 262
   - id: cal.1963-05-07.china-leadership-2
     when: May 7
     date: '1963-05-07'
@@ -6558,15 +6562,22 @@ entries:
     place: hangzhou
     thread: china-four-cleanups
     also: [china-mao]
-    c: 'Hangzhou 杭州, evening, at his residence. The third meeting on the draft decision, Zhou Enlai 周恩来 present. Mao 毛泽东: still a draft, for the enlarged Politburo; no haste, a year or two, three if need be; a place not ready may wait; no "ants" to hunt where there are none. Zhou asks whether to write "90 and some" or "over 95 percent" of cadres; Mao: 95.{1} Mao: not finished this year, next year; not finished next year, the year after. He ends on the opera *Xiangshan ji* 香山記: sing neither heaven nor earth, only that, which is to grasp class struggle.{2}'
+    c: 'Hangzhou 杭州, evening, at his residence. The third meeting on the draft decision, Zhou Enlai 周恩来 present. Mao 毛泽东: still a draft, for the enlarged Politburo; no haste, a year or two, three if need be;{3} a place not ready may wait; no "ants" to hunt where there are none.{5} Zhou asks whether to write "90 and some" or "over 95 percent" of cadres; Mao: 95.{6} Mao: not finished this year, next year; not finished next year, the year after.{7} He ends on the opera *Xiangshan ji* 香山記: sing neither heaven nor earth, only that, which is to grasp class struggle.{8}'
+    cut_from:
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
+      '7': '2'
+      '8': '2'
     n: '[[w.mao-zedong-zhuan]], VI, ch. 72. [[w.peng-zhen-nianpu-1902]], IV, 264 (May 11, 1963, evening; at Mao''s residence; Peng Zhen, with Zhou Enlai, the regional bureaus'' first secretaries, Chen Boda, Jiang Hua, Hu Yaobang and others, on the draft decision again; Mao: the draft to the enlarged Politburo, Zhou to take it back next day; Peng Zhen may tour some southern provinces; no haste in socialist education, a year or two, three if need be); [[w.qian-xiangli-lishi-de-bianju]], 299 (Mao''s talk of the evening of May 11: no haste, go steadily, not to hurt too many, pilots without fail; Zhou''s one proposal, 95 percent; Mao agrees); [[w.qian-xiangli-lishi-de-bianju]], 299. Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 72). To check: Mao Zedong 毛泽东, talk at the Hangzhou meeting 杭州会议, May 11, 1963 (record 谈话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.16); [[w.xianzhi-mao-zedong-zhuan-1949]], the first edition (2003), for the same passage. See [[cal.1963-05-08.china-leadership-10]]. Names: Mao Zedong, Zhou Enlai.'
     src:
       c: 5621724d
       rows:
-        - 'w.mao-zedong-zhuan VI, ch. 72: 1'
-        - 'via w.mao-zedong-zhuan VI, ch.72 n.16: 1'
-        - 'w.peng-zhen-nianpu-1902 IV, 264: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 299: 2'
+        - 'w.mao-zedong-zhuan VI, ch. 72: 3, 5, 6'
+        - 'via w.mao-zedong-zhuan VI, ch.72 n.16: 3, 5, 6'
+        - 'w.qian-xiangli-lishi-de-bianju 299: 7, 8'
+        - 'w.peng-zhen-nianpu-1902 IV, 264: 3, 6, 7'
     tags: [polity:prc, name:mao-zedong, name:zhou-enlai, vis:only:prc, a:place:hangzhou]
     time_range:
       - 1963-05-11T11:00Z

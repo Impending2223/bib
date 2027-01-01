@@ -4639,17 +4639,22 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 371 n.152a: 1, 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 371 n.152b: 1, 2'
         - 'w.deng-xiaoping-nianpu-1904 III, 1855–56: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 413: ?'
         - 'w.jian-zhou-enlai 525: ?'
         - 'w.jian-zhou-enlai 526: ?'
         - 'via x.1965-04-12.deng-speech-politburo-fpa-101-4-384: ?'
         - 'via x.1965-04-12.zhou-speech-politburo-fpa-101-4-384: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 413: 1'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc, a:polity:prc]
     time_range:
       - 1965-04-12T04:00Z
       - 1965-04-12T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+    variants:
+      - unit: '1'
+        witness: w.peng-zhen-nianpu-1902
+        reads: the directive is issued on the 14th
+        at: IV, 413
   - id: cal.1965-04-12.china
     when: Apr. 12–18
     date: '1965-04-12'
@@ -6741,15 +6746,18 @@ entries:
     also: [vietnam-hanoi]
     follows:
       - cal.1965-04-18.china-leadership-13
-    c: 'A Beijing mass rally of all circles marks the tenth anniversary of the Bandung Conference;{1} Liu Shaoqi, Acting Premier Deng Xiaoping and Peng Zhen attend. Peng speaks: the U.S. aggression and war adventures in Vietnam and Indochina are a grave challenge to the Bandung spirit; the Asian and African peoples must unite and firmly support the Vietnamese people''s just struggle.{2}'
+    c: 'A Beijing mass rally of all circles marks the tenth anniversary of the Bandung Conference;{1} Liu Shaoqi, Acting Premier Deng Xiaoping and Peng Zhen attend.{3} Peng speaks: the U.S. aggression and war adventures in Vietnam and Indochina are a grave challenge to the Bandung spirit; the Asian and African peoples must unite and firmly support the Vietnamese people''s just struggle.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
     n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 22 (Apr. 18, 1965); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 618 (Apr. 18, 1965; Liu attends the rally); [[w.deng-xiaoping-nianpu-1904]], III, 1857 (Apr. 18, 1965; afternoon, 下午; Deng at the rally of the capital''s circles for the tenth anniversary of the first Afro-Asian conference); [[w.peng-zhen-nianpu-1902]], IV, 413–14 (Apr. 18, 1965; Peng Zhen speaks at the capital''s meeting of more than 10,000 for the tenth anniversary of the Asian–African Conference: Asia, Africa and Latin America, once carved up, now awakened, advanced and fighting continents; peoples over 90 percent of mankind will make revolution, colonialism and imperialism will perish; a broad world movement to drive the U.S. aggressors home). The order: after [[cal.1965-04-18.china-leadership-13]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1857, its order on the page). Made public: [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 618 (1996; marking not seen). Names: Liu Shaoqi, Deng Xiaoping, Peng Zhen.'
     src:
       c: 7dc62233
       rows:
-        - 'w.zhonghua-renmin-gongheguo-waijiao 22: 1, 2'
+        - 'w.zhonghua-renmin-gongheguo-waijiao 22: 1, 3, 4'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 618: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1857: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 413–14: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 413–14: 1, 3'
     tags: [polity:prc, polity:drv, name:liu-shaoqi, name:deng-xiaoping, name:peng-zhen, a:place:peking]
     time_range:
       - 1965-04-18T04:00Z

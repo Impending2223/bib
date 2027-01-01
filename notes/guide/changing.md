@@ -47,7 +47,7 @@ A sentence added to a line (the owner, Dec. 30, 2026; claims.py, STYLE 12; cuts.
   - src: {id: ID, rows: ['w.b 12: all']}                                       # the whole line: the `?` goes too
 ```
 
-`row:` is the source as the entry's map has it (`./bib show ID`, under `src:`), without its last part; `on:` the sentence's words. `./bib claims untied` lists the entries still so, counted against `sources/claims-ceiling.yaml`.
+`row:` is the source as the entry's map has it (`./bib show ID`, under `src:`), without its last part; `on:` the sentence's words. `./bib claims untied` lists the entries still so, counted against `sources/claims-ceiling.yaml`. `tools/claims/tie_book.py` lays one book's out on sheets for a reader and makes the answers a patch.
 
 **The reader of a source.** A source has one reader (S11): `./bib readers setup SOURCE --one` makes the one worktree, `D/SOURCE-sonnet`; `merge` and `drop` are as below. The rest is for a source with two.
 
