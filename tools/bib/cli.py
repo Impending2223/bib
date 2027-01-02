@@ -402,8 +402,8 @@ def ci_python():
     import hashlib
     import shutil
     import subprocess
-    from . import store
-    files = [os.path.join(store.ROOT, f) for f in ("requirements.txt", "requirements-dev.txt")]
+    repo = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))      # the code's, not store.ROOT: a test moves that
+    files = [os.path.join(repo, f) for f in ("requirements.txt", "requirements-dev.txt")]
     key = hashlib.sha256(b"".join(open(f, "rb").read() for f in files)).hexdigest()[:12]
     home = os.path.join(os.path.expanduser("~"), ".cache", f"bib-ci-{key}")
     py, done = os.path.join(home, "bin", "python"), os.path.join(home, "whole")
