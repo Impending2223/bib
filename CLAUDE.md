@@ -75,7 +75,7 @@ A conflict never blocks a merge; it is written into the entry:
 ```
 ./bib resolve ID --take ours|theirs|both|base [--field n]
 ./bib resolve ID --take keep          # a flagged duplicate that is really distinct
-./bib combine KEEP DROP               # it is a duplicate: fold DROP into KEEP
+./bib combine KEEP DROP               # it is a duplicate: fold DROP into KEEP (a list: --pairs FILE --take ours)
 ```
 
 `combine` unions tags, threads and citation lines, keeps DROP's id as an alias of KEEP (old links still resolve), rewrites `[[DROP]]` links, and turns any disagreement in text into a conflict on KEEP. Or edit the YAML by hand and delete the `conflict:` block.

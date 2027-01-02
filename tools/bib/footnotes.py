@@ -556,6 +556,12 @@ ol.fn li{text-indent:1.4em;margin:.1rem 0}
 ol.fn a.fk{font-family:var(--sans);font-size:.8em;font-weight:600;color:var(--accent);text-decoration:none}
 ol.fn li.fu{text-indent:0;margin-top:.25rem}
 ol.fn li:target{background:color-mix(in srgb,var(--accent) 12%,transparent)}
+details.seel,details.seel>summary{display:inline}
+details.seel>summary{cursor:pointer;text-decoration:underline dotted;text-underline-offset:.15em}
+details.seel>summary::marker{content:""}
+details.seel[open]>summary::after{content:":"}
+details.seel[open]::details-content{display:inline}
+details.seel:not([open])::details-content{display:none}
 ol.e .n{font-size:.88rem;line-height:1.42}
 </style>"""
 

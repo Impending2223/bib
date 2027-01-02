@@ -1,0 +1,31 @@
+patch: year-1960-leftovers
+by: the session, from the answers on the sheets of 1960 (tools/dates/place_sheets.py)
+ops:
+  - edit:
+      id: cal.1960.civil-rights-bill-2
+      base: 28d97e3a
+      kind: reword
+      set:
+        c: 'With the civil-rights law passed, Southerners and "ardent advocates of civil rights" call it a victory for the South; Johnson, Dirksen and the Eisenhower administration call it "a step forward"; some liberals take satisfaction that its main voting-rights provisions have been kept and that it is the first rights law passed over a filibuster. To Russell, a law mainly on voting rights, with an ineffective provision for court registration of Black voters, is an acceptable "compromise."'
+        n: '[[w.dallek-lone-star-rising]], 564. Names: Russell, Johnson, Dirksen, Eisenhower. Check: the days.'
+  - add-words:
+      id: cal.1960-09-01.civil-rights-bill
+      words: 'The six-month session has enacted only this civil-rights law.'
+      item: '[[w.dallek-lone-star-rising]], 562'
+  - add-words:
+      id: cal.1960-07-16.democratic-party-19
+      words: 'By *CQ Weekly*''s 1963 profile, Mrs. Price is married to Assistant Commerce Secretary Hickman Price Jr., with two sons, and has been Michigan''s Democratic national committeewoman since 1956.'
+      item: '[[w.cq-weekly-report]], Nov. 15, 1963, 1940–43'
+  - add-words:
+      id: cal.1962-01-10.congress
+      words: 'By *CQ Weekly*''s 1963 profile, Boggs is married, with a son and two daughters, and sits on Ways and Means and the Joint Economic Committee.'
+      item: '[[w.cq-weekly-report]], Nov. 15, 1963, 1940–43'
+  - add-words:
+      id: cal.1960-06.intelligence-2
+      words: 'Bissell has approved J. C. King''s proposal of Dec. 1959 to consider Castro''s "elimination," taking it to mean incapacitating him, murder only "if we can''t do anything else."'
+      item: '[[w.beschloss-crisis-years]], 135'
+  - to-check: {id: cal.1960-06.intelligence-2, add: 'Thomas Powers, *The Man Who Kept the Secrets*, 146 (cited by [[w.beschloss-crisis-years]], 135)'}
+  - add-words:
+      id: cal.1960-10.laos-6
+      words: 'The presidential campaign in Washington is then in full swing.'
+      item: '[[w.dommen-conflict-in-laos-1964]], 158'

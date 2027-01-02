@@ -766,6 +766,10 @@ def nav_data(page, lst):
             + (f'<p class="tnx" hidden>{links}</p>' if links else "") + "\n")
 
 
+# the title a thread is filed by, where its name is another (build.sort_title); the Threads pages take it too
+SRT = """.srt{color:var(--muted);opacity:.7}
+p.srt{font:600 1rem/1.4 var(--sans);margin:-.35em 0 .7em}"""
+
 STYLE = """<style>
 /* the thread index's years and the links across the calendar's halves (tools/bib/calsplit.py) */
 .zh1{white-space:nowrap}
@@ -774,6 +778,7 @@ a.tx.ty{text-decoration:none}
 a.tx.ty:hover{text-decoration:underline;text-decoration-color:var(--rule)}
 /* a ghost subthread's name, and a thread's old name, in the thread index: muted, not underlined (STYLE 9, 10) */
 li.thg .s,li.thg a.thgl{color:var(--muted);text-decoration:none}
+""" + SRT + """
 li.thm .s .tho{color:var(--ink)}
 /* a thread statement's See also line, set right at its foot, in the thread names' type (STYLE 11) */
 .tsa{display:block;text-align:right;font-family:var(--sans);font-weight:700;font-size:.92rem;margin-top:.2rem}

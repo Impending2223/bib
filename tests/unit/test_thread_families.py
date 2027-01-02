@@ -83,7 +83,8 @@ def test_parent_with_no_entries_of_its_own_has_a_page(cal, built):
     """Its statement, the line, its subthreads; no list of entries. Its subthread's "Part of" leads to it."""
     assert not own(cal, "elections-1960") and own(cal, "elections-1960-chicago")
     page = built["threads-elections-1960.html"]
-    assert "<h1>1960 elections</h1>" in page and '<p class="lede">' in page
+    assert '<h1>1960 elections</h1><p class="srt">[Elections of 1960]</p>' in page and '<p class="lede">' in page
+    assert ".srt{color:var(--muted)" in page and ".srt{" in built["threads.html"]
     assert "No entries of its own. Its subthreads hold 1, an entry counted once" in page
     assert not LI.findall(page) and '<ol class="e">' not in page and "<h2 " not in page[page.index("<h1>"):]
     assert SUBS.search(page).group(2) == ('<li><span class="s"><a href="threads-elections-1960-chicago.html" '

@@ -206,7 +206,7 @@ def entry_problems(series, lst, sec, e, idx=None, threads=None, text=False):
     # an at its when no longer gives (a third, a season a day off): set it again, or keep a reader's own day with
     # the tag ok:loose-at (the lead's audit, Nov. 19, 2026)
     own = loose.at_for({k: v for k, v in e.items() if k != "at"}) if lst.kind == "calendar" and e.get("at") else None
-    if own and str(e["at"]) != own and "ok:loose-at" not in (e.get("tags") or []):
+    if own and str(e["at"]) != own and "ok:loose-at" not in (e.get("tags") or []) and not loose.finer(e):
         out.append((WARN, f"when {e.get('when')!r} gives at: {own}, not {e['at']} (set it, or keep a reader's own "
                           "day with the tag ok:loose-at)", "loose-at-differs"))
     return out
@@ -829,16 +829,24 @@ THREAD_SORT_AS = {"War on poverty": "poverty", "Bobby Baker": "Baker", "Robert K
                   "John Kennedy": "Kennedy, John"}
 
 
+US_FIRST = "0 us: "      # the United States' threads, hidden "U.S.: " and all, before the world's (the owner, Jan. 1, 2027); a
+                         # digit, which store.fold keeps and every letter follows
+
+
 def thread_key(lst, slug):
     """A thread's place in th.yaml: its hidden `sort:` where it has one ("1960 elections" sorts as "Elections of
-    1960", "Special elections" as "Elections, special"); a subthread under its parent's key; else its name's."""
+    1960", "Special elections" as "Elections, special"); a nation under its region (`region:`, "Africa: Congo"); a subthread under its parent's key; else its name's."""
     e = lst.threads()[slug]
+    from .build import US_PREFIX, thread_name
+    rows = [lst.threads().get(x, {}) for x in store.as_list(e.get("see"))] or [e]     # an old name, by what it is now
+    us = US_FIRST if all(str(r.get("s") or "").startswith(US_PREFIX) for r in rows) else ""
     if e.get("sort"):
-        return e["sort"].lower()
+        return us + e["sort"].lower()
+    if e.get("region"):                      # a nation under its region: "Africa: Congo" (th.yaml's hidden `region:`)
+        return f"{e['region']}: {e['s']}".lower()
     if e.get("parent") in lst.threads():
         return thread_key(lst, e["parent"]) + ": " + (e.get("s") or "").lower()
-    from .build import thread_name
-    return thread_sort_key(thread_name(lst, slug))
+    return us + thread_sort_key(thread_name(lst, slug))
 
 
 def thread_sort_key(name):

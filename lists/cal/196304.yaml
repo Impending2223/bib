@@ -760,7 +760,7 @@ entries:
     date: '1963-04-03'
     thread: cuba
     c: 'At a meeting on Cuba, Bundy: no sabotage operations under way, the Special Group having decided such activity "not worth the effort expended on it."{1} To Kennedy he writes that the exile leaders "generally shoot at whatever is the biggest object within reach," then rush to Miami to hold a press conference.{2}'
-    n: '[S. Rep. No. 94-465, 173 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=184) n.1 (the Memorandum of Meeting on Cuba, Apr. 3). [[w.schlesinger-robert-kennedy-and-his]], 540; [[w.schoultz-that-infernal-little-cuban]], 191. Check: Thomas has Robert Kennedy suggest a raid of five hundred men on a Cuban beach at the meeting (239). See [[cal.1963-01-08.cuba]]. Names: Bundy.'
+    n: '[[w.sen-church-alleged-assassination-plots]], [173](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=184) n.1 (the Memorandum of Meeting on Cuba, Apr. 3). [[w.schlesinger-robert-kennedy-and-his]], 540; [[w.schoultz-that-infernal-little-cuban]], 191. Check: Thomas has Robert Kennedy suggest a raid of five hundred men on a Cuban beach at the meeting (239). See [[cal.1963-01-08.cuba]]. Names: Bundy.'
     src:
       c: 3bac534e
       rows:
@@ -1364,7 +1364,7 @@ entries:
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 256: 1'
         - 'w.kang-sheng-nianpu 316: 2'
-    tags: [polity:prc, name:peng-zhen, vis:only:prc, name:kang-sheng, a:place:peking, a:polity:br]
+    tags: [polity:prc, name:peng-zhen, vis:only:prc, name:kang-sheng, a:place:peking, a:polity:br, i:polity:in]
   - id: cal.1963-04-04.soviet-union
     when: Apr. 4
     date: '1963-04-04'
@@ -3039,7 +3039,7 @@ entries:
     also: [china]
     c: 'Kennedy to Chiang, by letter: hopes of liberation must not lead to ill-considered actions that would end only in disaster; the information does not show the mainland ready to rise; the United States cannot acquiesce in military action against it, but will honor its treaty commitments.'
     n: '[FRUS 1961–63, XXII, doc. 173](https://history.state.gov/historicaldocuments/frus1961-63v22/d173); [[w.freedman-kennedys-wars]], 255 (the warning). Made public: FRUS 1961–63, XXII (1996). Names: Kennedy, Chiang Kai-shek.'
-    tags: [name:kennedy-john-f, name:chiang-kai-shek, a:polity:us]
+    tags: [name:kennedy-john-f, name:chiang-kai-shek, a:polity:us, i:polity:prc]
   - id: cal.1963-04-11.cuba-2
     when: Apr. 11
     date: '1963-04-11'
@@ -3056,6 +3056,35 @@ entries:
         - 'w.leogrande-back-channel-to-cuba 70–71: 2, 3'
         - 'w.schoultz-that-infernal-little-cuban 209: 2'
     tags: [name:chase-gordon, name:bundy-mcgeorge, name:castro-fidel]
+  - id: cal.1963-05.soviet-union
+    when: Apr. 11
+    date: '1963-04-11'
+    thread: soviet-union
+    follows:
+      - cal.1963-04-10.soviet-union-leadership
+    c: 'Kozlov, once thought Khrushchev''s successor, suffers a major stroke.{2} Khrushchev to his son: "I''ve gotten old"; he means to stay on to the Twenty-third Congress. Khrushchev also doubts each possible successor and talks of retiring.{3}'
+    n: '[[w.fursenko-khrushchevs-cold-war]], 529; [[w.khrushchev-1964-stenogrammy]], 364 (the Fourth Chief Directorate''s report, read to the plenum of Nov. 16, 1964: a haemorrhage in the brain, Apr. 11, 1963); [[w.macfarquhar-origins-of-the-cultural]], III, 357 (Kozlov put out of politics on Apr. 11 by a severe stroke or heart attack, a day after calling a Presidium meeting in Khrushchev''s absence; Conquest and Beschloss find no proof of foul play); [FRUS 1961–63, V, doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v05/d326) (para. 12, Kozlov''s illness). [[w.beschloss-crisis-years]], 585; [[w.luthi-sino-soviet-split]], 256 (a debilitating stroke on Apr. 11 removes Kozlov, who after the Caribbean humiliation had begun to stake out his own pro-Chinese, anti-American positions). Check: the day. Check: the medical report read to the plenum of Nov. 16, 1964 dates the stroke Apr. 11, 1963 ([[w.khrushchev-1964-stenogrammy]], 364); [[w.schattenberg-brezhnev]], 163, has a heart attack in April 1963. Check: Beschloss, 585, puts the seizure within a day of *Pravda*''s announcement of Apr. 10, called a heart attack by some and a stroke by others, and has Kozlov die 21 months later. Check: [[w.luthi-sino-soviet-split]], 256, dates Kozlov''s stroke Apr. 11. To check: Sergei Khrushchev, *Khrushchev on Khrushchev* (1990), 30–32 (cited by [[w.fursenko-khrushchevs-cold-war]], 529 n.1); [[w.conquest-russia-after-khrushchev]], 114–17 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 357 n.58a). Names: Kozlov, Khrushchev.'
+    src:
+      c: 24be8df4
+      rows:
+        - 'w.fursenko-khrushchevs-cold-war 529: 2, 3'
+        - 'via w.fursenko-khrushchevs-cold-war 529 n.1: 2, 3'
+        - 'w.khrushchev-1964-stenogrammy 364: 2'
+        - 'w.macfarquhar-origins-of-the-cultural III, 357: 2'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 357 n.58a: 2'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 357 n.58b: 2'
+        - 'w.beschloss-crisis-years 585: 2, 3'
+        - 'w.luthi-sino-soviet-split 256: 2'
+    tags: [name:kozlov-frol-r, name:khrushchev-nikita-s, ok:fields-at]
+    variants:
+      - unit: '2'
+        witness: w.schattenberg-brezhnev
+        reads: a heart attack
+        at: '163'
+      - unit: '2'
+        witness: w.fursenko-khrushchevs-cold-war
+        reads: late spring
+        at: '529'
   - id: cal.1963-04-12.alabama
     when: Apr. 12
     date: '1963-04-12'
@@ -4044,7 +4073,7 @@ entries:
     when: Apr. 15
     date: '1963-04-15'
     place: washington
-    thread: intelligence
+    thread: domestic-intelligence
     c: 'The FBI Manual is revised: proposed travel abroad by domestic "subversives" goes to the State Department and the CIA, and field offices recommend how far to investigate abroad.{1} The information goes to legal attaches as well, and offices may recommend that only stops be placed with security services abroad.{2}'
     n: '[[w.sen-church-final-report-book-ii]], 97; [[w.sen-church-final-report-book-ii]], 255 n.14; [[w.sen-church-final-report-book-iii]], 519 n.542; [[w.sen-church-final-report-book-iii]], 519 n.541-542. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: FBI Manual, Section 87, 33a, revised Apr. 15, 1963 (cited by [[w.sen-church-final-report-book-ii]], 97). Check: the place.'
     src:
@@ -5012,7 +5041,7 @@ entries:
     when: By Apr. 19
     date: '1963-04-19'
     place: montgomery
-    thread: intelligence
+    thread: antisubversion
     also: [legislatures, alabama]
     c: The bill's sponsors acknowledge in press and on the floor that the Peace Commission is to "hold a new club over race agitators."
     n: '[[w.carter-politics-of-rage-1995]], 231. To check: *Birmingham News*, Apr. 19, 1963; Allen to Lingo, Jan. 21, 1963 (cited by [[w.carter-politics-of-rage-1995]], 231 n.18).'
@@ -5415,7 +5444,7 @@ entries:
       text:
         - 'Black (2007): Nixon was probably hedging, angling to be Secretary of State in the next Republican administration if he could not head it. ([[w.black-richard-m-nixon]], 445).'
       title: Commentary
-    tags: [name:nixon-richard-m, a:place:santa-monica, name:truman-harry-s, name:khrushchev-nikita-s, name:goldwater-barry-m, name:rockefeller-nelson, name:johnson-lyndon-b, name:castro-fidel, name:kennedy-john-f, a:polity:cu]
+    tags: [name:nixon-richard-m, a:place:santa-monica, name:truman-harry-s, name:khrushchev-nikita-s, name:goldwater-barry-m, name:rockefeller-nelson, name:johnson-lyndon-b, name:castro-fidel, name:kennedy-john-f, a:polity:cu, i:polity:ussr]
     aliases: [cal.1963-04.republican-party]
   - id: cal.1963-04-20.china-leadership-12
     when: Apr. 20
@@ -6241,7 +6270,7 @@ entries:
     thread: testing
     c: Cousins, in the Oval Office, is asked whether the Black Sea place is "as nice as they say"; of the badminton Kennedy says it "Sounds as though he's in good condition." He and Khrushchev "occupy approximately the same political positions," hard-liners feeding on one another; he could not cut the inspections, the real battle being in the Senate even if the Russians agreed. Kennedy says the CIA is telling him the same thing.
     n: '[[w.beschloss-crisis-years]], 588, 588–89. See [[cal.1963-04.testing]]. Names: Cousins, Kennedy, Khrushchev.'
-    tags: [name:cousins-norman, name:kennedy-john-f, name:khrushchev-nikita-s, a:place:black-sea]
+    tags: [name:cousins-norman, name:kennedy-john-f, name:khrushchev-nikita-s, a:place:black-sea, i:polity:ussr]
   - id: cal.1963-04-22.cuba-5
     when: Apr. 22
     date: '1963-04-22'
@@ -7969,7 +7998,8 @@ entries:
     place: moscow
     thread: testing
     also: [soviet-union]
-    follows: cal.1963-04-25.press-and-broadcasting
+    follows:
+      - cal.1963-04-25.press-and-broadcasting
     c: 'Khrushchev reports what he said of Rusk and Home: talks of the ministers, then the three heads, welcomed; the German question the main one and unsettled by this message; to Kohler, who assured him the President governs, "we too had our Goldwaters, we had Purishkevich"; the Union will not adjust to Goldwater and the "madmen", nor suffer spies; he told them his offer of two or three inspections was his mistake, "more for pressure". Khrushchev told them that without disarmament others would test too, claiming the right; Gromyko: they got "a good cold shower".'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 704–06 (the stenogram). See [[cal.1963-04-24.testing]]. Made public: 2003. Names: Khrushchev, Kohler, Rusk, Home, Goldwater, Gromyko.'
     tags: [name:khrushchev-nikita-s, name:kohler-foy-d, name:rusk-dean, name:douglas-home-alec, name:goldwater-barry-m, polity:ussr, name:gromyko-andrei]
@@ -7979,7 +8009,8 @@ entries:
     place: moscow
     thread: testing
     also: [soviet-union]
-    follows: cal.1963-04-25.testing-6
+    follows:
+      - cal.1963-04-25.testing-6
     c: 'Khrushchev: answer politely but refuse, never writing "refusal": national means suffice, inspection a political demand, not a technical one; no Soviet interest in sending inspectors; welcome a meeting of ministers and of the three.{2} Two or three inspections would give nothing, "like a louse over the country".{3} For the ministers: a ban in the air and under water, leaving underground; the military need no large atmospheric charges for years, underground blasts may serve oil work and defense.{4}'
     cut_from:
       '2': '1'
@@ -7998,7 +8029,8 @@ entries:
     place: moscow
     thread: testing
     also: [soviet-union, britain]
-    follows: cal.1963-04-25.testing-4
+    follows:
+      - cal.1963-04-25.testing-4
     c: 'On the timing of a treaty, Khrushchev: agreement could be immediate, no inspection being needed; to wait for Britain''s elections and sign with Labour, or to sign now and help the Conservatives; "it would be a big trump card for Kennedy". Mikoyan: it would support Kennedy too; the concession "without harm to us". Gromyko: only the time to choose. Malinovsky agrees.'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 707 (the stenogram). See [[cal.1963-04-25.testing]]. Made public: 2003. Names: Khrushchev, Mikoyan, Gromyko, Malinovsky, Kennedy.'
     tags: [name:khrushchev-nikita-s, name:mikoyan-anastas, name:gromyko-andrei, name:malinovsky-rodion-y, name:kennedy-john-f, polity:ussr, a:polity:uk]
@@ -8007,7 +8039,8 @@ entries:
     date: '1963-04-25'
     place: moscow
     thread: soviet-union-culture
-    follows: cal.1963-04-25.testing-5
+    follows:
+      - cal.1963-04-25.testing-5
     c: 'Khrushchev, stenographed: the ideological front is unmanaged; the apparatus manages nothing, two people in the Central Committee on cinema, 106 feature films a year; radio four, television and publishing scattered; books and films outlast agitation. Furtseva: the old cinema ministry had 970 people for nine films a year, 112 now go to Romanov. Khrushchev: Ehrenburg, the "swindler", threw in the "thaw". Ilyichev supplies the radio figure.'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 707–08 (the stenogram). Made public: 2003. Names: Khrushchev, Furtseva, Ehrenburg, Romanov, Ilyichev.'
     gloss:
@@ -8020,7 +8053,8 @@ entries:
     date: '1963-04-25'
     place: moscow
     thread: soviet-union-culture
-    follows: cal.1963-04-25.soviet-union-culture-2
+    follows:
+      - cal.1963-04-25.soviet-union-culture-2
     c: 'Khrushchev on the stage: nobody asked why *The Inspector General* was put on, he takes it for Ilyinsky''s idea, a grumbling, restrained opponent who takes only "dung" for his repertoire, unlike Ots with his song; the Art Theater''s *Mary Stuart*, seen twice, is splendid for Tarasova, not "for us"; *Lyubov'' Yarovaya* and older plays would sound better; this front is not led.'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 708 (the stenogram); I, 1135 nn.15–19 (the productions and Ots''s song to Yevtushenko''s words). Made public: 2003. Names: Khrushchev, Ilyinsky, Ots, Tarasova, Yevtushenko.'
     tags: [name:khrushchev-nikita-s, name:igor-ilyinsky, name:georg-ots, name:a-k-tarasova, name:yevtushenko, polity:ussr]
@@ -8029,7 +8063,8 @@ entries:
     date: '1963-04-25'
     place: moscow
     thread: soviet-union-culture
-    follows: cal.1963-04-25.soviet-union-culture-3
+    follows:
+      - cal.1963-04-25.soviet-union-culture-3
     c: 'Khrushchev: films are chosen by the author''s influence, not for themes that would serve the party; Leonov''s *Russian Forest* a tedious book and contradictory, filmed because he is a living classic; Paustovsky''s newspaper piece against gravel digging on the Oka, he told Adzhubei, "reactionary stupidity" passing for nature protection: the people would get fewer flats. Mikoyan: unfelled, a forest rots.'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 709–10 (the stenogram); I, 1135 nn.20–21. Made public: 2003. Names: Khrushchev, Leonov, Paustovsky, Adzhubei, Mikoyan.'
     tags: [name:khrushchev-nikita-s, name:leonov, name:paustovsky, name:adzhubei-aleksei, name:mikoyan-anastas, polity:ussr]
@@ -8038,7 +8073,8 @@ entries:
     date: '1963-04-25'
     place: moscow
     thread: soviet-union-culture
-    follows: cal.1963-04-25.soviet-union-culture-4
+    follows:
+      - cal.1963-04-25.soviet-union-culture-4
     c: 'Khrushchev wants order in publishing: union-republic control, orders and encouragement, not printing all that is written; authors living off the Literary Fund; stricter admission to the Writers'' Union; support the old and bring on the young; Solzhenitsyn wrote one trashy book and one good and left his school. Ilyichev: he is seriously ill. Khrushchev: then let him be ill as a man, not as a member. He recalls Bazhan in Ukraine pressing him to receive the Georgian writer Gamsakhurdia (Mikoyan supplies the name), who got his book printed there, and that Stalin and Beria disliked the man.'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 710–12 (the stenogram); I, 1136 n.26 (the books). Made public: 2003. Names: Khrushchev, Solzhenitsyn, Ilyichev, Gamsakhurdia, Bazhan, Mikoyan, Stalin, Beria.'
     tags: [name:khrushchev-nikita-s, name:solzhenitsyn-aleksandr-i, name:ilyichev, polity:ussr, name:gamsakhurdia, name:bazhan, name:mikoyan-anastas, name:stalin-joseph, name:lavrenty-beria, a:place:ukraine]
@@ -8047,7 +8083,8 @@ entries:
     date: '1963-04-25'
     place: moscow
     thread: soviet-union-culture
-    follows: cal.1963-04-25.soviet-union-culture-5
+    follows:
+      - cal.1963-04-25.soviet-union-culture-5
     c: 'Khrushchev: an Irkutsk writer is refused a Moscow flat, ten sign petitions for him; Ryl''sky signed a letter on coexistence he had not read; a fair article by an American correspondent on the new hard line, which he would even have printed. Polyansky: ten sign petitions to settle writers in Moscow.'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 712 (the stenogram); I, 1136 n.28. Made public: 2003. Names: Khrushchev, Polyansky, Rylsky.'
     tags: [name:khrushchev-nikita-s, name:polyansky-dmitri-s, name:m-f-rylsky, polity:ussr, a:place:irkutsk, a:place:moscow]
@@ -8056,7 +8093,8 @@ entries:
     date: '1963-04-25'
     place: moscow
     thread: soviet-union-culture
-    follows: cal.1963-04-25.soviet-union-culture-6
+    follows:
+      - cal.1963-04-25.soviet-union-culture-6
     c: 'Khrushchev on Okudzhava: his father, an old Bolshevik, was a national deviationist and "crap", and Ordzhonikidze was right against him; that Stalin had him shot is another matter; the son is not to be backed. Suslov: Lenin did not support the opposition in principle. Mikoyan denies backing the son''s guitar songs, an imitation of Vertinsky; Khrushchev: "we exiled Vertinsky". A voice: Vertinsky came back; Khrushchev: he sang those songs no more.'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 712–13 (the stenogram). Made public: 2003. Names: Khrushchev, Okudzhava, Suslov, Mikoyan, Vertinsky, Stalin.'
     tags: [name:khrushchev-nikita-s, name:okudzhava, name:suslov-mikhail-a, name:mikoyan-anastas, name:vertinsky, name:stalin-joseph, polity:ussr]
@@ -8065,7 +8103,8 @@ entries:
     date: '1963-04-25'
     place: moscow
     thread: soviet-union-culture
-    follows: cal.1963-04-25.soviet-union-culture-7
+    follows:
+      - cal.1963-04-25.soviet-union-culture-7
     c: 'Khrushchev on the poetry evenings: the shouts of "Zhenya!" are 15,000 loafers, "a gang", the audience against the party; giving them a platform is want of leadership and cowardice. He proposes the commission with men from Ukraine, Moscow, Leningrad and the republics, Chervonenko or Nazarenko perhaps; a democratic union body; persuasion first, compulsion where it fails. Mikoyan: it is a pity to take Chervonenko from China.'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 713 (the stenogram); I, 1137 nn.32–33 (the poetry evening and the commission as of April 1963). Made public: 2003. Names: Khrushchev, Yevtushenko, Chervonenko, Nazarenko, Mikoyan.'
     tags: [name:khrushchev-nikita-s, name:yevtushenko, name:chervonenko-stepan-v, name:nazarenko, polity:ussr, ok:fields-time, name:mikoyan-anastas, a:place:ukraine, a:place:moscow, a:place:leningrad, a:polity:prc]
@@ -8074,7 +8113,8 @@ entries:
     date: '1963-04-25'
     place: moscow
     thread: soviet-union-culture
-    follows: cal.1963-04-25.soviet-union-culture-8
+    follows:
+      - cal.1963-04-25.soviet-union-culture-8
     c: 'Kosygin: the new body a solid organ of the Central Committee taking all culture and ideology; Mikoyan: two organs serve nothing, it replaces the Ideological Commission. Khrushchev: let them work; on the third question he would not decide now. Kosygin moves the cultural relations committee in with the Culture Ministry; Ilyichev asks whether the new body replaces the Ideological Commission.'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 713–14 (the stenogram). Made public: 2003. Names: Kosygin, Mikoyan, Khrushchev, Ilyichev.'
     tags: [name:kosygin-aleksei, name:mikoyan-anastas, name:khrushchev-nikita-s, polity:ussr, name:ilyichev]
@@ -8084,7 +8124,8 @@ entries:
     place: moscow
     thread: press-world
     also: [soviet-union, radio-and-television]
-    follows: cal.1963-04-25.testing-2
+    follows:
+      - cal.1963-04-25.testing-2
     c: 'The Presidium approves Ilyichev''s proposal on jamming. Khrushchev: Ustinov and Kalmykov to design sets receiving only Soviet stations; Ponomarev: amateurs will adapt them; Brezhnev: nine million made; Ilyichev: the decision to stop shortwave sets went unfulfilled, the Trade Ministry saying buyers will not take sets without it. Shelepin to find out; Khrushchev would cut output and replace sets, as the Americans did. Mikoyan moves approval; Kosygin: sets without shortwave; Ilyichev: the people adapt them because shortwave is made; Furtseva: "as the Americans did".'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 702 (Protocol 94, item IV, Malin''s notes); I, 714 (the stenogram); I, 1133 n.7 (P 94/IV). See [[cal.1963-04-25.testing]]. Made public: 2003. Names: Ilyichev, Khrushchev, Ustinov, Kalmykov, Ponomarev, Brezhnev, Shelepin, Mikoyan, Kosygin, Furtseva.'
     tags: [name:ilyichev, name:khrushchev-nikita-s, name:ustinov-dmitriy-f, name:v-d-kalmykov, name:ponomarev-boris-n, name:brezhnev-leonid, name:shelepin-aleksandr-n, polity:ussr, name:mikoyan-anastas, name:kosygin-aleksei, name:furtseva-yekaterina-a]
@@ -8094,7 +8135,8 @@ entries:
     place: moscow
     thread: radio-and-television
     also: [soviet-union]
-    follows: cal.1963-04-25.soviet-union-culture-9
+    follows:
+      - cal.1963-04-25.soviet-union-culture-9
     c: 'Khrushchev: widen television, public sets in clubs with tickets, wired relay in the cities, perhaps a higher tax on private radios; "not only forbid, give food". Kosygin: they catch nothing on medium and long wave; Gromyko: the Americans changed production, not sets; Ilyichev: they stopped spare parts; Khrushchev: the free world knows how to fight communism; Suslov: "don''t expose our flanks". He recalls Grechukha, in the war, glued to the radio to hear what the Germans said.'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 714–15 (the stenogram). See [[cal.1963-04-25.testing]]. Made public: 2003. Names: Khrushchev, Kosygin, Gromyko, Ilyichev, Suslov, Grechukha.'
     tags: [name:khrushchev-nikita-s, name:kosygin-aleksei, name:gromyko-andrei, name:ilyichev, name:suslov-mikhail-a, polity:ussr, name:grechukha]
@@ -8103,7 +8145,8 @@ entries:
     date: '1963-04-25'
     place: moscow
     thread: testing
-    follows: cal.1963-04-25.testing-3
+    follows:
+      - cal.1963-04-25.testing-3
     c: 'Gromyko reports, from a press account to be checked, Kennedy''s press conference: a summit would be useful if a test-ban agreement were prepared, not otherwise. Khrushchev: they are already playing it up. Gromyko: the West did not want to develop the German question Khrushchev raised, apparently without instructions; Khrushchev: they did not want to widen it.'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 705 (the stenogram). The order: after [[cal.1963-04-25.testing-3]], the printed order alone ([[w.prezidium-tsk-kpss-1954]], I, 704–05). Made public: 2003. Names: Gromyko, Kennedy, Khrushchev.'
     tags: [polity:ussr, name:gromyko-andrei, name:kennedy-john-f, name:khrushchev-nikita-s]
@@ -8387,7 +8430,7 @@ entries:
     part_of: cal.1963-04-26.cuba
     c: Khrushchev says Stalin would never have risked sending missiles to defend Cuba and, by his account, keeps from Castro the Turkish concession because Kennedy "asked me to keep it secret"; he raises the sugar subsidies and promises to forget the old-line Communists. Castro praises the Russians for risking "a severe war in defense of our little country. . . . That is communism!"
     n: '[[w.beschloss-crisis-years]], 595. See [[cal.1963-04-26.cuba]]. Names: Khrushchev, Stalin, Castro, Kennedy.'
-    tags: [name:khrushchev-nikita-s, name:stalin-joseph, name:castro-fidel, name:kennedy-john-f, a:polity:cu, a:polity:tr]
+    tags: [name:khrushchev-nikita-s, name:stalin-joseph, name:castro-fidel, name:kennedy-john-f, a:polity:cu, a:polity:tr, i:polity:ussr]
   - id: cal.1963-04-26.cuba-2
     when: Apr. 26
     date: '1963-04-26'
@@ -8549,7 +8592,7 @@ entries:
     also: [soviet-union, egypt]
     c: 'Ben-Gurion to Kennedy: concern at the Apr. 17 charter''s threat to liberate "Palestine"; a joint declaration by Kennedy and Khrushchev wanted, else the Middle East "assumes a gravity without parallel"; U.S. economic aid to the UAR sets Russian arms in motion against Israel; an offer to come quickly and privately to Washington.'
     n: '[FRUS 1961–63, XVIII, doc. 236](https://history.state.gov/historicaldocuments/frus1961-63v18/d236) (as Kennedy''s answer gives it). Made public: FRUS 1961–63, XVIII (1995). To check: Ben-Gurion to Kennedy, Apr. 26, 1963, FRUS 1961–63, XVIII, doc. 220. Names: Ben-Gurion, Kennedy, Khrushchev. Check: the place.'
-    tags: [name:ben-gurion-david, name:kennedy-john-f, name:khrushchev-nikita-s, a:polity:il, a:place:washington]
+    tags: [name:ben-gurion-david, name:kennedy-john-f, name:khrushchev-nikita-s, a:polity:il, a:place:washington, i:polity:ussr]
   - id: cal.1963-04-26.latin-america-haiti
     when: Apr. 26
     date: '1963-04-26'
@@ -8868,7 +8911,7 @@ entries:
     when: Apr. 29
     date: '1963-04-29'
     thread: middle-east-yemen
-    also: [egypt, saudi-arabia]
+    also: [egypt, saudi-arabia, united-nations]
     c: 'U Thant to the Security Council: Saudi Arabia, the UAR and Yemen accept the disengagement. Bunker had reported to him Apr. 12.'
     n: 'U Thant''s report, [UN doc. S/5298](https://undocs.org/S/5298). See [[cal.1963-03-01.middle-east]]. Names: U Thant, Bunker.'
     tags: [name:u-thant, name:bunker-ellsworth, a:polity:sa, a:polity:ye]
@@ -8973,6 +9016,7 @@ entries:
     date: '1963-04-29'
     place: las-vegas
     thread: crime-and-hijacking
+    also: [domestic-intelligence-wiretaps]
     c: Las Vegas. FBI agents monitoring the Bureau's microphones in the casinos hear the owners read aloud from the Skimming Report, delivered to the Justice Department's Criminal Division the Wednesday before. Hoover blames the Justice Department.
     n: '[[w.thomas-robert-kennedy]], 256–57. To check: Belmont to Tolson, "N.Y. Times Article, July 18, 1965, Concerning Organized Crime," July 22, 1965, RFK files, FBI (cited by [[w.thomas-robert-kennedy]], 445). See [[cal.1963-05.crime-and-hijacking-2]]. Names: Hoover. Check: the day; Thomas: "by Monday."'
     src:
@@ -9099,6 +9143,7 @@ entries:
     when: Apr. 29
     date: '1963-04-29'
     thread: china-foreign
+    also: [korea]
     c: Deng Xiaoping 邓小平, with Kang Sheng 康生, Peng Zhen 彭真, Liu Ningyi 刘宁一 and Wu Xiuquan 伍修权, discusses the questions of the party talks with Korea to be held in Korea.
     n: '[[w.deng-xiaoping-nianpu-1904]], III, 1756 (Apr. 29, 1963); [[w.peng-zhen-nianpu-1902]], IV, 261 (Apr. 29, 1963; Peng Zhen, with Deng Xiaoping, Kang Sheng, Liu Ningyi, Wu Xiuquan and others, on the talks of the Chinese and Korean parties in Korea); [[w.kang-sheng-nianpu]], 317. Made public: 2009 (the nianpu). Names: Deng Xiaoping, Kang Sheng, Peng Zhen, Liu Ningyi, Wu Xiuquan.'
     src:
@@ -9414,19 +9459,6 @@ entries:
     time_band: workday daytime
     time_zone: America/Chicago
     range_basis: kind
-  - id: cal.1963-04.elections-1964
-    when: Apr.
-    date: 1963-04
-    thread: elections-1964
-    also: [republican-party]
-    c: 'Rockefeller in Kansas, the largest political dinner in its history: against "domination from Washington." Omaha: twenty million new jobs in five years; a $10 billion tax cut at once, against Kennedy''s $8.7 billion over thirty months.'
-    n: '[[w.smith-on-his-own-terms]], 394. To check: [*New York Times*, Apr. 8, 1963](https://timesmachine.nytimes.com/timesmachine/1963/04/08/issue.html); *Christian Science Monitor*, Apr. 9, 1963 (both cited by [[w.smith-on-his-own-terms]], 394). Check: the days. Names: Rockefeller, Kennedy.'
-    src:
-      c: 7a5391ad
-      rows:
-        - 'w.smith-on-his-own-terms 394: all'
-        - 'via x.1963-04-08.new-york-times-apr-8-1963: all'
-    tags: [name:rockefeller-nelson, name:kennedy-john-f, state:ks, state:ne, a:place:kansas, a:place:washington, a:place:omaha]
   - id: cal.1963-04.civil-rights-bill
     when: Apr.
     date: 1963-04
@@ -10291,6 +10323,8 @@ entries:
     when: Apr.
     date: 1963-04
     thread: china-nuclear-diplomacy
+    follows:
+      - cal.1963-04.china-nuclear-diplomacy
     c: 'LeMay, acting chairman of the Joint Chiefs, in a memorandum on their report: openly forcing China is unrealistic, and a treaty forced on China could not be enforced. Unilateral American action, blockade or force, must reckon with Chinese retaliation and escalation, and making it lawful abroad would be harder still; Soviet cooperation, even tacit, would change this, the Soviets standing as a buffer between escalation and forcing terms on Peking.'
     n: '[[w.qian-xiangli-lishi-de-bianju]], 446–47. Made public: [[w.qian-xiangli-lishi-de-bianju]] (2008). See [[cal.1963-04.china-nuclear-diplomacy]]. Names: LeMay. Check: the memorandum''s day; the book names no source (446–47).'
     tags: [ok:fields-place, polity:us, name:lemay-curtis-e, a:polity:prc, a:place:peking, a:polity:ussr]
@@ -10418,7 +10452,7 @@ entries:
     thread: south-asia
     c: The United States tells the Indians that C-119 transports are coming.
     n: '[FRUS 1961–63, XIX, doc. 297](https://history.state.gov/historicaldocuments/frus1961-63v19/d297). Made public: FRUS 1961–63, XIX (1996). See [[cal.1963-05-17.south-asia-3]]. Check: the day.'
-    tags: [a:polity:us]
+    tags: [a:polity:us, i:polity:in]
   - id: cal.1963-04-30.european-community
     when: Apr. 30
     date: '1963-04-30'
@@ -10447,7 +10481,7 @@ entries:
     date: '1963-04-30'
     place: cairo
     thread: middle-east-yemen
-    also: [egypt]
+    also: [egypt, united-nations]
     c: Von Horn, UNTSO chief of staff, sent by U Thant to reconnoitre and report on Yemen, visits Cairo, to go on to Jidda on May 2 for talks with Faysal and to Yemen on May 3.
     n: 'Telegram 147 to São Paulo, May 1, as given in FRUS, [FRUS 1961–63, XVIII, doc. 233](https://history.state.gov/historicaldocuments/frus1961-63v18/d233) (n.1). Made public: FRUS 1961–63, XVIII (1995). To check: telegram 147 to São Paulo, May 1, 1963, Central Files, POL 26 YEMEN (cited by FRUS 1961–63, XVIII, doc. 233 n.1). See [[cal.1963-05-01.middle-east-yemen]]. Names: Von Horn, U Thant, Faysal. Check: that Von Horn went to Jidda and Yemen as planned.'
     tags: [name:von-horn-carl-carlson, name:u-thant, name:faisal-ibn-abd-al-aziz-al-saud, a:polity:ye, a:place:cairo, a:place:jidda]
@@ -10529,13 +10563,13 @@ entries:
     n: '[FRUS 1964–68, XXI, doc. 222 n.2](https://history.state.gov/historicaldocuments/frus1964-68v21/d222). Made public: FRUS 1964–68, XXI (2000). Check: the day.'
     tags: [a:polity:us, a:polity:sa]
   - id: cal.1963-04.middle-east-3
-    when: Apr.
-    date: 1963-04
+    when: Apr. 23–24
+    date: '1963-04-23'
     place: london
     thread: middle-east
     also: [britain]
     c: 'US–UK talks on the Persian Gulf in London.{1} Talbot and Sir Roger Stevens lead them, Apr. 23–24, the two largely agreed; the British disclaim major concern at U.S. acts in the Gulf. Britain keeps it a vital interest, with the will and means to hold its position: to deter Communism, keep oil coming on reasonable terms and help the Middle East''s peace. Cheap sterling oil is pre-eminent, any disruption a serious threat to the balance of payments; Kuwaiti investment matters less now, though a sudden withdrawal would still worry it.{2}'
-    n: 'Embassy London to State, airgram, May 31, [FRUS 1961–63, XVIII, doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v18/d259) (Apr. 23–24; memoranda of the talks shown in draft to the Foreign Office, not printed). [FRUS 1964–68, XXI, doc. 51](https://history.state.gov/historicaldocuments/frus1964-68v21/d51). Made public: FRUS 1964–68, XXI (2000). Check: the days; doc. 51 n.2 prints April 1964 for April 1963. Check: FRUS 1961–63, XVIII, doc. 259 (May 31, 1963) dates the talks Apr. 23–24. To check: memoranda of the US-UK Persian Gulf talks, Apr. 23–24, 1963, Department of State, Central Files, POL UK-US (cited by FRUS 1961–63, XVIII, doc. 259). Names: Talbot, Stevens.'
+    n: 'Embassy London to State, airgram, May 31, [FRUS 1961–63, XVIII, doc. 259](https://history.state.gov/historicaldocuments/frus1961-63v18/d259) (Apr. 23–24; memoranda of the talks shown in draft to the Foreign Office, not printed). [FRUS 1964–68, XXI, doc. 51](https://history.state.gov/historicaldocuments/frus1964-68v21/d51). Made public: FRUS 1964–68, XXI (2000). Check: FRUS 1964–68, XXI, doc. 51 n.2 prints April 1964 for April 1963. To check: memoranda of the US-UK Persian Gulf talks, Apr. 23–24, 1963, Department of State, Central Files, POL UK-US (cited by FRUS 1961–63, XVIII, doc. 259). Names: Talbot, Stevens.'
     src:
       c: 1a59ab6e
       rows:
@@ -10713,21 +10747,6 @@ entries:
         - 'via w.hsca-final-report 134 n.57: 3'
         - 'via w.hsca-final-report 134 n.58: 3'
     tags: [name:paulino-sierra-martinez, name:oswald-lee-harvey, name:orlando-bosch-avila, name:antonio-veciana-blanch, a:polity:cu, a:place:chicago, a:place:las-vegas]
-  - id: cal.1963-04.assassination
-    when: Apr.
-    date: 1963-04
-    place: new-orleans
-    thread: assassination
-    follows:
-      - cal.1963-04.right-and-the-military
-    c: Oswald moves to New Orleans, his home town. For two weeks he looks for work, staying with his aunt Lillian Murret and her husband Charles; hired by the Reily Coffee Co. as a maintenance man, he sends for his wife Marina and their baby daughter in Dallas, and they take an apartment on Magazine Street.{1} Marina and the baby move to Ruth Paine's in Irving in late April and join Oswald in May.{2}
-    n: '[[w.hsca-final-report]], 140; [[w.hsca-final-report]], 52. Made public: [[w.report-of-the-presidents-1964]] (1964). Check: that the Warren Report, cited at pp. 725–26, prints it. See [[cal.1963-11-22.assassination]]. Names: Oswald, Lillian Murret, Charles Murret, Marina Oswald, Ruth Paine.'
-    src:
-      c: 09671368
-      rows:
-        - 'w.hsca-final-report 140: 1'
-        - 'w.hsca-final-report 52: 2'
-    tags: [name:oswald-lee-harvey, name:oswald-marina, name:lillian-murret, name:charles-murret, state:la, city:new-orleans, ok:fields-place, a:place:new-orleans, a:place:dallas, name:ruth-paine]
   - id: cal.1963-04.alabama-birmingham-6
     when: Apr.
     date: 1963-04
@@ -10753,7 +10772,7 @@ entries:
     n: '[[w.carter-politics-of-rage-1995]], 118–19. Made public: Carter, *The Politics of Rage* (1995). To check: Robert Kennedy and Burke Marshall, oral history by Anthony Lewis, Dec. 1964, 528; [[w.brauer-john-f-kennedy-and]], 253 (cited by [[w.carter-politics-of-rage-1995]], 118 n.33). Names: Wallace, Robert Kennedy, Sparkman, Hill, Marshall, Flowers, Reid.'
     tags: [name:wallace-george-c, name:kennedy-robert-f, name:sparkman-john, name:hill-lister, name:marshall-burke, name:flowers-richmond-m, name:edward-reid, state:al, ok:fields-place]
   - id: cal.1963-04.assassination-2
-    when: Apr., early
+    when: Apr., early, before the 10th
     date: 1963-04
     at: before 1963-04-10
     thread: assassination
@@ -10772,7 +10791,7 @@ entries:
   - id: cal.1963-04.civil-rights-bill-2
     when: Apr., mid
     date: 1963-04
-    at: after 1963-04-01
+    at: before 1963-04-11
     thread: civil-rights-bill
     also: [civil-rights-the-executive, desegregation-public-places]
     c: 'The administration''s consensus: a civil rights bill with a public accommodations section would never get out of committee in Congress.'
@@ -10789,7 +10808,7 @@ entries:
     when: Apr.
     date: 1963-04
     thread: press
-    also: [crime-and-hijacking]
+    also: [crime-and-hijacking, domestic-intelligence-wiretaps]
     c: 'Hanson Baldwin, military analyst of the *New York Times*, in the *Atlantic*: the Administration uses the FBI to investigate leaks and intimidate reporters, by methods that "have smacked of totalitarianism", to protect the Administration, not national security. The FBI has wiretapped Baldwin''s home and office. Washington rumor has it that Justice, through the FBI, bugs and taps reporters, opponents and businessmen.'
     n: '[[w.ambrose-nixon]], vol. 2, 28–29. To check: Baldwin, "Managed News", *Atlantic*, Apr. 1963, 54 (cited by [[w.ambrose-nixon]], vol. 2, 29 n.52). Names: Baldwin. Check: the day of the taps.'
     src:
@@ -10801,6 +10820,7 @@ entries:
   - id: cal.1963-04.republican-party-9
     when: Apr., Easter
     date: 1963-04
+    at: before 1963-04-14
     place: new-york-city
     thread: republican-party
     c: 'At Easter the Nixons find a ten-room apartment on the fifth floor at 62nd Street and Fifth Avenue, over Central Park, run down; Nixon: "Pat can make anything look good." They sell the Trousdale Estates house for $183,000. The building belongs to Mary Clark Rockefeller, by her divorce, and Governor Rockefeller lives on the twelfth floor.'
@@ -10813,7 +10833,7 @@ entries:
         - 'via x.1963-05-07.nyt-nixon-1963-05-07: C'
         - 'via x.1963-05-14.nyt-nixon-1963-05-14: C'
   - id: cal.1963-04.mississippi
-    when: Apr., early
+    when: Apr., early, before the 10th
     date: 1963-04
     at: before 1963-04-10
     place: mississippi
@@ -10901,7 +10921,7 @@ entries:
   - id: cal.1963-04.soviet-union-2
     when: Apr., early
     date: 1963-04
-    at: after 1963-04-03
+    at: before 1963-04-01
     place: washington
     thread: soviet-union
     also: [robert-kennedy]
@@ -11036,15 +11056,6 @@ entries:
     c: The CIA gives U-2 pilots Intelligence Stars; Powers is not invited. In 1965 he is asked to receive one, irked to find himself commended only for courage before 1960, the Agency seeming to think "the Virginia hillbilly" would not notice.
     n: '[[w.beschloss-mayday]], 397. To check: Powers, *Operation Overflight*, 314–19, 343–44 (cited by [[w.beschloss-mayday]], 397, n.). Names: Powers.'
     tags: [name:powers-francis-gary]
-  - id: cal.1963-04.missile-crisis-settlement
-    when: Apr.
-    date: 1963-04
-    place: washington
-    thread: missile-crisis-settlement
-    also: [cuba]
-    c: By mid-March troops are seen to be leaving Cuba; a month later about 4,000 have gone, the rest moving into permanent installations in four battalion-size encampments with new equipment. It is accepted that little can be done for the present.
-    n: '[[w.freedman-kennedys-wars]], 224. Check: the days.'
-    tags: [a:polity:cu]
   - id: cal.1963-04.cuba-10
     when: Apr.
     date: 1963-04
@@ -11056,7 +11067,7 @@ entries:
   - id: cal.1963-04.testing-5
     when: Apr., early
     date: 1963-04
-    at: before 1963-04-10
+    at: before 1963-04-01
     thread: testing
     c: Ormsby-Gore, convinced Kennedy would welcome a further push from London, persuades Macmillan to persevere for a test ban.
     n: '[[w.freedman-kennedys-wars]], 265. Made public: [[w.freedman-kennedys-wars]] (2000). Names: Ormsby-Gore, Macmillan, Kennedy.'
@@ -11095,14 +11106,6 @@ entries:
     c: Donovan answers that the United States would not seek to make him its satellite and would respect the revolution if it served Cubans and did not stir up Latin America.
     n: '[[w.leogrande-back-channel-to-cuba]], 66–67. Made public: [[w.leogrande-back-channel-to-cuba]] (2014), 66–67. Check: the night. To check: Donovan–Miskovsky tape, reel 4, NSA Cuba Collection (cited by [[w.leogrande-back-channel-to-cuba]], 66–67). Names: Donovan, Castro.'
     tags: [name:donovan-james-b, name:castro-fidel, ok:fields-at, a:polity:us]
-  - id: cal.1963-04.cuba-8
-    when: Apr.
-    date: 1963-04
-    place: havana
-    thread: cuba
-    c: Persuaded, Castro says he will take a chance on Donovan's prophecy, frees the nine skin divers and a missionary at once, and promises the rest if Donovan comes back on Apr. 22.
-    n: '[[w.leogrande-back-channel-to-cuba]], 67. Made public: [[w.leogrande-back-channel-to-cuba]] (2014), 67. Names: Castro, Donovan.'
-    tags: [name:castro-fidel, name:donovan-james-b, ok:fields-at]
   - id: cal.1963-04-23.cuba-2
     when: Apr.
     date: 1963-04
@@ -11117,4 +11120,82 @@ entries:
     thread: cuba
     c: A Standing Group paper on the problems of the exiles; the exile groups are estimated at four hundred.
     n: '[[w.schoultz-that-infernal-little-cuban]], 216 n.12. Made public: [[w.schoultz-that-infernal-little-cuban]] (2009). To check: "Memorandum for the National Security Council Standing Group, Annex 7, Exile Problems," Apr. 1963, Box 38, National Security File, Kennedy Library (cited by [[w.schoultz-that-infernal-little-cuban]], 216 n.12). Check: the place; whether the paper itself gives the count.'
+    tags: [a:polity:cu]
+  - id: cal.1963.white-house-5
+    when: By Apr. 30
+    date: '1963-04-30'
+    place: washington
+    thread: white-house
+    c: 'Before the Grand Duchess Charlotte''s visit Jacqueline Kennedy asks Basil Rathbone to read the St. Crispin''s Day speech of *Henry V*, one of her husband''s favorites: the play "reminds me of him—though I don''t think he knows that!" Rathbone doubts a speech on murdering kings suits a duchess.'
+    n: '[[w.beschloss-crisis-years]], 472. Dated before the Grand Duchess''s visit of Apr. 30 ([[cal.1963-04-30.european-community]]). Check: the day. To check: C. David Heymann, *A Woman Named Jackie*, 377–78 (cited by [[w.beschloss-crisis-years]], 472). Names: Jacqueline Kennedy, Rathbone, Charlotte, Kennedy.'
+    tags: [name:kennedy-jacqueline, name:basil-rathbone, name:charlotte-of-luxembourg, name:kennedy-john-f, ok:fields-at]
+  - id: cal.1963.court
+    when: Apr.
+    date: 1963-04
+    thread: court
+    also: [civil-rights-bill]
+    c: 'In Johnson v. Virginia, the Supreme Court: "it is no longer open to question that a State may not constitutionally require segregation of public facilities."'
+    n: '[[w.hr-rep-88-914]], pt. 2, 15. Check: the day. To check: 373 U.S. 61 (cited by [[w.hr-rep-88-914]], pt. 2, 15). Check: the month.'
+  - id: cal.1963-03.transition-and-staff-nsc
+    when: Apr.
+    date: 1963-04
+    thread: transition-and-staff-nsc
+    c: 'A Standing Group of the NSC created, Bundy presiding, the Chairman of the Joint Chiefs a member: to "be alert to planning problems that are a little less ripe than today''s required decisions: like Cuba a year from now — or China in 1965." Of its fourteen meetings, April to September, ten on Cuba in whole or part.{1} In April 1963 Bundy revives the Standing Group, lapsed since 1962, under his chairmanship, first as the Plans and Operations Committee, then the Standing Committee, soon again the NSC Standing Group.{2}'
+    n: '[FRUS 1961–63, XXV, doc. 16](https://history.state.gov/historicaldocuments/frus1961-63v25/d16) (editorial note, citing Smith, Organizational History of the National Security Council, 51–53). [[w.poole-joint-chiefs-of-staff]], 6. Check: FRUS 1961–63, XXV, doc. 16 gives the revival in April 1963 of a group of 1961; the line has it created in March. See [[cal.1963-04-16.cuba]]. Names: Bundy.'
+    src:
+      c: 5b489da6
+      rows:
+        - 'w.poole-joint-chiefs-of-staff 6: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v25/d16: 2'
+    tags: [name:bundy-mcgeorge, a:polity:cu, a:polity:prc]
+  - id: cal.1963-04.assassination
+    when: Apr., late
+    date: 1963-04
+    at: before 1963-04-21
+    place: new-orleans
+    thread: assassination
+    follows:
+      - cal.1963-04.right-and-the-military
+    c: Oswald moves to New Orleans, his home town. For two weeks he looks for work, staying with his aunt Lillian Murret and her husband Charles; hired by the Reily Coffee Co. as a maintenance man, he sends for his wife Marina and their baby daughter in Dallas, and they take an apartment on Magazine Street.{1} Marina and the baby move to Ruth Paine's in Irving in late April and join Oswald in May.{2}
+    n: '[[w.hsca-final-report]], 140; [[w.hsca-final-report]], 52. Made public: [[w.report-of-the-presidents-1964]] (1964). Check: that the Warren Report, cited at pp. 725–26, prints it. See [[cal.1963-11-22.assassination]]. Names: Oswald, Lillian Murret, Charles Murret, Marina Oswald, Ruth Paine.'
+    src:
+      c: 09671368
+      rows:
+        - 'w.hsca-final-report 140: 1'
+        - 'w.hsca-final-report 52: 2'
+    tags: [name:oswald-lee-harvey, name:oswald-marina, name:lillian-murret, name:charles-murret, state:la, city:new-orleans, ok:fields-place, a:place:new-orleans, a:place:dallas, name:ruth-paine]
+  - id: cal.1963-04.cuba-8
+    when: Apr., early
+    date: 1963-04
+    at: before 1963-04-01
+    place: havana
+    thread: cuba
+    follows:
+      - cal.1963-04.cuba-7
+    c: Persuaded, Castro says he will take a chance on Donovan's prophecy, frees the nine skin divers and a missionary at once, and promises the rest if Donovan comes back on Apr. 22.
+    n: '[[w.leogrande-back-channel-to-cuba]], 67. Made public: [[w.leogrande-back-channel-to-cuba]] (2014), 67. Names: Castro, Donovan.'
+    tags: [name:castro-fidel, name:donovan-james-b, ok:fields-at]
+  - id: cal.1963-04.elections-1964
+    when: Apr., by the 9th
+    date: 1963-04
+    at: before 1963-04-10
+    thread: elections-1964
+    also: [republican-party]
+    c: 'Rockefeller in Kansas, the largest political dinner in its history: against "domination from Washington." Omaha: twenty million new jobs in five years; a $10 billion tax cut at once, against Kennedy''s $8.7 billion over thirty months.'
+    n: '[[w.smith-on-his-own-terms]], 394. To check: [*New York Times*, Apr. 8, 1963](https://timesmachine.nytimes.com/timesmachine/1963/04/08/issue.html); *Christian Science Monitor*, Apr. 9, 1963 (both cited by [[w.smith-on-his-own-terms]], 394). Check: the days. Names: Rockefeller, Kennedy.'
+    src:
+      c: 7a5391ad
+      rows:
+        - 'w.smith-on-his-own-terms 394: all'
+        - 'via x.1963-04-08.new-york-times-apr-8-1963: all'
+    tags: [name:rockefeller-nelson, name:kennedy-john-f, state:ks, state:ne, a:place:kansas, a:place:washington, a:place:omaha]
+  - id: cal.1963-04.missile-crisis-settlement
+    when: Apr., mid-month
+    date: 1963-04
+    at: before 1963-04-11
+    place: washington
+    thread: missile-crisis-settlement
+    also: [cuba]
+    c: By mid-March troops are seen to be leaving Cuba; a month later about 4,000 have gone, the rest moving into permanent installations in four battalion-size encampments with new equipment. It is accepted that little can be done for the present.
+    n: '[[w.freedman-kennedys-wars]], 224. Check: the days.'
     tags: [a:polity:cu]

@@ -8,6 +8,9 @@ is a reading job and is not done here.
     python3 -I tools/times/from_lines.py --write      the patch written (inbox/2026-12-08-times-from-lines.yaml),
                                                       and the rows left (notes/times/from-lines-left-2026-12-30.tsv)
 
+    --month 1960-01 --name 2027-01-01-times-1960-01   one month's entries alone, and the patch's name (inbox/<name>.yaml;
+                                                      the rows left beside it in notes/times/)
+
 The entries: dated to a day, with no `time`, and with no `time_range` unless that range was placed by the event's kind
 (`range_basis: kind`, which "gives way to any record found later": dayorder STYLE 5). Not the entries the clock-time
 pass read (notes/times/clock-pass-2026-11-25.tsv) or its audits name: a reader has looked at those hours already.
@@ -480,6 +483,10 @@ def order_ok(e, new, idx, followers):
 
 def main():
     write, listing = "--write" in sys.argv, "--list" in sys.argv
+    arg = lambda k, d=None: sys.argv[sys.argv.index(k) + 1] if k in sys.argv else d  # noqa: E731
+    month, name = arg("--month", ""), arg("--name")
+    patch = f"inbox/{name}.yaml" if name else PATCH
+    left = f"notes/times/from-lines-left-{name}.tsv" if name else LEFT
     s = store.Series(ROOT)
     pr.gazetteer_cache = pr.gazetteer()
     done = read_ids()
@@ -491,7 +498,7 @@ def main():
     ops, rows, counts = [], [], collections.Counter()
     for _, e in s.lists["cal"].entries():
         day = str(e.get("date", ""))
-        if len(day) != 10 or e.get("time"):
+        if len(day) != 10 or e.get("time") or not day.startswith(month):
             continue
         kind = e.get("range_basis") == "kind"
         if e.get("time_range") and not kind:
@@ -530,17 +537,17 @@ def main():
     if write:
         head = ["The time-of-day pass, tier 1: the time fields from what each entry's own line and note say, by script",
                 "(queue item 6; owner-rulings 92): tools/times/from_lines.py, its STYLE. Nothing in c or n changes."]
-        with open(os.path.join(ROOT, PATCH), "w", encoding="utf-8") as f:
+        with open(os.path.join(ROOT, patch), "w", encoding="utf-8") as f:
             f.write("".join("# " + h + "\n" for h in head))
-            f.write(store._emit({"patch": os.path.splitext(os.path.basename(PATCH))[0],
-                                 "by": "the script tools/times/from_lines.py (owner-rulings 92), Dec. 8, 2026",
+            f.write(store._emit({"patch": os.path.splitext(os.path.basename(patch))[0],
+                                 "by": "the script tools/times/from_lines.py (owner-rulings 92)",
                                  "ops": ops}, 0) + "\n")
-        with open(os.path.join(ROOT, LEFT), "w", encoding="utf-8") as f:
+        with open(os.path.join(ROOT, left), "w", encoding="utf-8") as f:
             f.write("id\twhy\tthe line\n")
             for r in rows:
                 if r[0] == "left":
                     f.write("\t".join(x.replace("\t", " ") for x in r[1:]) + "\n")
-        print(f"written: {PATCH}, {LEFT}")
+        print(f"written: {patch}, {left}")
     return ops, rows
 
 

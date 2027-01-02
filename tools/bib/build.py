@@ -77,10 +77,44 @@ def thread_name(lst, slug):
     if not t:
         return slug
     par = t.get("parent")
+    if t.get("region"):                      # a nation, under its region in the order alone (region_title)
+        return thread_label(t["s"], t.get("us"))
     if t.get("whole"):                       # its whole name, its parent's not said in full ("Kennedy: health")
         return thread_label(t["whole"], t.get("us"))
     return f"{thread_name(lst, par)}: {thread_label(t['s'], t.get('us'))}" if par and par != slug \
         else thread_label(t["s"], t.get("us"))
+
+
+def sort_title(lst, slug):
+    """The title a thread is filed by, where it is not the name it shows: a nation's under its region ("Africa: Congo"),
+    a hidden `sort:` ("Elections of 1960"), a subthread's under such a parent ("Africa: Congo: Plot against Lumumba");
+    else None (the owner, Jan. 1, 2027: the regions back for the order, "but suppress their inline display")."""
+    T = lst.threads()
+
+    def full(s):
+        t = T[s]
+        name = thread_label(t["s"], t.get("us"))
+        us = US_PREFIX if plain(str(t["s"])).startswith(US_PREFIX) else ""
+        if t.get("sort"):
+            return us + plain(str(t["sort"])).removesuffix(" (U.S.)")
+        if us:
+            return us + thread_label(t["s"])
+        if t.get("region"):
+            return f"{t['region']}: {name}"
+        return f"{full(t['parent'])}: {name}" if t.get("parent") in T and t["parent"] != s else name
+    if slug not in T or T[slug].get("see"):
+        return None
+    got = full(slug)
+    return got if got != thread_name(lst, slug) else None
+
+
+def sort_title_html(lst, slug, head=False):
+    """It, in light grey brackets: beside the name on the lists of the threads; head: a line of its own under the title
+    of a thread's page (the owner, Jan. 1, 2027); nowhere else."""
+    got = sort_title(lst, slug)
+    if got and head:
+        return f'<p class="srt">[{esc(got)}]</p>'
+    return f' <span class="srt">[{esc(got)}]</span>' if got else ""
 
 
 def entry_threads(lst, e):
@@ -507,7 +541,7 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
 
     def note_html(t):                   # "De Gaulle" where a citation opens its sentence (citeform.py, STYLE 6)
         t = documents.named(series, e, t, arch_done)
-        h = documents.one_stop(text_html(t, "n"))
+        h = dayorder.folded_runs(documents.one_stop(text_html(t, "n")))
         if lst.kind != "calendar":
             return h
         from . import citeform
@@ -815,7 +849,7 @@ def cal_index(lst):
         links = ", ".join(f'<a href="{attr(calsplit.href(lst, h, calsplit.thread_anchor(lst, slug, h)))}">{y}</a>'
                           for h in hs for y in sorted(by[h]))
         name = (f'<a href="{attr(calsplit.href(lst, hs[0], calsplit.thread_anchor(lst, slug, hs[0])))}">'
-                f'{esc(thread_name(lst, slug))}</a>')
+                f'{esc(thread_name(lst, slug))}</a>{sort_title_html(lst, slug)}')
         ghost = ' class="thg"' if lst.is_ghost(slug) else ""
         from . import threads           # its page of all its entries (tools/bib/threads.py, STYLE 8)
         out.append(f'<li id="{attr(lst.key)}.thread.{attr(slug)}"{ghost}><span class="s">{name}</span>'

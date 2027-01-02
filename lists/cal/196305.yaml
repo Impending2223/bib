@@ -381,7 +381,7 @@ entries:
     date: '1963-05-01'
     place: washington
     thread: european-community
-    also: [trade, economy]
+    also: [trade, economy, balance-of-payments]
     follows:
       - cal.1963-05-01.european-community-4
     c: 'Kaysen forwards Herter''s paper to Kennedy: perhaps not press the balance of payments on Rey and Marjolin as hard as Kennedy did with Mansholt; too much eagerness may tell against the U.S. in bargaining.'
@@ -705,7 +705,7 @@ entries:
   - id: cal.1963-05-01.civil-rights-bill-2
     when: May 1
     date: '1963-05-01'
-    place: augusta
+    place: augusta-me
     thread: civil-rights-bill
     follows:
       - cal.1963-04-24.civil-rights-bill
@@ -727,7 +727,8 @@ entries:
     place: moscow
     thread: soviet-union-leadership
     also: [cuba]
-    follows: cal.1963-05-01.soviet-union-leadership-2
+    follows:
+      - cal.1963-05-01.soviet-union-leadership-2
     c: 'After the May Day parade, at an elegant lunch in a Kremlin palace, Khrushchev and Castro shout at each other over who did not consult whom in the Cuban crisis, to the horror of colleagues; Leonov drops a cognac bottle on Suslov, and Khrushchev breaks the tension: "In our country, a breaking glass can only mean happiness."'
     n: '[[w.taubman-khrushchev]], 597. Made public: [[w.taubman-khrushchev]], 597 (2003). To check: Leonov, *Likholet''ye*, 71–73; William Taubman, interview with Nikolai Leonov (cited by [[w.taubman-khrushchev]], 597 n.82). Names: Khrushchev, Castro, Leonov, Suslov.'
     tags: [name:castro-fidel, name:khrushchev-nikita-s, name:nikolai-leonov, name:suslov-mikhail-a]
@@ -1102,7 +1103,7 @@ entries:
     date: '1963-05-02'
     place: pyongyang
     thread: china-four-cleanups
-    also: [china-foreign]
+    also: [china-foreign, korea]
     follows:
       - cal.1963-05-02.china-leadership-9
     c: 'Deng Xiaoping 邓小平, with Kang Sheng 康生 and Wu Xiuquan 伍修权, in talks with Kim Il Sung 金日成 at Pyongyang 平壤; returns to Peking 北京 May 4. At the second talk, May 3, Deng: this year''s agriculture fairly good; urban workers cut by 18 million, the wage bill by 5 billion; the people''s health much improved, but too many children, hence family planning; the Chinese are weighing Party rectification, trials this year, formal re-registration of members next year; the ''five-antis'' not ended with this round, rectification once every few years, ideology and literature and art also to be set in order.{1} Deng, Kang and Wu go to Korea secretly.{2}'
@@ -1518,7 +1519,7 @@ entries:
       - birmingham
       - nyc
     thread: king
-    also: [alabama-birmingham]
+    also: [alabama-birmingham, domestic-intelligence-wiretaps]
     follows:
       - cal.1963-05-03.alabama-birmingham
     c: 'King, from Birmingham, calls Clarence Jones in New York.{1} At 3:57 p.m., by the FBI''s wiretap log, Jones asks Levison to draft telegrams to the President and Robert Kennedy "within the hour." Levison''s draft, which King cannot use: "Will you permit this recrudescence of violence in Birmingham to threaten our lives and deny us our rights?"{2}'
@@ -1899,7 +1900,7 @@ entries:
     time: 1963-05-03T20:02Z
     place: washington
     thread: britain
-    also: [defense]
+    also: [defense, europe-and-the-alliance]
     c: 'Gore, after seeing Ball on the multilateral force and the NATO nuclear force, sees Kennedy from 4:02 to 4:30. By Greenhill''s account of May 6, Kennedy: with the Italian election, British participation more desirable than ever; he hopes London will state its position. Gore: the U.S. wants a treaty by September, Britain must go slow. Kennedy promises this week a paper on what Britain could put in, priced, for Macmillan to reflect on, and speaks of a 10–15 percent share. He reportedly had not realized that Macmillan reads the Nassau pledge as Polaris submarines for the NATO force, not the mixed-manned part.'
     n: '[FRUS 1961–63, XIII, doc. 194](https://history.state.gov/historicaldocuments/frus1961-63v13/d194) (and nn.1–2). Made public: FRUS 1961–63, XIII (1994). To check: the memoranda of Ball''s conversation with Gore, Central Files, Def 4 and Def 12 NATO (cited by FRUS 1961–63, XIII, doc. 194 n.2). See [[cal.1963-05-03.europe-and-the-alliance]]. Names: Gore, Ball, Kennedy, Greenhill, Macmillan.'
     tags: [name:ormsby-gore-david, name:ball-george-w, name:kennedy-john-f, name:greenhill-denis-a, name:macmillan-harold, a:place:london, a:polity:uk, a:place:nassau, a:polity:it]
@@ -2594,7 +2595,7 @@ entries:
     part_of: cal.1963-05-04.burma
     c: 'Department paper: Burma''s neutralism is deep; Ne Win is no more pro-Chinese than his predecessors, avoids provoking China from vulnerability, yet does not take its side on the Sino-Indian border or Laos; his Burmese Way to Socialism is Marxist but not Chinese-inspired, and he fights Communists. Xenophobia drove out the Ford and Asia Foundations and cut Fulbright. Domestic opposition could bring unrest and a Communist opening; hope moderates reform or replace the regime. No new direct approach now.'
     n: '[FRUS 1961–63, XXIII, doc. 56](https://history.state.gov/historicaldocuments/frus1961-63v23/d56) (the attachment, drafted by Dexter, cleared by Koren). Made public: FRUS 1961–63, XXIII (1994). Names: Ne Win.'
-    tags: [name:ne-win, a:polity:bu, a:polity:prc, a:polity:la]
+    tags: [name:ne-win, a:polity:bu, a:polity:prc, a:polity:la, i:polity:in]
   - id: cal.1963-05-04.yugoslavia
     when: May 4
     date: '1963-05-04'
@@ -2922,9 +2923,15 @@ entries:
     date: '1963-05-05'
     place: washington
     thread: intelligence
-    c: The CIA Inspector General, J. S. Earman, having surveyed the Technical Services Division, recommends ending its testing of drugs on unwitting persons; the program is then suspended pending a decision at the highest levels of the Agency.
-    n: '[[w.sen-church-final-report-book-ii]], 288 n.85a. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: J. S. Earman, memorandum, May 5, 1963 (cited by [[w.sen-church-final-report-book-ii]], 288 n.85a). Names: Earman. Check: the day of the suspension; the same report (155 & n.92) cites Earman''s memorandum for the record of Nov. 29, 1963, on it.'
+    c: The CIA Inspector General, J. S. Earman, having surveyed the Technical Services Division, recommends ending its testing of drugs on unwitting persons; the program is then suspended pending a decision at the highest levels of the Agency.{1} The Inspector General reports that the drug research is run in part through universities, hospitals and private research organizations so as to conceal the CIA's interest, key individuals being made witting.{2} The CIA's tests on unwitting subjects use the Bureau of Narcotics.{3}
+    n: '[[w.sen-church-final-report-book-ii]], 288 n.85a; [[w.sen-church-final-report-book-ii]], 58. Made public: the Church Committee''s final report, bk. II, Apr. 1976. Check: whether the Inspector General''s report the Committee cites at 58 is the May 5 memorandum. To check: J. S. Earman, memorandum, May 5, 1963 (cited by [[w.sen-church-final-report-book-ii]], 288 n.85a); CIA Inspector General''s Report, 1963 (cited by [[w.sen-church-final-report-book-ii]], 58 n.210). Names: Earman. Check: the day of the suspension; the same report (155 & n.92) cites Earman''s memorandum for the record of Nov. 29, 1963, on it.'
+    src:
+      c: e992c48e
+      rows:
+        - 'w.sen-church-final-report-book-ii 288 n.85a: 1'
+        - 'w.sen-church-final-report-book-ii 58: 2, 3'
     tags: [name:earman-j-s]
+    aliases: [cal.1963.intelligence-10]
   - id: cal.1963-05-06.testing
     when: May 6
     date: '1963-05-06'
@@ -5413,6 +5420,7 @@ entries:
     date: '1963-05-09'
     place: washington
     thread: italy
+    also: [european-community]
     part_of: cal.1963-05-09.italy
     c: 'Wilson: two in three want Britain in the Common Market, and far more want an integrated Europe in close partnership with the U.S. than independence of it; Soviet moderation in the Cuban crisis partly offset U.S. gains; the PCI''s stress on independence and the Sino-Soviet quarrel help it look reasonable. A DOXA (Gallup) poll: "yes" to being both Communist and Catholic up from 9 to 21 percent among right Socialists, 5 to 16 among Christian Democrats since 1953.'
     n: '[FRUS 1961–63, XXV, doc. 149](https://history.state.gov/historicaldocuments/frus1961-63v25/d149). Corrected from the Papers, doc. 149. Made public: FRUS 1961–63, XXV (2001). Names: Wilson.'
@@ -7351,7 +7359,7 @@ entries:
     part_of: cal.1963-05-13.south-asia
     c: 'Kennedy''s reasons to Macmillan: Indian support is essential to a non-nuclear balance in Asia; pushed too hard Nehru might harden on Pakistan, drop his confrontation with China or look to Soviet help. Air defense lends credibility to aid if attacked again, is cheap, least offends Pakistan, and buys time on hardware and an all-weather interceptor. Attack on Indian cities unlikely; a visible U.S.–British commitment deters it, and he could hardly stay out if it came. He shares London''s concern at the risks.'
     n: '[FRUS 1961–63, XIX, doc. 295](https://history.state.gov/historicaldocuments/frus1961-63v19/d295). Made public: FRUS 1961–63, XIX (1996). Names: Kennedy, Nehru, Macmillan. Check: the day; the place.'
-    tags: [name:kennedy-john-f, name:nehru-jawaharlal, name:macmillan-harold, a:polity:pk, a:polity:prc, a:place:london, a:polity:ussr]
+    tags: [name:kennedy-john-f, name:nehru-jawaharlal, name:macmillan-harold, a:polity:pk, a:polity:prc, a:place:london, a:polity:ussr, i:polity:in]
   - id: cal.1963-05-13.congo
     when: May 13
     date: '1963-05-13'
@@ -7873,7 +7881,7 @@ entries:
     part_of: cal.1963-05-14.cuba
     c: 'On the plan: a paragraph to explain wider aerial surveillance; if Cubans and Russians do not react, nothing can make them; question whether Soviets would answer in Berlin to a full quarantine. Sorensen adds announcing a state of war. Bundy wants peaceful observation from space stressed, and officials to speak of the Cuban threat; the Johnson–Nitze actions need a likely better Cuba. Ball: killing Soviets would force a response. Robert Kennedy: the Russians may force a choice on overflights, taking them to the UN after withdrawing. A paper on non-forcible Soviet attempts to end flights is ordered; the plan to be revised. Robert Kennedy recalls Khrushchev saying he would try to end the overflights. "Conclusions" heading on page ten struck.'
     n: '[FRUS 1961–63, XI, doc. 339](https://history.state.gov/historicaldocuments/frus1961-63v11/d339). Made public: FRUS 1961–63, XI (1996). Names: Johnson, Sorensen, Bundy, Ball, Robert Kennedy, Khrushchev, Nitze.'
-    tags: [name:johnson-u-alexis, name:sorensen-theodore-c, name:bundy-mcgeorge, name:ball-george-w, name:kennedy-robert-f, name:khrushchev-nikita-s, name:nitze-paul, a:place:berlin, a:polity:cu]
+    tags: [name:johnson-u-alexis, name:sorensen-theodore-c, name:bundy-mcgeorge, name:ball-george-w, name:kennedy-robert-f, name:khrushchev-nikita-s, name:nitze-paul, a:place:berlin, a:polity:cu, i:polity:ussr]
   - id: cal.1963-05-14.cuba-5
     when: May 14
     date: '1963-05-14'
@@ -8581,7 +8589,7 @@ entries:
     part_of: cal.1963-05-15.south-asia
     c: 'Macmillan on the air umbrella: far-reaching commitments, as when the French fleet''s move bound Britain in 1914; war with China might follow, or Indians claim a moral commitment; they doubt Nehru would agree, and Kashmir and non-alignment have reasserted themselves. Avoid any commitment until both have talked with Krishnamachari.'
     n: '[FRUS 1961–63, XIX, doc. 296](https://history.state.gov/historicaldocuments/frus1961-63v19/d296). Made public: FRUS 1961–63, XIX (1996). Names: Macmillan, Nehru, Krishnamachari.'
-    tags: [name:macmillan-harold, name:nehru-jawaharlal, name:krishnamachari-t-t, a:polity:uk, a:polity:prc, a:polity:fr]
+    tags: [name:macmillan-harold, name:nehru-jawaharlal, name:krishnamachari-t-t, a:polity:uk, a:polity:prc, a:polity:fr, i:polity:in]
   - id: cal.1963-05-15.south-asia-3
     when: May 15
     date: '1963-05-15'
@@ -9367,7 +9375,7 @@ entries:
     date: '1963-05-16'
     place: washington
     thread: antisubversion
-    also: [intelligence, black-nationalism]
+    also: [black-nationalism, domestic-intelligence]
     c: The Internal Security Division answers only that there is "insufficient evidence" to prosecute the Nation of Islam, saying nothing of further investigation. The FBI goes on investigating it for its "radical, semisecret and violent nature."
     n: '[[w.sen-church-final-report-book-iii]], 478 n.407. Made public: [[w.sen-church-final-report-book-iii]] (1976). To check: J. Walter Yeagley to the FBI Director, memorandum, May 16, 1963 (cited by [[w.sen-church-final-report-book-iii]], 478 n.407). Names: J. Walter Yeagley, Assistant Attorney General. Check: the place.'
     tags: [name:yeagley-j-walter]
@@ -9899,7 +9907,7 @@ entries:
     part_of: cal.1963-05-17.cambodia
     c: 'Sprouse lists Sihanouk''s touchiness: to a very small luncheon group, Sprouse among it, he says Britain has treated him discourteously, as in inviting him to Princess Alexandra''s wedding through its ambassador; he has not answered Macmillan''s February letter or received the ambassador; the British ambassador raised the unanswered letter with the Foreign Affairs minister before leaving in late April; he would not refuse Nkrumah''s Accra conference on the Sino-Indian conflict; he took de Gaulle''s request to drop guarantees without argument. He is to be minded, with MAAG and MIG questions ahead.'
     n: '[FRUS 1961–63, XXIII, doc. 105](https://history.state.gov/historicaldocuments/frus1961-63v23/d105) (The criticism of Britain was voiced to a very small luncheon group including Sprouse). Made public: FRUS 1961–63, XXIII (1994). Names: Sprouse, Sihanouk, Macmillan, Nkrumah, de Gaulle, Princess Alexandra.'
-    tags: [name:sprouse-philip-d, name:norodom-sihanouk, name:macmillan-harold, name:nkrumah-kwame, name:de-gaulle-charles, name:princess-alexandra, a:polity:uk, a:place:accra]
+    tags: [name:sprouse-philip-d, name:norodom-sihanouk, name:macmillan-harold, name:nkrumah-kwame, name:de-gaulle-charles, name:princess-alexandra, a:polity:uk, a:place:accra, i:polity:in]
     time_zone: Asia/Phnom_Penh
   - id: cal.1963-05-17.vietnam-pacification
     when: May 17
@@ -12418,7 +12426,7 @@ entries:
     also: [press]
     c: Asked at his news conference about talk in the Far East that Chiang may be preparing to invade the mainland, Kennedy says the 1954 treaty provides for very close consultation before any such action; it involves the U.S., which has given Formosa its views.
     n: 'The President''s News Conference, [1963 Pub. Papers 418](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=476) (May 22, 1963), at 422–23; [FRUS 1961–63, XXII, doc. 178](https://history.state.gov/historicaldocuments/frus1961-63v22/d178). Names: Kennedy, Chiang. Check: the place; the Papers head the item with none.'
-    tags: [name:kennedy-john-f, name:chiang-kai-shek, a:polity:roc]
+    tags: [name:kennedy-john-f, name:chiang-kai-shek, a:polity:roc, i:polity:prc]
   - id: cal.1963-05-22.civil-rights-bill
     when: May 22
     date: '1963-05-22'
@@ -12661,7 +12669,7 @@ entries:
     when: May 22
     date: '1963-05-22'
     place: washington
-    thread: intelligence
+    thread: domestic-intelligence-informants
     also: [civil-rights-organizations]
     c: Al Rosen of the FBI writes Alan H. Belmont that Julius Hobson, president of CORE in Washington, "has been a most effective source for this Bureau and has furnished a great deal of information concerning the planned activities of CORE."
     n: '[[w.garrow-fbi-and-martin-luther]], 13. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Al Rosen to Alan H. Belmont, "Civil Rights Matters," May 22, 1963, Civil Rights Policy File, series 44, Kennedy Library (cited by [[w.garrow-fbi-and-martin-luther]], 13 n.13). Names: Hobson, Rosen, Belmont.'
@@ -14651,7 +14659,7 @@ entries:
     when: May 26–29
     date: '1963-05-26'
     thread: china-polemic
-    also: [soviet-union, china-zhou-foreign]
+    also: [soviet-union, china-zhou-foreign, korea]
     follows:
       - cal.1963-05-26.china-leadership-6
     c: Zhou Enlai receives Kim Il Sung on a visit, May 26–29, and asks the Korean side's view of the draft of the Central Committee's reply to the CPSU Central Committee's letter of Mar. 30.{1}
@@ -14808,7 +14816,7 @@ entries:
     when: May 27
     date: '1963-05-27'
     thread: king
-    also: [civil-rights-the-executive]
+    also: [civil-rights-the-executive, domestic-intelligence-wiretaps]
     c: 'The FBI to Robert Kennedy, "Re: Sit Ins; Birmingham Alabama; Racial Matters," from a bugged talk: Clarence Jones to Levison, of the Baldwin meeting, one guest called Kennedy "the worst illustration of white arrogant liberalism"; Levison: a good description of the Attorney General.'
     n: '[[w.thomas-robert-kennedy]], 441. To check: FBI, "Re: Sit Ins; Birmingham Alabama; Racial Matters," May 27, 1963, Stanley Levison files, FBI (cited by [[w.thomas-robert-kennedy]], 441). See [[cal.1963-05-24.civil-rights-the-executive]]. Names: Robert Kennedy, Levison.'
     src:
@@ -14894,7 +14902,7 @@ entries:
     date: '1963-05-27'
     place: peking
     thread: china-liu
-    also: [china-zhou-foreign, china-foreign]
+    also: [china-zhou-foreign, china-foreign, korea]
     follows:
       - cal.1963-05-27.china-leadership-4
     c: Liu Shaoqi, with Zhou Enlai, Zhu De and Deng Xiaoping, holds talks with Kim Il Sung, general secretary of the Korean Workers' Party.{1}
@@ -15280,7 +15288,7 @@ entries:
     date: '1963-05-27'
     place: washington
     thread: civil-rights-the-executive
-    also: [intelligence]
+    also: [domestic-intelligence]
     c: Robert Kennedy wires the U.S. Attorneys of the South to make a survey of places where racial demonstrations are expected within thirty days and assess the situations in their districts, the FBI "asked to cooperate."{1}
     n: '[[w.sen-church-final-report-book-ii]], 83; [[w.sen-church-final-report-book-iii]], 490 n.460. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: Robert Kennedy to U.S. Attorneys, telegram, May 27, 1963 (cited by [[w.sen-church-final-report-book-ii]], 83). Names: Robert Kennedy. Check: the place.'
     src:
@@ -15359,7 +15367,7 @@ entries:
     thread: cuba
     also: [robert-kennedy]
     c: 'The NSC''s Standing Group on Cuba. McCone for economic hardship and sabotage, to bring the military to overthrow Castro; McNamara doubts sabotage, would study economic pressures.{3} Robert Kennedy: the United States "must do something against Castro, even though we do not believe our actions would bring him down."{4} McCone thinks operations would at least create a very high noise level; Bundy says the United States can still give "an impression of busyness"; McCone holds Khrushchev inspired Castro''s visit to "forestall any effort by the U.S. to negotiate with Castro."{5}'
-    n: '[FRUS 1961–63, XI, doc. 344](https://history.state.gov/historicaldocuments/frus1961-63v11/d344); [S. Rep. No. 94-465, 172 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=183). [[w.schlesinger-robert-kennedy-and-his]], 543; [[w.beschloss-crisis-years]], 595; [[w.freedman-kennedys-wars]], 239; [[w.freedman-kennedys-wars]], 236. See [[cal.1963-01-08.cuba]]. Names: McCone, McNamara, Robert Kennedy, Castro, Bundy, Khrushchev.'
+    n: '[FRUS 1961–63, XI, doc. 344](https://history.state.gov/historicaldocuments/frus1961-63v11/d344); [[w.sen-church-alleged-assassination-plots]], [172](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=183). [[w.schlesinger-robert-kennedy-and-his]], 543; [[w.beschloss-crisis-years]], 595; [[w.freedman-kennedys-wars]], 239; [[w.freedman-kennedys-wars]], 236. See [[cal.1963-01-08.cuba]]. Names: McCone, McNamara, Robert Kennedy, Castro, Bundy, Khrushchev.'
     src:
       c: 59c25c4f
       rows:
@@ -15956,7 +15964,7 @@ entries:
     date: '1963-05-29'
     place: wuhan
     thread: china-mao-foreign
-    also: [soviet-union, china-foreign]
+    also: [soviet-union, china-foreign, korea]
     follows:
       - cal.1963-05-29.china-leadership-4
       - cal.1963-05-29.china-leadership-8
@@ -15998,7 +16006,7 @@ entries:
     date: '1963-05-29'
     place: wuhan
     thread: china-polemic
-    also: [soviet-union]
+    also: [soviet-union, korea]
     follows:
       - cal.1963-05-29.china-leadership
     c: Wuhan. Eight a side, the Chinese drafters and the Koreans, go through the reply paragraph by paragraph, in the afternoon and evening. For the Chinese, Wu Lengxi, Wu Xiuquan, Wang Renzhong, Yao Zhen, Fan Ruoyu, Wang Li, Kang Sheng and Ambassador Hao Deqing; for the Koreans five named, the ambassador and two interpreters. The Koreans' many points are for the Chinese to weigh and not to be altered on the spot; the unclear wording is explained, and many are accepted.
@@ -16133,7 +16141,7 @@ entries:
       - peking
       - wuhan
     thread: china-liu
-    also: [soviet-union, china-foreign]
+    also: [soviet-union, china-foreign, korea]
     c: Peking to Wuhan.{1} Liu Shaoqi flies with Kim Il Sung to Wuhan, where they lodge at the Baihua Hotel, Buildings 1 and 2, by the East Lake.{2} Deng Xiaoping takes the drafters in another plane; they lodge in Buildings 3 and 4. Mao is at the Hubin villa, rebuilt in 1959 as a tall stone house joined to an indoor swimming pool.{3}
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 569 ("on the 28th"; the Hubin villa (湖滨别墅)). Made public: 1999. Check: the day: Wu has "the 28th" (569); the flight is May 29 by Yang''s diary (Kim Il Sung''s party, 9 a.m. from Peking, II, 282–83), Deng''s nianpu (III, 1759) and the Liu nianpu (see [[cal.1963-05-29.china-leadership]]). This entry may duplicate [[cal.1963-05-29.china-leadership]] and [[cal.1963-05-29.china-leadership-8]] in part. See [[cal.1963-05-26.china-leadership-2]]. Names: Liu Shaoqi, Kim Il Sung, Deng Xiaoping, Mao Zedong. Check: Liu Shaoqi''s chronology has Liu fly to Wuhan May 29 (patch b15b-liu-1963-69, a cite on [[cal.1963-05-29.china-leadership]]).'
     src:
@@ -16462,7 +16470,7 @@ entries:
     when: May 29
     date: '1963-05-29'
     place: washington
-    thread: intelligence
+    thread: domestic-intelligence
     also: [conservative-movement]
     c: Baumgardner writes Sullivan that the FBI "checked into the background" of the John Birch Society because of its "scurrilous attack" on President Eisenhower and other high officials. In the 1950s the Bureau had passed information on the Society to the White House for that attack.
     n: '[[w.sen-church-final-report-book-ii]], 7–8, 50 n.145; [[w.sen-church-final-report-book-iii]], 455 n.329. Made public: [[w.sen-church-final-report-book-ii]] (1976). To check: F. J. Baumgardner to William C. Sullivan, May 29, 1963 (cited by [[w.sen-church-final-report-book-ii]], 8 n.27, 50 n.145). Names: Baumgardner, Sullivan, Eisenhower. Check: the place.'
@@ -16547,7 +16555,7 @@ entries:
     date: '1963-05-30'
     place: wuhan
     thread: china-polemic
-    also: [soviet-union, china-mao-foreign]
+    also: [soviet-union, china-mao-foreign, korea]
     c: 'Wuhan, the Hubin villa. Mao''s second talk with Kim Il Sung, the two delegations present, Kim speaking first. He has read the paper several times, finds it good and strong, its spirit to carry the revolution through; it will help to win the middle, and the right cannot sweep it aside. Mao: the aim is to win the middle and leave the right unable to refute; the paper has much pepper and little sugar. Kim: no problem of principle, but how great the shock when it appears; both pepper and sugar; the middle parties and the nationalist states, to be won, and the right will still call China sectarian, nationalist, Trotskyist.{1} Deng Xiaoping and Liu Shaoqi attend with Mao.{2}'
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 572–74 ("the second day (May 30)"; Kim: the paper "a very strong document"; Mao: "they will not be able to fasten revisionism and right opportunism on us"; the points of the Korean delegation noted down for Deng Xiaoping''s later discussion); [[w.deng-xiaoping-nianpu-1904]], III, 1759 (May 30, 1963; the second of the two meetings with Kim Il Sung at which Deng accompanies Mao with Liu Shaoqi); [[w.deng-xiaoping-nianpu-1904]], III, 1759; [[w.kang-sheng-nianpu]], 318. Made public: 1999. Names: Mao Zedong, Kim Il Sung, Deng Xiaoping, Liu Shaoqi.'
     src:
@@ -16729,7 +16737,7 @@ entries:
       - cal.1963-05-29.finland
     c: 'Rowan, without instructions, asks Max Jakobson, chief of the Foreign Office''s political section, the timing and purpose of Kekkonen''s speech: part of the Finnish press stresses that it came after Khrushchev''s Balkan proposal and the Ottawa NATO meeting. Jakobson: unrelated to Khrushchev; Kekkonen had long meant to speak, decided in Yugoslavia to do it soon, and, with Nilsson''s Soviet visit showing no test-ban agreement in sight, did; he waited past Ottawa so as not to seem to sway Denmark and Norway, knowing "some might think speech indicated collusion with Russians," and expecting "no tangible results."'
     n: '[FRUS 1961–63, XVI, doc. 241](https://history.state.gov/historicaldocuments/frus1961-63v16/d241) (the source to be protected). Made public: FRUS 1961–63, XVI (1994). See [[cal.1963-05-29.finland]]. Names: Rowan, Jakobson, Kekkonen, Khrushchev, Nilsson.'
-    tags: [name:rowan-carl-t, name:kekkonen-urho, name:khrushchev-nikita-s, name:max-jakobson, name:nilsson-torsten, a:place:ottawa, a:polity:yu, a:polity:dk, a:polity:no]
+    tags: [name:rowan-carl-t, name:kekkonen-urho, name:khrushchev-nikita-s, name:max-jakobson, name:nilsson-torsten, a:place:ottawa, a:polity:yu, a:polity:dk, a:polity:no, i:polity:ussr]
   - id: cal.1963-05-30.finland-3
     when: May 30
     date: '1963-05-30'
@@ -16786,7 +16794,7 @@ entries:
     when: May 31
     date: '1963-05-31'
     thread: king
-    also: [civil-rights-the-executive]
+    also: [civil-rights-the-executive, domestic-intelligence-wiretaps]
     c: 'The FBI reports to Robert Kennedy King''s talk with Levison, overheard on the Bureau''s tap on Levison: ask to see the President; if refused, Birmingham''s tactics in other cities.{1} At Kennedy''s request the account goes to the President within hours.{2} King had wired May 30 for a conference with both.{3} June 1, Lee White: no meeting for at least a week.{4} Hoover himself calls Kennedy to relay the New York office''s report.{5}'
     n: '[[w.garrow-bearing-the-cross]], 264–65; [[w.branch-parting-the-waters]], 816; [[w.thomas-robert-kennedy]], 249 (King to Levison, May 30: "The threat may itself so frighten the president that he will have to do something"; Robert Kennedy told the next day); [[w.sen-church-final-report-book-iii]], 93; [[w.garrow-fbi-and-martin-luther]], 60. Check: Branch, 816: King''s telegrams of May 30 ask an audience "to avert an unnecessary national calamity"; Hoover''s couriers warn of King''s hope "to put so much pressure on the President that he will have to sign an Executive Order," made with a "secret member of the Communist Party"; Lee White declines, the President too busy. To check: FBI New York file 100-111180-7-435A, May 28, 1963, FBI file 100-111180-7-435A (cited by [[w.garrow-bearing-the-cross]], 265 n.38); Director to Robert Kennedy and to Kenneth O''Donnell, May 31, 1963, FBI file 100-106670-127, 129; King to Kennedy, May 30, 1963, White House Central Files 363, Kennedy Library; Lee White to King, June 1, 1963, White House Central Files 363, Kennedy Library; FBI New York file 100-111180-9-185A, June 1, 1963; SAC New York to Director, June 4, 1963, FBI file 100-111180-9-185A; 100-106670-132X2 (cited by [[w.garrow-bearing-the-cross]], 265 n.39). Made public: Check; Garrow had the FBI''s files under the Freedom of Information Act ([[w.garrow-bearing-the-cross]], 627). Names: Robert F. Kennedy, King, Levison, Kennedy, White, Hoover.'
     src:
@@ -17292,49 +17300,6 @@ entries:
       rows:
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 284: all'
     tags: [a:polity:rvn]
-  - id: cal.1963-05.soviet-union
-    when: May
-    date: 1963-05
-    thread: soviet-union
-    c: 'Late spring.{1} Kozlov, once thought Khrushchev''s successor, suffers a major stroke.{2} Khrushchev to his son: "I''ve gotten old"; he means to stay on to the Twenty-third Congress. Khrushchev also doubts each possible successor and talks of retiring.{3}'
-    n: '[[w.fursenko-khrushchevs-cold-war]], 529; [[w.khrushchev-1964-stenogrammy]], 364 (the Fourth Chief Directorate''s report, read to the plenum of Nov. 16, 1964: a haemorrhage in the brain, Apr. 11, 1963); [[w.macfarquhar-origins-of-the-cultural]], III, 357 (Kozlov put out of politics on Apr. 11 by a severe stroke or heart attack, a day after calling a Presidium meeting in Khrushchev''s absence; Conquest and Beschloss find no proof of foul play); [FRUS 1961–63, V, doc. 326](https://history.state.gov/historicaldocuments/frus1961-63v05/d326) (para. 12, Kozlov''s illness). [[w.beschloss-crisis-years]], 585; [[w.luthi-sino-soviet-split]], 256 (a debilitating stroke on Apr. 11 removes Kozlov, who after the Caribbean humiliation had begun to stake out his own pro-Chinese, anti-American positions). Check: the day. Check: the medical report read to the plenum of Nov. 16, 1964 dates the stroke Apr. 11, 1963 ([[w.khrushchev-1964-stenogrammy]], 364); [[w.schattenberg-brezhnev]], 163, has a heart attack in April 1963. Check: Beschloss, 585, puts the seizure within a day of *Pravda*''s announcement of Apr. 10, called a heart attack by some and a stroke by others, and has Kozlov die 21 months later. Check: [[w.luthi-sino-soviet-split]], 256, dates Kozlov''s stroke Apr. 11. To check: Sergei Khrushchev, *Khrushchev on Khrushchev* (1990), 30–32 (cited by [[w.fursenko-khrushchevs-cold-war]], 529 n.1); [[w.conquest-russia-after-khrushchev]], 114–17 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 357 n.58a). Names: Kozlov, Khrushchev.'
-    src:
-      c: 898d613d
-      rows:
-        - 'w.fursenko-khrushchevs-cold-war 529: 1, 2, 3'
-        - 'via w.fursenko-khrushchevs-cold-war 529 n.1: 1, 2, 3'
-        - 'w.khrushchev-1964-stenogrammy 364: 2'
-        - 'w.macfarquhar-origins-of-the-cultural III, 357: 1, 2'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 357 n.58a: 1, 2'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 357 n.58b: 1, 2'
-        - 'w.beschloss-crisis-years 585: 1, 2, 3'
-        - 'w.luthi-sino-soviet-split 256: 2'
-    tags: [name:kozlov-frol-r, name:khrushchev-nikita-s, ok:fields-at]
-    variants:
-      - unit: '1'
-        witness: w.khrushchev-1964-stenogrammy
-        reads: 11 апреля 1963 года
-        at: '364'
-      - unit: '2'
-        witness: w.schattenberg-brezhnev
-        reads: a heart attack
-        at: '163'
-      - unit: '1'
-        witness: w.macfarquhar-origins-of-the-cultural
-        reads: Apr. 11, 1963
-        at: III, 357 n.58
-  - id: cal.1963-05.soviet-union-4
-    when: May
-    date: 1963-05
-    thread: soviet-union
-    part_of: cal.1963-05.soviet-union
-    c: 'Khrushchev confides to his son Sergei that Shelepin is not ready, Podgorny "narrow" and Brezhnev unsuited, nicknamed "the ballerina" in Dnepropetrovsk because "anyone who wants to can turn him around"; he has never before talked of Presidium personnel with his son.{4} That evening Khrushchev says his strength is not what it was: he will carry the torch until the Twenty-third Congress and then resign, for at sixty one "no longer" thinks about the future and it is time to baby-sit the grandchildren.{5}'
-    n: '[[w.taubman-khrushchev]], 614. To check: [[w.khrushchev-khrushchev-on-khrushchev]], 30–32 (cited by [[w.taubman-khrushchev]], 614 n.156). Names: Khrushchev, Shelepin, Podgorny.'
-    src:
-      c: 629dd034
-      rows:
-        - 'w.taubman-khrushchev 614: 4, 5'
-    tags: [name:khrushchev-nikita-s, ok:fields-time, ok:fields-place, a:place:dnepropetrovsk, name:shelepin-aleksandr-n, name:podgorny-nikolai-v]
   - id: cal.1963-05.alabama-birmingham
     when: May, early
     date: 1963-05
@@ -17522,7 +17487,7 @@ entries:
     date: '1963-05-31'
     place: wuhan
     thread: china-foreign
-    also: [soviet-union]
+    also: [soviet-union, korea]
     c: Kim Il Sung leaves Wuhan for home.
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 574 ("on May 31"). Made public: 1999. Names: Kim Il Sung.'
     src:
@@ -17697,7 +17662,7 @@ entries:
     also: [cambodia]
     c: 'Chen Yi 陈毅 and his wife Zhang Qian 张茜 give a banquet for the envoys of Indonesia, Burma, Cambodia and the DRV, thanking the four countries for their welcome of Liu Shaoqi 刘少奇 and Wang Guangmei 王光美; he speaks: the joint statements and communique are important international documents; the five countries back the Laotian people and the people of South Vietnam against the United States, and Sukarno''s call for a second Asian-African conference; thanks them for their support on Taiwan, the UN seat and the Sino-Indian boundary.'
     n: '[[w.chen-yi-nianpu]], 968–69. The words: 晚上 (968–69). Names: Chen Yi, Liu Shaoqi, Sukarno, Zhang Qian, Wang Guangmei.'
-    tags: [polity:prc, polity:id, polity:bu, polity:kh, polity:drv, name:chen-yi, name:liu-shaoqi, name:sukarno, ok:fields-place, name:wang-guangmei, name:zhang-qian, a:polity:id, a:polity:bu, a:polity:kh, a:polity:rvn, a:polity:us, a:polity:roc, a:polity:la]
+    tags: [polity:prc, polity:id, polity:bu, polity:kh, polity:drv, name:chen-yi, name:liu-shaoqi, name:sukarno, ok:fields-place, name:wang-guangmei, name:zhang-qian, a:polity:id, a:polity:bu, a:polity:kh, a:polity:rvn, a:polity:us, a:polity:roc, a:polity:la, i:polity:in]
     time_range:
       - 1963-05-31T11:00Z
       - 1963-05-31T14:00Z
@@ -17963,7 +17928,7 @@ entries:
   - id: cal.1963-05.japan-2
     when: May, early
     date: 1963-05
-    at: after 1963-05-01
+    at: before 1963-05-01
     thread: japan
     also: [china-economy, trade-world]
     c: Shukutani Eiichi 宿谷荣一 and Oshikawa Toshio 押川俊夫 return to Japan and at once begin to collect exhibits for the Japanese Industrial Exhibition. Entries come in from Hokkaido to Kyushu.
@@ -17991,18 +17956,10 @@ entries:
     c: Congo (Brazzaville). Massamba-Débat gives up his post as Minister of Planning, reportedly as a result of his opposition to the increasingly authoritarian nature of Youlou's regime.
     n: '[[w.keesings-contemporary-archives]], 19659 (the Keesing''s spelling is "Massemba-Débat"). Names: Massamba-Débat, Youlou. Check: the day.'
     tags: [name:massamba-debat, name:youlou, ok:fields-place, a:polity:cg, a:place:brazzaville]
-  - id: cal.1963-05.canada
-    when: May
-    date: 1963-05
-    thread: canada
-    also: [defense]
-    c: By May 22, Canada's House debates defense; Pearson's government wins a vote of confidence by 11.
-    n: '[FRUS 1961–63, XIII, doc. 450](https://history.state.gov/historicaldocuments/frus1961-63v13/d450). See [[cal.1963-05-22.canada-3]]. Names: Pearson. Check: the day.'
-    tags: [name:pearson-lester-b, a:polity:ca]
   - id: cal.1963-05.latin-america
     when: May, early
     date: 1963-05
-    at: before 1963-05-11
+    at: before 1963-05-01
     place: washington
     thread: latin-america
     also: [soviet-union, cuba]
@@ -18110,7 +18067,7 @@ entries:
   - id: cal.1963-05.desegregation-public-places
     when: May, late
     date: 1963-05
-    at: after 1963-05-20
+    at: before 1963-05-21
     thread: desegregation-public-places
     c: Greenville, South Carolina. Within a week or ten days of the Supreme Court's ruling against it, the mayor and council repeal the city's ordinances to comply, as Ashmore tells it.
     n: '[[w.civil-rights-rules-hearings-hr-7152]], 442 (Ashmore, Jan. 23, 1964). See [[cal.1963-05-20.court]]. Names: Ashmore. Check: the day.'
@@ -18158,7 +18115,7 @@ entries:
     n: '[FRUS 1961–63, VII, doc. 289](https://history.state.gov/historicaldocuments/frus1961-63v07/d289) (n.2). Made public: FRUS 1961–63, VII (1995). See [[cal.1963-06-08.testing]]. Names: Kennedy, Macmillan, Khrushchev.'
     tags: [name:kennedy-john-f, name:macmillan-harold, name:khrushchev-nikita-s, a:place:moscow]
   - id: cal.1963-05.soviet-union-2
-    when: May, late
+    when: May, late, before the 29th
     date: 1963-05
     at: before 1963-05-29
     thread: soviet-union
@@ -18387,7 +18344,7 @@ entries:
     date: '1963-05-31'
     place: paris
     thread: europe-and-the-alliance
-    also: [economy, france]
+    also: [economy, france, balance-of-payments]
     c: 'Paris. Ball, meeting the ambassadors to Europe, on the balance of payments: natural forces (European inflation, slower growth) may bring equilibrium in four or five years, but the U.S. must look hard at easing the burden of its forces in Europe and be very firm on it within a year or two, the French force de frappe and submarines complicating it. Redeployment, if at all, without loss of combat effectiveness or undue political trouble, perhaps in logistic support; European help could make cuts needless.'
     n: '[FRUS 1961–63, VII–IX, microfiche supp., doc. 360](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d360) (the record not cleared by Ball; circulated Sept. 3 by Read). Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). Names: Ball. Check: the hour.'
     tags: [name:ball-george-w, a:place:paris]
@@ -18516,18 +18473,10 @@ entries:
       - 'Ben Allen (recollection, 1977): Vivian Malone made good grades and "wasn''t the type to try to lord it over people"; nothing barred her ([[w.carter-politics-of-rage-1995]], 131).'
       - 'Ben Allen (recollection, 1977): "I had a gut feeling" that Vivian Malone was going to "break the color barrier in the state of Alabama" ([[w.carter-politics-of-rage-1995]], 132).'
     tags: [name:frank-rose, name:malone-vivian, name:hood-james-a, name:wallace-george-c, name:lingo-albert-j, name:willie-b-painter, name:ben-allen, state:al]
-  - id: cal.1963-05.angola
-    when: May
-    date: 1963-05
-    thread: angola
-    also: [intelligence, africa]
-    c: State approves help for a delegation of Holden Roberto's government in exile to attend the meeting at Addis Ababa before the founding of the OAU.
-    n: '[FRUS 1964–68, XXIV, doc. 442](https://history.state.gov/historicaldocuments/frus1964-68v24/d442) (INR summary; the form of help not declassified). Made public: FRUS 1964–68, XXIV (1999). Names: Roberto. Check: the day of the decision.'
-    tags: [name:holden-roberto, ok:fields-place, a:place:addis-ababa]
   - id: cal.1963-05.soviet-union-leadership
     when: May, late
     date: 1963-05
-    at: after 1963-05-20
+    at: before 1963-05-21
     place: bucharest
     thread: soviet-union-leadership
     also: [romania, comecon]
@@ -18570,7 +18519,7 @@ entries:
   - id: cal.1963-05.alabama-schools-2
     when: May, late
     date: 1963-05
-    at: after 1963-05-20
+    at: before 1963-05-21
     place: tuscaloosa
     thread: alabama-schools
     also: [alabama]
@@ -18591,7 +18540,7 @@ entries:
   - id: cal.1963-05.press-and-broadcasting
     when: May, mid
     date: 1963-05
-    at: after 1963-05-10
+    at: before 1963-05-11
     thread: press
     also: [alabama]
     c: A researcher for the filmmaker Robert Drew proposes to Robert Kennedy a cinéma vérité account of the crisis over the schoolhouse door; after checking with the White House and seeing one of Drew's films, Kennedy agrees, with the right to review the film before it airs.
@@ -18602,7 +18551,7 @@ entries:
     date: 1963-05
     at: before 1963-05-21
     place: montgomery
-    thread: intelligence
+    thread: antisubversion
     also: [alabama]
     c: A conference committee strips the Peace Commission of subpoena and contempt powers but keeps its power to expose.
     n: '[[w.carter-politics-of-rage-1995]], 231–32. To check: *Birmingham News*, May 25, 1963 (cited by [[w.carter-politics-of-rage-1995]], 232 n.18).'
@@ -18743,14 +18692,6 @@ entries:
     c: 'Dobrynin tells Chester Bowles that without a test ban now "it would be tragic and the rift would last for many years": perhaps they could agree on a "lump sum" of inspections, "say, twenty-five or twenty-seven over a period of five years."'
     n: '[[w.beschloss-crisis-years]], 596. Made public: [[w.beschloss-crisis-years]] (1991). To check: Chester Bowles, oral history (cited by [[w.beschloss-crisis-years]], 596). Names: Dobrynin, Bowles. Check: the day.'
     tags: [name:dobrynin-anatoly, name:bowles-chester]
-  - id: cal.1963-05.china-mao-10
-    when: May
-    date: 1963-05
-    thread: china-mao
-    also: [china-leadership]
-    c: By May 17, in a circular to all provincial and local party branches, "On Class and Class Struggle", Mao warns that a lack of ideological vigilance will lead to revisionism at home and in the end to the restoration of capitalism.
-    n: '[[w.luthi-sino-soviet-split]], 242. Made public: [[w.luthi-sino-soviet-split]], 242 (2008). To check: Mao Zedong, "On Class and Class Struggle," reprinted by the Jiangsu Provincial Party on May 17, 1963, Jiangsu Sheng Dang''anguan [Jiangsu Provincial Archive] (JSSDAG) 3011, zhang 1030, 1–2a (cited by [[w.luthi-sino-soviet-split]], 242 n.172). Names: Mao Zedong.'
-    tags: [name:mao-zedong, ok:fields-at]
   - id: cal.1963-05.iran
     when: May
     date: 1963-05
@@ -18792,22 +18733,6 @@ entries:
     c: A member of the Republican National Committee, a close friend of Rockefeller, writes privately that after hundreds of talks across the country an overwhelming share say they could not support Rockefeller for the nomination or vote for the Governor, women more definitely; whether time will change it, the writer cannot say.
     n: '[[w.novak-agony-of-the-g]], 148. Names: Rockefeller. Check: the writer, whom Novak does not name.'
     tags: [name:rockefeller-nelson]
-  - id: cal.1963-05.goldwater-5
-    when: May
-    date: 1963-05
-    thread: goldwater
-    also: [elections-1964]
-    c: 'Less than a week after the wedding a friend tells Goldwater of a real chance at the nomination for the first time. Goldwater''s face clouds: "Don''t say that. Please don''t say that."'
-    n: '[[w.novak-agony-of-the-g]], 155; [[w.perlstein-before-the-storm]], 198. Names: Goldwater.'
-    tags: [name:goldwater-barry-m]
-  - id: cal.1963-05.elections-1964-9
-    when: May
-    date: 1963-05
-    thread: elections-1964
-    also: [republican-party]
-    c: 'Scott, in private: the confusion will end by Aug. 1, party leaders and contributors of the big Eastern States to meet and choose Rockefeller if the furor fades, else Romney or Scranton; Goldwater''s nomination ruled out. A good many old hands agree.'
-    n: '[[w.novak-agony-of-the-g]], 155–56. Names: Scott, Rockefeller, Romney, Scranton, Goldwater.'
-    tags: [name:scott-hugh-d-jr, name:rockefeller-nelson, name:romney-george-w, name:scranton-william-w, name:goldwater-barry-m, ok:fields-place]
   - id: cal.1963-05.goldwater-6
     when: May
     date: 1963-05
@@ -18831,6 +18756,8 @@ entries:
     place: manchester
     thread: labor
     also: [press]
+    follows:
+      - cal.1963-05.crime-and-hijacking
     c: 'After Hoffa and five others are indicted for jury tampering, William Loeb of the Manchester *Union-Leader*, lent $500,000 from the Teamsters'' pension fund five weeks before, writes a flaming editorial on the "persecution" of Hoffa: "The fight of James Hoffa against the Kennedys is becoming the fight of all Americans who want to stay free men and women."'
     n: '[[w.schlesinger-robert-kennedy-and-his]], 281. To check: [[w.sheridan-fall-and-rise-of]], 280 (cited by [[w.schlesinger-robert-kennedy-and-his]], 281 n.86). See [[cal.1963-05.crime-and-hijacking]]. Names: Loeb, Hoffa, Kennedy, Robert Kennedy. Check: the day of the editorial and of the loan.'
     tags: [name:william-loeb, name:hoffa-james-r, state:nh, city:manchester, ok:fields-at, name:kennedy-john-f, name:kennedy-robert-f, a:place:manchester]
@@ -18924,3 +18851,80 @@ entries:
     c: Lansdale retires unwillingly, and the post of Assistant Secretary of Defense for special operations is abolished.
     n: '[[w.schoultz-that-infernal-little-cuban]], 188. Check: the day. Names: Lansdale.'
     tags: [name:lansdale-edward-g, a:polity:cu]
+  - id: cal.1963.court-2
+    when: May
+    date: 1963-05
+    thread: court
+    also: [civil-rights-bill]
+    c: 'In Wright v. Georgia, the Supreme Court holds that a city could not arrest and prosecute Negroes peaceably seeking to use its facilities: the "possibility of disorder by others" cannot justify exclusion.'
+    n: '[[w.hr-rep-88-914]], pt. 2, 15. Check: the day. To check: 373 U.S. 284 (cited by [[w.hr-rep-88-914]], pt. 2, 15). Check: the month.'
+  - id: cal.1963.soviet-union-8
+    when: May
+    date: 1963-05
+    thread: soviet-union
+    also: [intelligence]
+    c: The Soviets try and execute Penkovsky, who had given American and British intelligence information on Soviet missile forces and technology since 1961.
+    n: '[FRUS 1964–68, X, doc. 13](https://history.state.gov/historicaldocuments/frus1964-68v10/d13) (n.2). See [[cal.1962-10-22.intelligence-2]]. Names: Penkovsky. Check: the days; the note also puts the arrest in 1963, the calendar has it Oct. 22, 1962. Check: the month.'
+    tags: [name:oleg-penkovsky, a:polity:uk]
+  - id: cal.1963-05.angola
+    when: May, before the 22nd
+    date: 1963-05
+    at: before 1963-05-22
+    thread: angola
+    also: [intelligence, africa]
+    c: State approves help for a delegation of Holden Roberto's government in exile to attend the meeting at Addis Ababa before the founding of the OAU.
+    n: '[FRUS 1964–68, XXIV, doc. 442](https://history.state.gov/historicaldocuments/frus1964-68v24/d442) (INR summary; the form of help not declassified). Made public: FRUS 1964–68, XXIV (1999). Names: Roberto. Check: the day of the decision.'
+    tags: [name:holden-roberto, ok:fields-place, a:place:addis-ababa]
+  - id: cal.1963-05.canada
+    when: May, by the 22nd
+    date: 1963-05
+    at: before 1963-05-23
+    thread: canada
+    also: [defense]
+    c: By May 22, Canada's House debates defense; Pearson's government wins a vote of confidence by 11.
+    n: '[FRUS 1961–63, XIII, doc. 450](https://history.state.gov/historicaldocuments/frus1961-63v13/d450). See [[cal.1963-05-22.canada-3]]. Names: Pearson. Check: the day.'
+    tags: [name:pearson-lester-b, a:polity:ca]
+  - id: cal.1963-05.china-mao-10
+    when: May, by the 17th
+    date: 1963-05
+    at: before 1963-05-18
+    thread: china-mao
+    also: [china-leadership]
+    c: By May 17, in a circular to all provincial and local party branches, "On Class and Class Struggle", Mao warns that a lack of ideological vigilance will lead to revisionism at home and in the end to the restoration of capitalism.
+    n: '[[w.luthi-sino-soviet-split]], 242. Made public: [[w.luthi-sino-soviet-split]], 242 (2008). To check: Mao Zedong, "On Class and Class Struggle," reprinted by the Jiangsu Provincial Party on May 17, 1963, Jiangsu Sheng Dang''anguan [Jiangsu Provincial Archive] (JSSDAG) 3011, zhang 1030, 1–2a (cited by [[w.luthi-sino-soviet-split]], 242 n.172). Names: Mao Zedong.'
+    tags: [name:mao-zedong, ok:fields-at]
+  - id: cal.1963-05.elections-1964-9
+    when: May, after the 4th
+    date: 1963-05
+    at: after 1963-05-04
+    thread: elections-1964
+    also: [republican-party]
+    follows:
+      - cal.1963-05-04.elections-1964
+    c: 'Scott, in private: the confusion will end by Aug. 1, party leaders and contributors of the big Eastern States to meet and choose Rockefeller if the furor fades, else Romney or Scranton; Goldwater''s nomination ruled out. A good many old hands agree.'
+    n: '[[w.novak-agony-of-the-g]], 155–56. Names: Scott, Rockefeller, Romney, Scranton, Goldwater.'
+    tags: [name:scott-hugh-d-jr, name:rockefeller-nelson, name:romney-george-w, name:scranton-william-w, name:goldwater-barry-m, ok:fields-place]
+  - id: cal.1963-05.goldwater-5
+    when: May, by the 10th
+    date: 1963-05
+    at: before 1963-05-11
+    thread: goldwater
+    also: [elections-1964]
+    follows:
+      - cal.1963-05-04.elections-1964
+    c: 'Less than a week after the wedding a friend tells Goldwater of a real chance at the nomination for the first time. Goldwater''s face clouds: "Don''t say that. Please don''t say that."'
+    n: '[[w.novak-agony-of-the-g]], 155; [[w.perlstein-before-the-storm]], 198. Names: Goldwater.'
+    tags: [name:goldwater-barry-m]
+  - id: cal.1963-05.soviet-union-4
+    when: May
+    date: 1963-05
+    thread: soviet-union
+    follows:
+      - cal.1963-05.soviet-union
+    c: 'Khrushchev confides to his son Sergei that Shelepin is not ready, Podgorny "narrow" and Brezhnev unsuited, nicknamed "the ballerina" in Dnepropetrovsk because "anyone who wants to can turn him around"; he has never before talked of Presidium personnel with his son.{4} That evening Khrushchev says his strength is not what it was: he will carry the torch until the Twenty-third Congress and then resign, for at sixty one "no longer" thinks about the future and it is time to baby-sit the grandchildren.{5}'
+    n: '[[w.taubman-khrushchev]], 614. To check: [[w.khrushchev-khrushchev-on-khrushchev]], 30–32 (cited by [[w.taubman-khrushchev]], 614 n.156). Names: Khrushchev, Shelepin, Podgorny.'
+    src:
+      c: 629dd034
+      rows:
+        - 'w.taubman-khrushchev 614: 4, 5'
+    tags: [name:khrushchev-nikita-s, ok:fields-time, ok:fields-place, a:place:dnepropetrovsk, name:shelepin-aleksandr-n, name:podgorny-nikolai-v]

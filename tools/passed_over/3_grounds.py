@@ -8,11 +8,11 @@ RES=re.compile(r'(?i)cal\.\d{4}|\balready\b|(?<!not )(?<!not yet )\bentered\b|(?
 SPAN=re.compile(r'(?i)(outside|before|after|beyond|predates|past)[^.;]{0,30}\bspan\b|outside (R1|C3)|out of the (brief|span)[^.;]{0,20}(before|after)|before (Jan\. 1, )?1960|after (Jan\. (19|20), )?19(69|70)')
 VALID=re.compile(r'(?i)later (account|judg|recollection|view|comment|commentary|reflection)|retrospect|historian\'s|author\'s (own )?(judg|comment|view|reading|analysis|opinion)|covering (note|paper|letter|memo)|transmittal|\b(a )?meal\b|\bweather\b|C16|\bgloss\b|C11|cut short|\bsports?\b(?! writer)|entertainment|\bRenmin\b.{0,40}(workshop|commune)|not borne out|does not (treat|give|support)|not (on|in) the page')
 KINDS=[ # key, regex, rule
- ('private',r'(?i)private|social|family|personal|health|drink|trivia|courtship|household|\boff the job','C5 [f2e4]'),
+ ('private',r'(?i)private|social|family|personal|health|drink|trivia|courtship|household|\boff the job','C5 [bf02]'),
  ('minor',r'(?i)\bminor\b|below the (level|calendar)|too (small|minor|slight)|routine|ceremon|courtesy|incidental|passing|detail\b|marginal|not significant|of no moment|lacking substance','C10 [956b]'),
  ('brief',r'(?i)out of (the )?(brief|scope)|outside (the )?(brief|scope)|no bearing|not (Washington|U\.?S\.?|American)|outside R18|no thread|not in scope','C3 [a8f3]'),
- ('kind',r'(?i)correspondent|internal|editorial|\bcolumns?\b|prank|no business|reporter|not events?\b|not say (it|they) w|no public|private citizen|no act\b|not an (act|event)|no event|mere|remark|analysis|attitude|mood|figure|statistic|forecast|\bopinion\b|journalism|press|\bcomment|\bplan\b|condition|no decision|no action|only (referred|mentioned|a mention)|rhetoric|background|general|a view\b|assessment|no word on|not shown','C5 [f2e4]'),
- ('local',r'(?i)\blocal\b|commemorat|provinc|anniversar','C5 [f2e4]'),
+ ('kind',r'(?i)correspondent|internal|editorial|\bcolumns?\b|prank|no business|reporter|not events?\b|not say (it|they) w|no public|private citizen|no act\b|not an (act|event)|no event|mere|remark|analysis|attitude|mood|figure|statistic|forecast|\bopinion\b|journalism|press|\bcomment|\bplan\b|condition|no decision|no action|only (referred|mentioned|a mention)|rhetoric|background|general|a view\b|assessment|no word on|not shown','C5 [bf02]'),
+ ('local',r'(?i)\blocal\b|commemorat|provinc|anniversar','C5 [bf02]'),
  ('repeat',r'(?i)repetition|repeats|\bsame\b|adds (nothing|no)|duplicat|as above|covered','C10 [956b]'),
  ('draft',r'(?i)\bdraft|preparation|not sent|unsent|passed-over paper','C10 [956b]'),
  ('nodate',r'(?i)undated|no (day|date|month)|(day|date|month)s? (is |are )?not (given|stated|known)|year only|only the year|no exact','C6 [286c]'),

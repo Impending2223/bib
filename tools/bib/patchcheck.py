@@ -208,6 +208,8 @@ def check(series, path, legacy=False, tags=None):
     if msg:
         errors.append(msg)
     ops = d.get("ops") or []
+    if not ops:                          # its ops under another key: the merge would apply nothing and archive it
+        return [f"no ops: a patch's changes stand under 'ops:' (this one has {', '.join(map(str, d)) or 'nothing'})"], []
     for op in ops:                       # YAML reads a bare `on:` as true: read back as the key (addops STYLE 9)
         for body in op.values() if isinstance(op, dict) else []:
             if isinstance(body, dict) and True in body:

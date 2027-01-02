@@ -295,8 +295,8 @@ entries:
     when: Oct. 1
     date: '1965-10-01'
     place: washington
-    thread: antisubversion
-    also: [intelligence, broadcasting]
+    thread: domestic-intelligence-counterintelligence
+    also: [broadcasting]
     follows:
       - cal.1965.intelligence-3
     c: Headquarters writes Detroit on a fictitious-name letter to a television station on which the City Council candidate is to appear, with questions it thinks should be asked. The candidate is defeated, and later wins a judgeship.
@@ -306,7 +306,7 @@ entries:
     when: Oct. 1 and 4
     date: '1965-10-01'
     place: washington
-    thread: intelligence
+    thread: domestic-intelligence-counterintelligence
     also: [press]
     c: Headquarters writes the Cleveland office, Oct. 1 and 4, on the use of a confidential source in a radio station to cancel a news conference.
     n: '[[w.sen-church-final-report-book-ii]], 216 n.33. Made public: the Church Committee''s final report, bk. II, Apr. 1976. To check: FBI Headquarters to the Cleveland Field Office, memoranda, Oct. 1 and 4, 1965 (cited by [[w.sen-church-final-report-book-ii]], 216 n.33). Check: the report gives four memoranda for two successful cancellations and does not say which attempt each concerns. Check: the place.'
@@ -1242,7 +1242,7 @@ entries:
     date: '1965-10-04'
     place: washington
     thread: king
-    also: [intelligence]
+    also: [domestic-intelligence-informants]
     c: Supervisor Seymour Phillips of the FBI instructs the Atlanta, New York and Chicago offices to get a security informant hired by SCLC, preferably in Atlanta, at executive staff level. New York and Chicago have no Negro informant who could rise so far and would move. New York reports a reluctance, chiefly of Negro informants, to speak of King and SCLC except favorably.
     n: '[[w.garrow-fbi-and-martin-luther]], 174. To check: Director (by Phillips) to SAC Atlanta, "COMINFIL SCLC, IS-C," Oct. 4, 1965, 100-438794-684; SAC New York to Director, Oct. 12 and Nov. 8, 1965, 100-438794-738, -856; SAC Chicago to Director, Nov. 9, 1965, 100-438794-874 (cited by [[w.garrow-fbi-and-martin-luther]], 175 n.2). Names: Seymour F. Phillips, Martin Luther King.'
     tags: [name:seymour-f-phillips, name:king-martin-luther-jr, a:place:atlanta, a:place:new-york-city, a:place:chicago]
@@ -1516,6 +1516,11 @@ entries:
     c: Johnson pops in at the National Press Club's luncheon for cartoonists, the day before he enters the hospital.
     n: '[[w.johnson-white-house-diary]], 326 (Mrs. Johnson, of his day: "as though to show the world how tough, how indestructible he was on the eve of going to the hospital"). The order: after [[cal.1965-10-06.health]], the diary''s order alone ([[w.johnson-white-house-diary]], 326, its order on the page, under the day''s heading). The order: after [[cal.1965-10-06.jobs-and-wages]], the diary''s order alone ([[w.johnson-white-house-diary]], 326, its order in the item). Names: Johnson.'
     tags: [name:johnson-lyndon-b]
+    time_range:
+      - 1965-10-06T16:00Z
+      - 1965-10-06T18:00Z
+    time_band: workday midday
+    time_zone: America/New_York
   - id: cal.1965-10-06.jobs-and-wages
     when: Oct. 6
     date: '1965-10-06'
@@ -2404,7 +2409,7 @@ entries:
     date: '1965-10-09'
     place: paris
     thread: india-and-china-kashmir
-    also: [france, china-foreign]
+    also: [france, china-foreign, united-nations]
     c: 'De Gaulle tells Shastri, after receiving his envoy Mme Vijayalakshmi Pandit: the ceasefire must be kept by both sides; Kashmir needs agreement of India and Pakistan with the great powers, China included, in the Security Council, so with China absent from the UN prospects are remote; a restricted committee is unrealistic; he supposes China wants peace for reconstruction and will be more hostile to India the closer India seems to Washington and Moscow; France cooperates the more the more India is itself.'
     n: '[[w.gaulle-lettres-notes-et-carnets-2]], Oct. 9, 1965, to Lal Bahadur Shastri. Names: de Gaulle, Shastri, Pandit. Check: the place.'
     tags: [name:de-gaulle-charles, name:shastri-lal-bahadur, name:pandit-vijaya-l, a:polity:in, a:polity:pk, a:polity:prc, a:place:washington, a:place:moscow, a:polity:fr]
@@ -2464,11 +2469,16 @@ entries:
         - 'w.kang-sheng-nianpu 374: all'
         - 'via w.kang-sheng-nianpu 374 n.1869: all'
     tags: [polity:prc, name:kang-sheng, name:jie-mansheng, a:polity:nz]
+    time_range:
+      - 1965-10-09T11:00Z
+      - 1965-10-09T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
   - id: cal.1965-10-09.china-foreign-2
     when: Oct. 9
     date: '1965-10-09'
     thread: china-foreign
-    also: [japan]
+    also: [japan, korea]
     c: Kang Sheng 康生, with Zhu De 朱德, Deng Xiaoping 邓小平 and others, attends the film reception of Pak Se-chang 朴世昌, North Korea's ambassador, for the twentieth anniversary of the Korean Workers' Party.
     n: '[[w.kang-sheng-nianpu]], 374. The words: 下午 (374). To check: Xinhua report of 1965-10-09 (新华社讯), cited by [[w.kang-sheng-nianpu]], 374 n.1870. Names: Kang Sheng, Zhu De, Deng Xiaoping, Piao Shichang.'
     src:
@@ -2757,6 +2767,7 @@ entries:
     date: '1965-10-11'
     place: bethesda
     thread: foreign-aid
+    also: [united-nations]
     follows:
       - cal.1965-10-11.succession
     c: 'Bethesda. Clark Clifford with Johnson on aid to foreign countries and the UN. Johnson: of Goldberg, "we have got a billion dollars in chips in your pile and don''t you put them in until you can win the hand." "I am just like a dog on a point."'
@@ -3230,7 +3241,7 @@ entries:
     date: '1965-10-12'
     place: washington
     thread: king
-    also: [intelligence, civil-rights-the-executive]
+    also: [civil-rights-the-executive, domestic-intelligence]
     c: Reports specifically on King go to the White House on Oct. 12, Nov. 5 and 12 and Dec. 22.
     n: '[[w.garrow-fbi-and-martin-luther]], 280 n.66. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: Reports on King to the White House, Oct. 12, Nov. 5 and 12 and Dec. 22, 1965 (cited by [[w.garrow-fbi-and-martin-luther]], 280 n.66). Names: King.'
     tags: [name:king-martin-luther-jr]
@@ -3712,7 +3723,7 @@ entries:
     date: '1965-10-14'
     place: new-york-city
     thread: king
-    also: [intelligence]
+    also: [domestic-intelligence]
     c: FBI agents see King, Levison, Jones and Rustin arrive for a meeting at Wachtel's law office on Madison Avenue while King is in New York for two days.
     n: '[[w.garrow-fbi-and-martin-luther]], 148. Made public: [[w.garrow-fbi-and-martin-luther]] (1981). To check: SAC, New York, to Director, Oct. 15 and 18, 1965 (cited by [[w.garrow-fbi-and-martin-luther]], 279 n.64). Names: King, Levison, Clarence B. Jones, Rustin, Wachtel.'
     tags: [name:king-martin-luther-jr, name:levison-stanley-d, name:clarence-b-jones, name:rustin-bayard, name:wachtel, a:place:new-york-city]
@@ -4669,7 +4680,7 @@ entries:
     when: Oct. 19
     date: '1965-10-19'
     thread: civil-rights-the-executive
-    also: [king]
+    also: [king, domestic-intelligence-wiretaps, domestic-intelligence-break-ins]
     c: 'Hoover to Katzenbach, after the fact: "Because of the importance of the meeting, and the urgency of the situation, a microphone surveillance was effected October 14, 1965, on King in Room 345, Astor Hotel. ... This surveillance involved trespass."{1} Katzenbach lets it stand.{2} Sullivan had approved it without Hoover''s prior knowledge, "on New York''s assurance that full security was available, and since time was of the essence."{3} A notice says the surveillance "developed information concerning King''s involvement in the Vietnam situation."{4}'
     n: '[[w.branch-at-canaans-edge]], 368; [[w.sen-church-final-report-book-iii]], 127; [[w.sen-church-final-report-book-ii]], 105; [[w.sen-church-final-report-book-ii]], 220 n.59; [[w.sen-church-final-report-book-ii]], 273 n.27; [[w.garrow-fbi-and-martin-luther]], 148. To check: Hoover, memorandum for the Attorney General, "Re: Martin Luther King, Jr.," Oct. 19, 1965, FBI file 100-106670-1990; Sullivan to Belmont, Oct. 14, 1965, FBI file 100-106670-1981 (cited by [[w.branch-at-canaans-edge]], 368). Made public: Check. See [[cal.1965-09-14.civil-rights-the-executive]]. Names: Hoover, Katzenbach, Martin Luther King, Sullivan.'
     src:
@@ -5636,6 +5647,7 @@ entries:
     time: 1965-10-22T04:55Z
     place: chicago
     thread: alabama
+    also: [domestic-intelligence-informants]
     c: Chicago, 11:55 p.m. An anonymous man tells the FBI that if Wilkins is convicted he will kill "Gary Rowe, FBI informer," and that five other men are going to Alabama with him that night to do it.
     n: '[[w.fbi-liuzzo-file]], part 10, PDF p. 68 (Chicago teletype to Director, Oct. 22, 12:57 a.m.), p. 66 (the later message recalls it). Made public: Check. Names: Wilkins, Rowe.'
     tags: [name:wilkins-collie-leroy-jr, name:gary-thomas-rowe-jr, a:place:chicago, a:place:alabama]
@@ -6607,6 +6619,7 @@ entries:
     date: '1965-10-25'
     place: new-york-city
     thread: king
+    also: [domestic-intelligence-wiretaps]
     c: FBI microphones cover King at the New York Hilton.{1} On the second day New York reports "no unusual intelligence" so far, King being away from the room for the evening.{2}
     n: '[[w.report-of-the-department]], 127–28; [[w.sen-church-final-report-book-iii]], 120; [[w.garrow-fbi-and-martin-luther]], 148. (All but the January 1966 coverage were unproductive.) Made public: [[w.report-of-the-department]] (1977). Check: the Church Committee''s list (bk. III, 120) dates the Hilton microphone Oct. 28. To check: FBI file HQ 100-106670 (King) (cited by [[w.report-of-the-department]], 127–28); FBI file New York 100-136585, sub-files 11–12 (cited by [[w.report-of-the-department]], 127). Names: King.'
     src:
@@ -7055,7 +7068,7 @@ entries:
     when: Oct. 27
     date: '1965-10-27'
     thread: king
-    also: [intelligence, civil-rights-the-executive]
+    also: [civil-rights-the-executive, domestic-intelligence-wiretaps]
     c: Katzenbach reviews the wiretap on SCLC's Atlanta office and approves it.{1} The Bureau's request says the taps have "provided considerable valuable intelligence information concerning communist influence on the SCLC through King," and runs for six more months unless Katzenbach instructs otherwise.{2}
     n: '[[w.sen-church-final-report-book-iii]], 119 (the report does not name the record); [[w.garrow-fbi-and-martin-luther]], 148–49. Made public: the Church Committee''s final report, bk. III, Apr. 1976. Names: Katzenbach.'
     src:
@@ -7847,22 +7860,12 @@ entries:
         - 'w.westmoreland-soldier-reports 303–04: 1, 2'
         - 'via x.1965-10.edward-kennedy-press-conference-refugee-camp: 2'
     tags: [name:kennedy-edward-m, name:westmoreland-william, a:polity:rvn]
-  - id: cal.1965-10.conservation
-    when: Oct.
-    date: 1965-10
-    thread: conservation
-    c: 'Johnson to Califano: no more talk of closing veterans hospitals, no controversial action anywhere in the government "until we get our beauty bill";{1} a special Cabinet meeting to round up votes. "You know I love that woman and she wants that highway beauty bill."{2}'
-    n: '[[w.califano-triumph-and-tragedy-of]], 84. Check: the days, Oct. 1–7. Names: Johnson, Califano.'
-    src:
-      c: 5287dfe9
-      rows:
-        - 'w.califano-triumph-and-tragedy-of 84: 1, 2'
-        - 'via w.califano-triumph-and-tragedy-of 84 n.11: 1'
-    tags: [name:johnson-lyndon-b, name:califano-joseph-a-jr]
   - id: cal.1965-10.states-and-cities
     when: Oct.
     date: 1965-10
     thread: district-of-columbia
+    follows:
+      - cal.1965-09-27.states-and-cities
     c: 'After home rule''s defeat, Johnson to McPherson: "I agreed before I started. But I wanted to pass it"; "You''ve got just one year when they treat you right ... The fourth year''s all politics." By McPherson''s account.'
     n: '[[w.mcpherson-political-education]], 267–68. Check: the day. See [[cal.1965-09-27.states-and-cities]]. Names: Johnson, McPherson.'
     src:
@@ -8209,6 +8212,8 @@ entries:
     date: 1965-10
     thread: congress
     also: [latin-america-dominican-republic]
+    follows:
+      - cal.1965-09-15.latin-america
     c: 'Fulbright to a friend, his wife ill with a heart attack, after the attacks on his Dominican speech: in this country one is not supposed to speak out.'
     n: '[[w.woods-fulbright]], 388. Check: the day; Woods: "at the height of the Dominican controversy," quoting Johnson and Gwertzman (388 n.49). To check: [[w.johnson-fulbright-the-dissenter]], 260. Names: Fulbright.'
     src:
@@ -8408,7 +8413,7 @@ entries:
   - id: cal.1965.china-leadership-28
     when: Oct., early
     date: 1965-10
-    at: before 1965-10-11
+    at: before 1965-10-01
     thread: china-luo-ruiqing
     c: 'Lin Biao 林彪, of Luo Ruiqing 罗瑞卿: in 1960 they worked well together; from 1961 Luo kept away from him and shut him out; by 1965 he openly opposed him.'
     n: '[[w.pu-weihua-zalan-jiu-shijie]], 22; [[w.teiwes-tragedy-of-lin-biao]], 208 (in private, "allegedly," early October). Made public: [[w.yao-luo-ruiqing]], 270 (1991; marking not seen; cited by [[w.teiwes-tragedy-of-lin-biao]], 208 n.102). To check: [[w.yao-luo-ruiqing]], 270 (cited by [[w.teiwes-tragedy-of-lin-biao]], 208 n.102). Names: Lin Biao, Luo Ruiqing.'
@@ -8430,7 +8435,7 @@ entries:
     when: Oct.
     date: 1965-10
     thread: congo
-    c: Tshombe, recalled in July 1964, is dismissed for good in the Congo, as the volume's note has it.
+    c: Tshombe, recalled in July 1964, is dismissed for good in the Congo.
     n: '[[w.gaulle-lettres-notes-et-carnets-1986]], 342 n.42. Names: Tshombe. See [[cal.1964-07-10.congo]].'
     tags: [name:tshombe-moise, a:polity:zr]
   - id: cal.1965-10.conservative-movement
@@ -8636,14 +8641,6 @@ entries:
     c: 'In the midst of the succession debates Lurleen Wallace asks her Montgomery gynecologist, Dr. Joe Perry, for an appointment: her cycle erratic, bleeding abnormal; he reassures her but begins tests.'
     n: '[[w.carter-politics-of-rage-1995]], 277. Made public: Carter, *The Politics of Rage* (1995). To check: summary of medical information from Anita Smith, Jack House and Peggy Sue Kennedy, reviewed by Perry (cited by [[w.carter-politics-of-rage-1995]], 278 n.51). Names: Lurleen Wallace, Perry. Check: the month.'
     tags: [state:al, name:wallace-lurleen-b, name:joe-perry, a:place:montgomery]
-  - id: cal.1965-10.alabama-13
-    when: Oct.
-    date: 1965-10
-    thread: alabama
-    also: [state-legislatures]
-    c: Charles Montgomery, senator from Eutaw, announces early that he cannot back succession, lest Wallace become a "dictator, answerable to no one"; neighbors turn away and demand he resign.
-    n: '[[w.carter-politics-of-rage-1995]], 292. Made public: Carter, *The Politics of Rage* (1995). To check: Frady, *Wallace*, 184–85 (cited by [[w.carter-politics-of-rage-1995]], 292 n.102). Names: Charles Montgomery, Wallace. Check: the day.'
-    tags: [state:al, name:charles-montgomery, name:wallace-george-c]
   - id: cal.1965-10.elections-1965
     when: Oct.
     date: 1965-10
@@ -8746,7 +8743,7 @@ entries:
     date: 1965-10
     place: atlanta
     thread: king
-    also: [intelligence]
+    also: [domestic-intelligence-informants]
     follows:
       - cal.1965-10-04.king
     c: 'The FBI''s Atlanta office, approved by headquarters, recruits James A. Harrison, SCLC''s accountant: two agents talk with him for 45 to 60 minutes, offering a weekly stipend and a chance to "play detective." Within a week he is informing on SCLC and King. Years later Harrison says the question of Communist manipulation, not money, moved him.'
@@ -8757,7 +8754,7 @@ entries:
     date: 1965-10
     place: atlanta
     thread: king
-    also: [intelligence]
+    also: [domestic-intelligence-informants]
     follows:
       - cal.1965-10.king-4
     c: Harrison, AT 1387-S in FBI files, meets Agent Sentinella weekly, at first driving around Atlanta, later, after a truck driver tries to run the two off the road, in a motel room where Sentinella records him; paid in cash each meeting, later monthly. He tells mainly of SCLC's finances, demonstration plans and office affairs, and soon outstrips the office wiretaps as the FBI's best source.
@@ -8768,7 +8765,36 @@ entries:
     date: 1965-10
     place: washington
     thread: civil-rights-the-executive
-    also: [king, intelligence]
+    also: [king, domestic-intelligence]
     c: 'Hosea Williams of SCLC is among several named in a stolen-car ring the Justice Department investigates from October 1965. Hoover, angry at the Department''s reluctance to investigate fully, writes on a memo: "These are outrageous restrictions. The moral is, join the SCLC and you are immune to ever being interviewed in alleged crime, much less prosecuted."'
     n: '[[w.garrow-fbi-and-martin-luther]], 178; [[w.garrow-fbi-and-martin-luther]], 288–89 n.7. Check: the day of the note. Check: charges were never filed against Williams (178). To check: Rosen to Belmont, memoranda on Williams and Harold Belton Andrews, Oct. 18–Nov. 8, 1965 (cited by [[w.garrow-fbi-and-martin-luther]], 178 n.7). Names: Hosea Williams, Hoover.'
     tags: [name:williams-hosea, name:hoover-j-edgar]
+  - id: cal.1965.intelligence-2
+    when: Oct.
+    date: 1965-10
+    thread: intelligence
+    c: Wisner, never fully recovered from his breakdown of 1957, takes his own life.
+    n: '[[w.jackson-allen-welsh-dulles-vol-1]], 76–77. Names: Wisner. Check: the month.'
+    tags: [name:wisner-frank-g]
+  - id: cal.1965-10.alabama-13
+    when: Oct., before the 22nd
+    date: 1965-10
+    at: before 1965-10-22
+    thread: alabama
+    also: [state-legislatures]
+    c: Charles Montgomery, senator from Eutaw, announces early that he cannot back succession, lest Wallace become a "dictator, answerable to no one"; neighbors turn away and demand he resign.
+    n: '[[w.carter-politics-of-rage-1995]], 292. Made public: Carter, *The Politics of Rage* (1995). To check: Frady, *Wallace*, 184–85 (cited by [[w.carter-politics-of-rage-1995]], 292 n.102). Names: Charles Montgomery, Wallace. Check: the day.'
+    tags: [state:al, name:charles-montgomery, name:wallace-george-c]
+  - id: cal.1965-10.conservation
+    when: Oct., early
+    date: 1965-10
+    at: before 1965-10-01
+    thread: conservation
+    c: 'Johnson to Califano: no more talk of closing veterans hospitals, no controversial action anywhere in the government "until we get our beauty bill";{1} a special Cabinet meeting to round up votes. "You know I love that woman and she wants that highway beauty bill."{2}'
+    n: '[[w.califano-triumph-and-tragedy-of]], 84. Check: the days, Oct. 1–7. Names: Johnson, Califano.'
+    src:
+      c: 5287dfe9
+      rows:
+        - 'w.califano-triumph-and-tragedy-of 84: 1, 2'
+        - 'via w.califano-triumph-and-tragedy-of 84 n.11: 1'
+    tags: [name:johnson-lyndon-b, name:califano-joseph-a-jr]

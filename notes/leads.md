@@ -8990,3 +8990,49 @@ A day or date no source read gives
 - George Ball, "JFK's Big Moment" (p. 331 n.6): not held.
 - Souvanna Phouma's "necessary ingredients" (p. 382): FRUS 1961-63, XXIV, 488-89, for the day.
 - The Basic National Security Policy history and Bundy's view: FRUS 1961-63, VIII, 538 (p. 400 n.6).
+
+## Gellman and Farrell, the year-only entries (Jan. 1, 2027; notes/book-checks/nixon-1960-years.md)
+
+- cal.1960.elections-1960-nixon-39: the "campaign analysis" may be Nixon and Lichenstein, "The Odds Against Us," Sept. 16, 1961 (Farrell 623 n.). Look: Six Crises file, Nixon Library.
+- cal.1960.elections-1960-religion-11: Farrell 623 n. lists Al Smith Jr.'s statement with "Mahoney to Finch, Oct. 26, 1960"; it may date the words. Look: Safire papers, LOC.
+
+## Dikötter, Mao's Great Famine, the year-only entries (Jan. 1, 2027; notes/book-checks/dikotter-famine-years.md)
+
+- cal.1960.china-4: the Mother Dragon's birthday is a fixed day of the festival year; an authority on it would date the gathering at Deqing. None read.
+- cal.1962.china-leadership-64: all its figures are of 1958 and 1959, outside the span (C3); it stands under 1962, the year of a file its note cites. For the merger or the owner: keep or drop.
+- cal.1960.china-leadership-36, -37: the file cited (n.29) is of Dec. 1, 1959, so the bureau and the sum may have been settled before the span. Shanghai Municipal Archives, B29-2-112, p. 3.
+
+## Yang Jisheng, Mubei, the year-only entries (Jan. 1, 2027; notes/book-checks/mubei-years.md)
+
+### Dates and figures to get
+- I, 86: Shi Shaoju asks the grain bureau's Zhou Yiyuan 周義原 to lend 3-5 million jin; Zhou refuses, citing Wu Zhipu's ban. The book gives "當時" only, no year, and it may be before the span; also the women's ailments in Gushi (60 percent without periods; no births until after 1961). To date: Shi Shaoju's service in Gushi.
+- I, 279-280: the county hospital doctor Zhou 周 reports many edema cases at the pumping station; Zhang, the political commissar, calls it rightist. The book gives no year and no note.
+- II, 1030: Tangshan's holiday "back-door" sales 10 percent over the ration; no year given.
+- II, 1047: Chaozhou grain seizure; the book gives no year (see the Chaozhou gazetteer, 115).
+- I, 640: open n.25 for the Moutai entries.
+
+## Beschloss, Mayday, the year-only entries (Jan. 1, 2027; notes/book-checks/mayday-years.md)
+
+- de Gaulle, Mémoires d'espoir, I, ch. 6: Camp David, Gettysburg, the Nixon talks and the Capitole speech of Apr. 25, 1960.
+- cal.1969.soviet-union-7: Kissinger, White House Years, 113 (cited by Beschloss, p. 379 note) should give the meeting's day; no copy found on the Drive by this run's search.
+- cal.1962.press-3: a dated review or publisher's announcement of The U-2 Affair would give its month.
+- cal.1960.transition-and-staff (white-house): Hagerty's oral history (Columbia) may date his remark.
+
+## Beschloss, The Crisis Years, pp. 6-402, the year-only entries (Jan. 1, 2027; notes/book-checks/beschloss-years-1.md)
+
+- cal.1961.vietnam-4: the Joint Chiefs' phrase "planned phase in the Communist timetable" may be from JCSM-33-62 of Jan. 13, 1962 (recalled, not verified): read it in the Pentagon Papers, II, 663-66, or United States-Vietnam Relations, Book 12, 448-54; if so the entry's year is wrong.
+- cal.1965.john-kennedy and cal.1965.white-house-2 may record one reading of the draft of A Thousand Days by Jacqueline Kennedy.
+
+## Beschloss, The Crisis Years, pp. 403-697, the year-only entries (Jan. 1, 2027; notes/book-checks/beschloss-years-2.md)
+
+- Bradlee 122, Nov. 27, 1962: Kennedy's advice to a successor to watch the generals; search the calendar before adding.
+- Bradlee 195, May 21, 1963: Bartlett's memorandum that Romney could win; waits for a Sonnet reader of Bradlee.
+- cal.1962.transition-and-staff-cabinet-4: Alsop's letter to Kennedy, JFK Library; its date is to find.
+
+### Dates to find
+- Kohler's Senate confirmation, 1962: Senate Executive Journal.
+- Reston on McNamara ("putting over dubious policies"): New York Times files, probably mid-1960s.
+- Ormsby-Gore's knighthood, 1961: London Gazette.
+- The serial and Jacqueline Kennedy's note on Schlesinger's draft, 1965: Life; Schlesinger Papers.
+- Cienfuegos, 1970: Kissinger, White House Years, 632-35.
+- elections-1964-22: Fay, The Pleasure of His Company, 259.

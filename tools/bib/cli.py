@@ -450,6 +450,12 @@ def _with_parent():
         pass
 
 
+def _asks_test():
+    """The owner's requests called done: each one's count of cases left is run again (asks.py)."""
+    from . import asks
+    return asks.test()
+
+
 def cmd_prcheck(series, a):
     """The steps before a pull request (rules/running.md, S17): `./bib tidy --check`, `./bib readme --check`, `./bib check`,
     `./bib build`, the whole test suite, `./bib pages`, `./bib links`, in that order, stopping at the first that fails.
@@ -514,7 +520,7 @@ def cmd_prcheck(series, a):
                     say("prcheck: tidy wrote a record of its own: commit it (git status)")
                 return rc
             run = {"tidy": tidied,
-                   "readme": lambda: cmd_readme(the_series(), ap.Namespace(check=True)),
+                   "readme": lambda: cmd_readme(the_series(), ap.Namespace(check=True)) or _asks_test(),
                    "check": lambda: cmd_check(the_series(), ap.Namespace(list=None, quiet=True, limit=None,
                                                                          fingerprint=fp,
                                                                          context=getattr(a, "context", None))),
@@ -1059,13 +1065,24 @@ def cmd_resolve(series, a):
 
 
 def cmd_combine(series, a):
-    from .merge import combine, Report
-    rep = Report()
-    touched = set()
-    combine(series, a.keep, a.drop, "combine", rep, touched)
-    for s in touched:
-        series.save_section(s)
-    print("\n".join(rep.lines))
+    from .merge import combine, resolve, Report
+    if a.pairs:                          # a list of pairs in one load (Jan. 1, 2027: 31 of them, a minute each alone)
+        rows = [x.split("\t")[:2] for x in open(a.pairs, encoding="utf-8").read().splitlines() if x.strip()]
+    elif a.keep and a.drop:
+        rows = [(a.keep, a.drop)]
+    else:
+        raise SystemExit("combine KEEP DROP, or combine --pairs FILE (KEEP, a tab, DROP)")
+    for keep, drop in rows:
+        rep = Report()
+        touched = set()
+        combine(series, keep, drop, "combine", rep, touched)
+        for s in touched:
+            series.save_section(s)
+        series.invalidate()
+        print("\n".join(rep.lines))
+        if a.take and (series.get(keep) or (0, 0, {}))[2].get("conflict"):
+            print(keep, resolve(series, keep, a.take))
+            series.invalidate()
 
 
 def cmd_tag(series, a):
@@ -1538,8 +1555,10 @@ def main(argv=None):
     x.add_argument("--take", required=True, choices=["ours", "theirs", "both", "base", "keep"])
     x.add_argument("--field")
     x = sub.add_parser("combine", help="fold duplicate DROP into KEEP (DROP's id becomes an alias)")
-    x.add_argument("keep")
-    x.add_argument("drop")
+    x.add_argument("keep", nargs="?")
+    x.add_argument("drop", nargs="?")
+    x.add_argument("--pairs", metavar="FILE", help="a list: KEEP, a tab, DROP on each line")
+    x.add_argument("--take", choices=["ours", "theirs", "both"], help="settle what the two disagree on: ours is KEEP's")
     x = sub.add_parser("tag", help="add or remove stored tags: ./bib tag ID... +topic:space -todo")
     x.add_argument("ids", nargs="+", help="entry ids, then +tag/-tag")
     x = sub.add_parser("tags", help="the tag vocabulary in use")
