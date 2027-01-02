@@ -14,8 +14,16 @@ STYLE (keep it):
     script. WITHHELD names the FRED series left out for that reason. Those countries have only the figure read.
  5. 'first' is a table's newest month only: the earlier months it prints were first printed in earlier issues.
     A bank rate it prints for such a month, where FRED has none, is kept as `printed`, with its `issue`: a rate is not revised.
- 6. Changes: prices and production, percent on the month and on the year; unemployment rates and bank rates, points;
-    persons out of work and reserves, the difference in the series' own unit.
+ 6. Changes: prices and production, percent on the month and on the year; unemployment rates, points on the month and on
+    the year; bank rates, points; reserves, the difference in the series' own unit.
+ 7. Bases (the owner, Jan. 2, 2027): consumer prices 1957–59=100, the American base of the day; production 1963=100, since
+    the West German series begins in 1958 and the Canadian in 1961. Each is FRED's index divided by its own mean over the
+    base years (BASE); the changes are not touched by it.
+ 8. Unemployment (the owner, Jan. 2, 2027). `registered`: the month's registered unemployed as a share of the labor force,
+    the OECD's yearly averages set at mid-year and joined by straight lines; `count` keeps the persons. `survey`: France's
+    yearly rate from the surveys (unemployed over labor force), spread over the months by the registered rate: the ratio
+    of the two moves as little as it can from month to month while each year's months average to the year's rate (the
+    proportional Denton method); a month with no registered figure has none. `yearly`: Italy, which has no monthly series.
 """
 import os
 import sys
@@ -39,18 +47,19 @@ MEASURE = {'cpi': 'Consumer prices', 'industrial-production': 'Industrial produc
 # id: (FRED series, unit, change, label)
 SERIES = {}
 for _c in COUNTRY:
-    SERIES[f'{_c}-cpi'] = (f'{ISO[_c]}CPIALLMINMEI', '2015=100', 'pct', 'OECD, consumer price index, all items, not seasonally adjusted')
-    SERIES[f'{_c}-industrial-production'] = (f'{ISO[_c]}PROINDMISMEI', '2015=100', 'pct',
+    SERIES[f'{_c}-cpi'] = (f'{ISO[_c]}CPIALLMINMEI', '1957–59=100', 'pct', 'OECD, consumer price index, all items, not seasonally adjusted')
+    SERIES[f'{_c}-industrial-production'] = (f'{ISO[_c]}PROINDMISMEI', '1963=100', 'pct',
                                              'OECD, production in industry except construction, seasonally adjusted')
     SERIES[f'{_c}-reserves'] = (f'TRESEG{ISO2[_c]}M052N', 'millions of dollars', 'diff',
                                 'IMF, reserves excluding gold, not seasonally adjusted')
 SERIES.update({
     'uk-unemployment': ('AURUKM', 'percent', 'pts', 'Bank of England, Three Centuries of Macroeconomic Data, unemployment rate, seasonally adjusted'),
-    'frg-unemployment': ('LMUNRLTTDEM647S', 'persons', 'diff', 'OECD, registered unemployed, seasonally adjusted'),
-    'france-unemployment': ('LMUNRLTTFRM647S', 'persons', 'diff', 'OECD, registered unemployed, seasonally adjusted'),
+    'frg-unemployment': ('LMUNRLTTDEM647S', 'percent', 'pts', 'OECD, registered unemployed, seasonally adjusted, as a share of the labor force'),
+    'france-unemployment': ('LMUNRLTTFRM647S', 'percent', 'pts', 'OECD, registered unemployed, seasonally adjusted, as a share of the labor force'),
+    'france_survey-unemployment': ('LFUNTTTTFRA647N', 'percent', 'pts', 'Estimate: the yearly survey rate, spread over the months by the registered rate'),
+    'italy-unemployment': ('LFUNTTTTITA647N', 'percent', 'pts', 'OECD, unemployed as a share of the labor force, the year\'s average'),
     'japan-unemployment': ('LRUNTTTTJPM156S', 'percent', 'pts', 'OECD, unemployment rate, ages 15 and over, seasonally adjusted'),
     'canada-unemployment': ('LRUNTTTTCAM156S', 'percent', 'pts', 'OECD, unemployment rate, ages 15 and over, seasonally adjusted'),
-    # Italy: FRED has no monthly unemployment series that begins before 1970
     'uk-discount-rate': ('INTDSRGBM193N', 'percent', 'pts', 'IMF, discount rate'),
     'japan-discount-rate': ('INTDSRJPM193N', 'percent', 'pts', 'IMF, discount rate'),
     'italy-discount-rate': ('INTDSRITM193N', 'percent', 'pts', 'IMF, discount rate'),
@@ -58,8 +67,12 @@ SERIES.update({
     'france-discount-rate': (None, 'percent', 'pts', None),        # FRED has no discount rate for France after 1940
     'canada-discount-rate': (None, 'percent', 'pts', None),
 })
+HOW = {'frg-unemployment': 'registered', 'france-unemployment': 'registered', 'france_survey-unemployment': 'survey',
+       'italy-unemployment': 'yearly'}
+FORCE = {'frg': 'LFACTTTTDEA647N', 'france': 'LFACTTTTFRA647N', 'france_survey': 'LFACTTTTFRA647N', 'italy': 'LFACTTTTITA647N'}
+BASE = {'cpi': ('1957-01', '1959-12'), 'industrial-production': ('1963-01', '1963-12')}
 STARTS = {'canada-industrial-production': '1961-01', 'italy-discount-rate': '1964-01'}      # the rest hold Jan. 1960
-GAPS = {'france-unemployment': ['1968-05']}
+GAPS = {'france-unemployment': ['1968-05'], 'france_survey-unemployment': ['1968-05']}
 WITHHELD = {
     'INTDSRDEM193N': 'FRED calls it the discount rate for Germany, but in each of the 13 months read it stands exactly one '
                      'point over the rate the Bulletin prints.',
@@ -126,8 +139,8 @@ def rows_now(sid, cur, unit, kind):
         w = cur.get(before(p))
         if w is not None:
             r['chg_now'] = (change(kind, v, w) if kind == 'pct' else round(v - w, nd) if nd else int(round(v - w)))
-        if kind == 'pct' and cur.get(before(p, 12)) is not None:
-            r['yoy_now'] = change('pct', v, cur[before(p, 12)])
+        if (kind == 'pct' or sid.endswith('-unemployment')) and cur.get(before(p, 12)) is not None:
+            r['yoy_now'] = change('pct', v, cur[before(p, 12)]) if kind == 'pct' else round(v - cur[before(p, 12)], nd)
         rows.append(r)
     return rows
 
@@ -150,8 +163,82 @@ def add_read(country, rows):
     return rows
 
 
+def rebased(sid, cur, span):
+    """The index on the mean of its base years (STYLE 7); a base year with a month missing stops the script."""
+    b = [cur.get(p) for p in months(*span)]
+    if None in b:
+        raise SystemExit(f'{sid}: a month of the base years is missing')
+    mean = sum(b) / len(b)
+    return {p: None if v is None else 100 * v / mean for p, v in cur.items()}
+
+
+def force(year, p):
+    """The labor force in a month: the yearly averages at mid-year, joined by straight lines (STYLE 8)."""
+    y, m = int(p[:4]), int(p[5:7]) - 6.5
+    a, b = (y, y + 1) if m > 0 else (y - 1, y)
+    a, b = year[f'{a}-01'], year[f'{b}-01']
+    return a + (b - a) * (m if m > 0 else m + 12) / 12
+
+
+def registered(count, lf):
+    """{month: registered unemployed as a percent of the labor force}, where there is a count and a year on either side."""
+    out = {}
+    for p, v in count.items():
+        try:
+            out[p] = None if v is None else 100 * v / force(lf, p)
+        except KeyError:
+            pass
+    return out
+
+
+def spread(monthly, yearly):
+    """{month: rate}: the yearly rates spread by the monthly series, proportional Denton (STYLE 8). Over the years that
+    have both; the unknowns are the ratios r, least (r[i]-r[i-1])^2 in sum, each year's mean of monthly*r the year's rate."""
+    import numpy as np
+    ps = sorted(p for p, v in monthly.items() if v is not None and yearly.get(p[:4] + '-01') is not None)
+    ys = sorted({p[:4] for p in ps})
+    n, k = len(ps), len(ys)
+    a, b = np.zeros((n + k, n + k)), np.zeros(n + k)
+    for i in range(1, n):
+        a[i, i] += 2
+        a[i - 1, i - 1] += 2
+        a[i, i - 1] -= 2
+        a[i - 1, i] -= 2
+    for j, y in enumerate(ys):
+        of = [i for i, p in enumerate(ps) if p[:4] == y]
+        for i in of:
+            a[n + j, i] = a[i, n + j] = monthly[ps[i]] / len(of)
+        b[n + j] = yearly[y + '-01']
+    r = np.linalg.solve(a, b)
+    return {p: float(monthly[p] * r[i]) for i, p in enumerate(ps)}
+
+
+def unemployment(sid, get):
+    """(monthly or yearly rates, the month's persons or None, the FRED series used) by STYLE 8."""
+    c, how = sid.split('-')[0], HOW[sid]
+    lf = get(FORCE[c])
+    if how == 'registered':
+        n = get(SERIES[sid][0])
+        return registered(n, lf), n, [SERIES[sid][0], FORCE[c]]
+    un = get(SERIES[sid][0])
+    year = {p: 100 * v / lf[p] for p, v in un.items() if v is not None and lf.get(p)}
+    if how == 'yearly':
+        return year, None, [SERIES[sid][0], FORCE[c]]
+    reg = SERIES['france-unemployment'][0]
+    return spread(registered(get(reg), lf), year), None, [SERIES[sid][0], FORCE[c], reg]
+
+
+def rows_yearly(cur):
+    """A row a year, 1960-70: the rate, and its change on the year before."""
+    out = []
+    for y in range(int(FIRST[:4]), int(LAST[:4]) + 1):
+        v, w = cur[f'{y}-01'], cur[f'{y - 1}-01']
+        out.append({'p': str(y), 'now': round(v, 2), 'yoy_now': round(v - w, 2) + 0.0})
+    return out
+
+
 def fetch(fred):
-    _, rows = csv_get(f'{FRED_CSV}id={fred}&cosd=1959-01-01&coed={LAST}-01')
+    _, rows = csv_get(f'{FRED_CSV}id={fred}&cosd=1956-01-01&coed=1971-12-01')
     return {r[0][:7]: num(r[1]) for r in rows}
 
 
@@ -159,14 +246,28 @@ def make(sid, get=fetch):
     country, measure = sid.split('-', 1)
     fred, unit, kind, label = SERIES[sid]
     rows, now = [], None
-    if fred:
+    if sid in HOW:
+        cur, count, used = unemployment(sid, get)
+        if HOW[sid] == 'yearly':
+            rows = rows_yearly(cur)
+        else:
+            rows = rows_now(sid, {p: None if v is None else round(v, 4) for p, v in cur.items()}, unit, kind)
+        for r in rows if count else []:
+            r['count'] = int(count[r['p']])
+        now = {'label': label, 'unit': unit, 'source': 'FRED ' + ', '.join(used),
+               'url': f'https://fred.stlouisfed.org/series/{fred}'}
+    elif fred:
         cur = get(fred)
+        if measure in BASE:
+            cur = rebased(sid, cur, BASE[measure])
         if measure == 'discount-rate' and disagree(country, cur):
             raise SystemExit(f'{sid}: {fred} differs from the page read: {disagree(country, cur)}')
         rows = rows_now(sid, cur, unit, kind)
         now = {'label': label, 'unit': unit, 'source': f'FRED {fred}',
                'url': f'https://fred.stlouisfed.org/series/{fred}'}
-    d = {'id': sid, 'name': f'{MEASURE[measure]}, {COUNTRY[country]}', 'freq': 'M', 'change': kind, 'then': None, 'now': now}
+    d = {'id': sid, 'name': f'{MEASURE[measure]}, {COUNTRY[country.split("_")[0]]}', 'freq': 'A' if HOW.get(sid) == 'yearly' else 'M', 'change': kind, 'then': None, 'now': now}
+    if sid in HOW:
+        d['how'] = HOW[sid]
     if measure == 'discount-rate':
         rows = add_read(country, rows)
         d['kind'] = 'rate'
@@ -181,7 +282,7 @@ def make(sid, get=fetch):
 HEAD = ('# Generated by tools/indicators/make_foreign.py. Edit the script, not this file.\n'
         '# p: month; first: as first printed (released: the issue; source: table and page), absent where not yet read;\n'
         '# printed (issue): a bank rate a later issue prints, where today\'s series has none;\n'
-        '# now, chg_now, yoy_now: as given today. gaps: months the source leaves blank.\n')
+        '# now, chg_now, yoy_now: as given today; count: the persons registered. gaps: months the source leaves blank.\n')
 
 
 def main(only=None):
@@ -212,7 +313,7 @@ def text(d, r):
 
     def s(x, nd):
         return ('+' if x > 0 else '−' if x < 0 else '±') + f'{abs(x):,.{nd}f}'
-    if unit == '2015=100':
+    if unit.endswith('=100'):
         return f'{v:.1f}' + (f', {s(c, 1)}%' if c is not None else '') + (f' ({s(y, 1)}% y/y)' if y is not None else '')
     if unit == 'percent':
         nd = 2 if d.get('kind') == 'rate' else 1
@@ -229,7 +330,7 @@ def month(p):
         line = []
         for c in COUNTRY:
             d = data.get(f'{c}-{m}')
-            t = text(d, next((r for r in d['rows'] if r['p'] == p), None)) if d else '—'
+            t = text(d, next((r for r in d['rows'] if r['p'] in (p, p[:4])), None)) if d else '—'
             if t == '—' and m == 'discount-rate' and p in read_rates(c):
                 t = f'{read_rates(c)[p]:.2f}% (the page read)'
             line.append((c, t))

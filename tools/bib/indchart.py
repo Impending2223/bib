@@ -202,7 +202,9 @@ def lines(sid, s):
         out = []
         for c, d in s["of"].items():
             rows = [{**r["by"][c], "first": r["by"][c].get("first", r["by"][c].get("printed"))} for r in s["rows"] if c in r["by"]]
-            out.append((f"{sid}.{c}", [("", {**d, "id": sid[7:], "name": f'{s["name"]}: {abroad.COUNTRY[c]}', "rows": rows})], 0))
+            if d.get("freq") == "A":                     # one figure a year, whatever month's line it stands in
+                rows = list({r["p"]: r for r in rows}.values())
+            out.append((f"{sid}.{c}", [("", {**d, "id": sid[7:], "name": f'{s["name"]}: {abroad.label(d, c)}', "rows": rows})], 0))
         return out
     if kind == "poll":
         keys = (("approve", "Approve"), ("disapprove", "Disapprove"), ("dem", "Dem."), ("ind", "Ind."), ("rep", "Rep."))

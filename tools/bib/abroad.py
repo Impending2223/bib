@@ -17,9 +17,10 @@ STYLE (keep it):
     Oct. 21, 2026); they come in as the *Federal Reserve Bulletin* is read.
  3. The central banks' rates in a second block, Rate | Percent, as the American rates (indicators STYLE 13): a rate is not
     revised, so one figure: as first printed where that has been read, else as a later issue prints it (`printed`), else today's.
- 4. Cells: an index to one decimal with its change on the month and the year; unemployment as each country's series counts
-    it, a rate ("2.1%", points) or persons out of work ("185,000", persons), never put side by side as if alike: the
-    statement says which ("persons" beside the count); reserves in $bn, two decimals; a bank rate to two decimals, its change only in a month it
+ 4. Cells: an index to one decimal with its change on the month and the year; unemployment a
+    rate, its changes in points (the owner, Jan. 2, 2027): West Germany's and France's registered rates to two decimals,
+    so low that one hides the month's change, the persons on hover; France a second line, the survey rate by estimate
+    ("est."); Italy's the year's average, said in its line, no change on the month; reserves in $bn, two decimals; a bank rate to two decimals, its change only in a month it
     changed. The source on hover.
  5. The figure, its change on the month and its change on the year stand each in a column of its own, right-aligned, no
     rule between them, the same widths in every part and in the rates' block (the owner, Jan. 1, 2027: "The lack of
@@ -35,6 +36,7 @@ COUNTRY = {"uk": "United Kingdom", "frg": "West Germany", "france": "France", "j
            "canada": "Canada"}
 MEASURE = {"cpi": "Consumer prices", "industrial-production": "Industrial production", "unemployment": "Unemployment",
            "reserves": "Reserves other than gold", "discount-rate": "Central bank rate"}
+LINE = ("uk", "frg", "france", "france_survey", "japan", "italy", "canada")      # a table's lines, in order
 SERIES = tuple(f"abroad-{m}" for m in MEASURE)
 RATE = "abroad-discount-rate"
 TITLE = "Economic indicators abroad"
@@ -46,17 +48,32 @@ def load():
     out = {}
     for m, name in MEASURE.items():
         of, rows = {}, {}
-        for c in COUNTRY:
+        for c in LINE:
             f = os.path.join(DIR, f"{c}-{m}.yaml")
             if not os.path.exists(f):
                 continue
             of[c] = d = store.load_yaml(f)
             for r in d.get("rows") or []:
-                rows.setdefault(str(r["p"]), {})[c] = r
+                for p in [f"{r['p']}-{k:02d}" for k in range(1, 13)] if d.get("freq") == "A" else [str(r["p"])]:
+                    rows.setdefault(p, {})[c] = r
+        monthly = {str(r["p"]) for d in of.values() if d.get("freq") != "A" for r in d.get("rows") or []}
+        rows = {p: x for p, x in rows.items() if p in monthly}          # a yearly figure makes no month of its own
         if rows:
             out[f"abroad-{m}"] = {"id": f"abroad-{m}", "name": f"{name} abroad", "freq": "M", "kind": "abroad", "of": of,
                                   "rows": [{"p": p, "by": rows[p]} for p in sorted(rows)]}
     return out
+
+
+def label(d, c):
+    """A line's name: the country, and what its figure is where the month has two of them or the figure is a year's."""
+    how = d.get("how")
+    if c.startswith("france") and how:
+        return "France, " + ("registered" if how == "registered" else "survey (est.)")
+    return COUNTRY[c]
+
+
+def line_name(d, c, x):
+    return f"{label(d, c)}, {x['p']} average" if d.get("freq") == "A" else label(d, c)
 
 
 # ---------------------------------------------------------------- cells
@@ -73,9 +90,9 @@ def figure(d, r, col):
     if d.get("kind") == "rate":
         return f"{num(v, 2)}%" + (f", {signed(c, 2)} pt" if c else "")
     if unit == "percent":
-        return f"{num(v)}%" + (f", {signed(round(c, 1))} pt" if c is not None else "")
-    if unit == "persons":
-        return num(v, 0) + " " + grey("persons") + (f", {signed(c, 0)}" if c is not None else "")
+        nd = 2 if d.get("how") == "registered" else 1
+        return (f"{num(v, nd)}%" + (f", {signed(round(c, nd), nd)} pt" if c is not None else "")
+                + (f" ({signed(round(y, nd), nd)} pt {grey('y/y')})" if y is not None else ""))
     if unit == "millions of dollars":
         return f"${num(v / 1000, 2)}bn" + (f", {signed(round(c / 1000, 2), 2)}bn" if c is not None else "")
     return num(v) + (f", {signed(c)}%" if c is not None else "") + yoy_text(y)
@@ -93,9 +110,9 @@ def parts(d, r, col):
     if d.get("kind") == "rate":
         return [f"{num(v, 2)}%", f"{signed(c, 2)} pt" if c else "", ""]
     if unit == "percent":
-        return [f"{num(v)}%", f"{signed(round(c, 1))} pt" if c is not None else "", ""]
-    if unit == "persons":
-        return [num(v, 0), signed(c, 0) if c is not None else "", grey("persons")]
+        nd = 2 if d.get("how") == "registered" else 1
+        return [f"{num(v, nd)}%", f"{signed(round(c, nd), nd)} pt" if c is not None else "",
+                f"{signed(round(y, nd), nd)} pt {grey('y/y')}" if y is not None else ""]
     if unit == "millions of dollars":
         return [f"${num(v / 1000, 2)}bn", f"{signed(round(c / 1000, 2), 2)}bn" if c is not None else "", ""]
     return [num(v), f"{signed(c)}%" if c is not None else "", f"{signed(y)}% {grey('y/y')}" if y is not None else ""]
@@ -118,7 +135,8 @@ def _tip(d, r, col):
     now = d.get("now") or {}
     if col != "now":
         return "; ".join(x for x in (exact(r[col], r.get("unit")), r.get("source")) if x)
-    return f'{now.get("source", "")}: {exact(r["now"], now.get("unit"))}'
+    return (f'{now.get("source", "")}: {exact(r["now"], now.get("unit"))}'
+            + (f'; {r["count"]:,} registered' if r.get("count") else ""))
 
 
 def _cell(d, r, col):
@@ -136,7 +154,7 @@ def base(s, r):
 
 def _lines(s, r):
     """[(country, its series, its row)] of a month, those with a figure."""
-    return [(c, s["of"][c], r["by"][c]) for c in COUNTRY
+    return [(c, s["of"][c], r["by"][c]) for c in LINE
             if c in r["by"] and any(r["by"][c].get(k) is not None for k in COLS)]
 
 
@@ -166,7 +184,7 @@ def table(rows, year, href, aid="", cap=""):
             out += head(sid, s, r, 4)
             for c, d, x in _lines(s, r):
                 rel = esc(date_label(x["released"], year)) if x.get("released") else "—"
-                out += (f'<tr><td class="{indchart.CELL}">{indchart.button(f"{sid}.{c}", r["p"])}{esc(COUNTRY[c])}</td>'
+                out += (f'<tr><td class="{indchart.CELL}">{indchart.button(f"{sid}.{c}", x["p"])}{esc(line_name(d, c, x))}</td>'
                         + (f'<td>{_cell(d, x, "first")}</td><td class="rel">{rel}</td>' if first else "")
                         + (f'<td>{_cell(d, x, "now")}</td>' if first else _cells(d, x, "now")) + "</tr>")
         out += "</tbody></table>"
@@ -175,7 +193,7 @@ def table(rows, year, href, aid="", cap=""):
         for sid, s, r in rate:
             out += head(sid, s, r, 4)
             for c, d, x in _lines(s, r):
-                out += (f'<tr><td class="{indchart.CELL}">{indchart.button(f"{sid}.{c}", r["p"])}{esc(COUNTRY[c])}</td>'
+                out += (f'<tr><td class="{indchart.CELL}">{indchart.button(f"{sid}.{c}", x["p"])}{esc(line_name(d, c, x))}</td>'
                         f'{_cells(d, x, rate_col(x))}</tr>')
         out += "</tbody></table>"
     return out + "</div>"
@@ -185,10 +203,10 @@ def master(sid, s):
     """The Indicators page's table of a measure: a line a month, a column a country."""
     from .indicators import esc, period_label
     out = ('<div class="ind ind-full"><table><thead><tr><th>Period</th>'
-           + "".join(f"<th>{esc(COUNTRY[c])}</th>" for c in COUNTRY if c in s["of"]) + "</tr></thead><tbody>")
+           + "".join(f"<th>{esc(label(s['of'][c], c))}</th>" for c in LINE if c in s["of"]) + "</tr></thead><tbody>")
     for r in s["rows"]:
         out += f'<tr><td class="iname"><span class="per">{esc(period_label(r["p"]))}</span></td>'
-        for c in COUNTRY:
+        for c in LINE:
             if c in s["of"]:
                 x = r["by"].get(c) or {}
                 f, n = (figure(s["of"][c], x, k) for k in ("first", "now"))
@@ -207,7 +225,7 @@ def problems(data):
         for r in (s or {}).get("rows", []):
             for c, x in r["by"].items():
                 if x.get("first") is not None and not (x.get("released") and x.get("unit") and x.get("source")):
-                    out.append((sid, f"{r['p']}, {COUNTRY[c]}: first figure without its issue, unit or source"))
+                    out.append((sid, f"{r['p']}, {label(s['of'][c], c)}: first figure without its issue, unit or source"))
                 if x.get("now") is not None and not (s["of"][c].get("now") or {}).get("source"):
-                    out.append((sid, f"{r['p']}, {COUNTRY[c]}: a figure today and no source named"))
+                    out.append((sid, f"{r['p']}, {label(s['of'][c], c)}: a figure today and no source named"))
     return out

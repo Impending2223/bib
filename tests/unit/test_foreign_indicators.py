@@ -12,13 +12,13 @@ sys.argv = argv
 
 
 def full(v=100.0, **other):
-    d = {p: v for p in mf.months('1959-01', mf.LAST)}
+    d = {p: v for p in mf.months('1956-01', '1971-12')}
     d.update({k.replace('_', '-').lstrip('m'): x for k, x in other.items()})
     return d
 
 
 def test_changes_on_the_month_and_the_year():
-    d = mf.make('uk-cpi', lambda _: full(m1961_08=102.0))
+    d = mf.make('uk-cpi', lambda _: {p: v / 4 for p, v in full(m1961_08=102.0).items()})      # on its base years' mean
     r = {x['p']: x for x in d['rows']}
     assert len(r) == 121
     assert r['1961-08'] == {'p': '1961-08', 'now': 102.0, 'chg_now': 2.0, 'yoy_now': 2.0}
@@ -27,10 +27,37 @@ def test_changes_on_the_month_and_the_year():
 
 
 def test_a_declared_gap_has_no_row_and_no_change_across_it():
-    d = mf.make('france-unemployment', lambda _: full(200000.0, m1968_05=None))
+    d = mf.make('france-unemployment', fred(m1968_05=None))
     r = {x['p']: x for x in d['rows']}
     assert '1968-05' not in r and 'chg_now' not in r['1968-06'] and d['gaps'] == ['1968-05']
-    assert isinstance(r['1968-06']['now'], int)
+    assert r['1968-06']['now'] == 1.0 and r['1968-06']['count'] == 200000 and r['1969-04']['yoy_now'] == 0.0
+
+
+def fred(**other):
+    """FRED's series for unemployment: 200,000 registered of a labor force of 20m, 300,000 out of work by the survey."""
+    year = lambda v: {f'{y}-01': v for y in range(1956, 1972)}
+    return lambda sid: (full(200000.0, **other) if sid.startswith('LMUN') else
+                        {**year(300000.0), '1967-01': 360000.0} if sid.startswith('LFUN') else year(20000000.0))
+
+
+def test_the_labor_force_stands_at_mid_year_and_runs_straight_between():
+    lf = {'1962-01': 100.0, '1963-01': 112.0, '1964-01': 124.0}
+    assert mf.force(lf, '1962-12') == 105.5 and mf.force(lf, '1963-01') == 106.5
+    assert sum(mf.force(lf, f'1963-{m:02d}') for m in range(1, 13)) / 12 == 112.0
+
+
+def test_the_survey_rate_is_spread_so_each_year_averages_to_its_own():
+    d = mf.make('france_survey-unemployment', fred(m1968_05=None, m1967_12=260000.0))
+    r = {x['p']: x['now'] for x in d['rows']}
+    of = lambda y: [v for p, v in r.items() if p[:4] == y]
+    assert abs(sum(of('1967')) / 12 - 1.8) < 0.01 and abs(sum(of('1966')) / 12 - 1.5) < 0.01 and '1968-05' not in r
+    assert abs(r['1967-01'] - r['1966-12']) < 0.1                                # no step at the new year
+    assert r['1967-12'] > r['1967-11'] * 1.2                                     # the registered rate's own movement kept
+
+
+def test_italy_has_a_rate_a_year():
+    d = mf.make('italy-unemployment', fred())
+    assert d['freq'] == 'A' and len(d['rows']) == 11 and d['rows'][7] == {'p': '1967', 'now': 1.8, 'yoy_now': 0.3}
 
 
 def test_an_undeclared_gap_or_a_late_start_stops_the_script():
@@ -78,8 +105,12 @@ def _month(p, change=None):
 def test_the_table_leaves_out_what_there_is_no_figure_for():
     h = _month('1961-08')
     assert 'As first reported' not in h and 'Released' not in h                 # no vacant columns
-    assert h.count('>Italy<') == 4 and h.count('>Canada<') == 5                 # Italy has no unemployment series
-    assert 'Aug. 1961 (2015=100)' in h and '185,000</span></td><td class="abn">+4,000</td><td class="abn"><span class="u">persons</span></td>' in h and '>3.00%<' in h    # the Bulletin's rate, no change
+    assert h.count('>Italy<') == 4 and h.count('>Canada<') == 5
+    assert 'Aug. 1961 (1957–59=100)' in h and 'Aug. 1961 (1963=100)' in h and '>3.00%<' in h     # the Bulletin's rate, no change
+    u = h.split('>Unemployment<')[1].split('>Reserves')[0]
+    assert [x in u for x in ('>France, registered<', '>France, survey (est.)<', '>Italy, 1961 average<')] == [True] * 3
+    assert '185,000 registered">0.69%</span></td><td class="abn">+0.01 pt</td>' in u and 'persons' not in h
+    assert 'data-p="1961"' in u                                               # Italy's chart marks the year
     assert '>Canada<' not in _month('1960-08').split('Industrial production')[1].split('Unemployment')[0]
 
 
@@ -101,8 +132,8 @@ def test_a_first_figure_needs_its_issue():
 
 def test_the_files_kept_are_whole():
     data = mf.load()
-    assert len(data) == 29
+    assert len(data) == 31
     for sid, d in data.items():
         ps = [r['p'] for r in d['rows']]
-        assert d['id'] == sid and ps == sorted(set(ps)) and mf.FIRST <= ps[0] and ps[-1] <= mf.LAST
+        assert d['id'] == sid and ps == sorted(set(ps)) and mf.FIRST[:len(ps[0])] <= ps[0] and ps[-1] <= mf.LAST
         assert all(r.get('source') and r.get('released') for r in d['rows'] if 'first' in r)
