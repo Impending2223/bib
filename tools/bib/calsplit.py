@@ -158,7 +158,11 @@ CUR = {"half": None, "mode": "list"}
 def parts(lst):
     """The calendar's parts, in order: [{page, from, abbr, title, span, called, page_title, h1, lede, logic}]; the
     first's page its own `page` (cal1960), else the list's (list.yaml `split:`: each item a part, every one but the first
-    with its `from`). One part where the list has no split."""
+    with its `from`). One part where the list has no split. Read, not changed: in a build, one list for all who ask."""
+    return store.kept(("parts", id(lst)), lambda: _parts(lst), lst)
+
+
+def _parts(lst):
     s = (lst.data or {}).get("split") if lst is not None else None
     if not s:
         return [{"page": lst.key if lst is not None else None, "from": None}]
@@ -432,8 +436,7 @@ def route(page, lst, own):
     if not cfg(lst):
         return page
     homes = _homes(lst)
-    files = [f"{p['page']}.html" for p in parts(lst)]
-    known = set(files) | {f"{p}.html" for p in old_pages(lst)}
+    files, known = store.kept(("the pages' files", id(lst)), lambda: _files(lst), lst)
 
     def home(anchor):
         h = REAL.get(anchor)
@@ -453,6 +456,12 @@ def route(page, lst, own):
                 return f'href="{path[:len(path) - len(base)]}{files[h]}#{anchor}"'
         return m.group(0)
     return HREF.sub(sub, page)
+
+
+def _files(lst):
+    """The parts' files, in order; and every file a link may name (route)."""
+    files = [f"{p['page']}.html" for p in parts(lst)]
+    return files, set(files) | {f"{p}.html" for p in old_pages(lst)}
 
 
 def old_pages(lst):
@@ -627,15 +636,22 @@ index</a>.</p>
 
 # ---------------------------------------------------------------- a thread's dates
 
+def halves(lst, members):
+    """The part each of a thread's entries stands in; kept for a build (store.kept)."""
+    return store.kept(("halves", id(lst), id(members)),
+                      lambda: [half_of_date(lst, loose.place_iso(m)) for m in members], lst, members)
+
+
 def thread_dates_html(lst, slug, members, esc):
     """The thread's dates in the part being built, by year, with the muted links across the divides (STYLE 1-2)."""
     half = CUR["half"]
     if half is None or not cfg(lst):
         mine, before, after = members, None, None
     else:
-        mine = [m for m in members if half_of_date(lst, loose.place_iso(m)) == half]
-        earlier = [m for m in members if half_of_date(lst, loose.place_iso(m)) < half]
-        later = [m for m in members if half_of_date(lst, loose.place_iso(m)) > half]
+        at = halves(lst, members)
+        mine = [m for m, h in zip(members, at) if h == half]
+        earlier = [m for m, h in zip(members, at) if h < half]
+        later = [m for m, h in zip(members, at) if h > half]
         before = earlier[-1] if earlier else None
         after = later[0] if later else None
 

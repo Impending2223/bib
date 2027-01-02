@@ -241,7 +241,7 @@ def tagged(series):
     for lst in series.lists.values():
         if lst.kind != "calendar":
             continue
-        for sec, e in lst.entries():
+        for sec, e in store.for_tables(lst):
             for t in e.get("tags", []):
                 m = re.match(r"^legislatures:(\d{4})(-\d\d-\d\d)?$", t)
                 if m:

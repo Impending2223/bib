@@ -141,20 +141,23 @@ def _with_inherited(lst, slug, own):
 
 def members(lst, slug):
     from . import build
-    return _with_inherited(lst, slug, build.index_members(lst).get(slug, []))
+    return store.kept(("thread's own", id(lst), slug),
+                      lambda: _with_inherited(lst, slug, build.index_members(lst).get(slug, [])), lst)
 
 
 def family(lst, slug):
     """The entries of the thread, of every thread under it and of those it inherits, an entry once
     (build.thread_members)."""
     from . import build
-    return _with_inherited(lst, slug, build.thread_members(lst).get(slug, []))
+    return store.kept(("thread's family", id(lst), slug),
+                      lambda: _with_inherited(lst, slug, build.thread_members(lst).get(slug, [])), lst)
 
 
 def slugs(lst):
     """The threads with a page: those with entries in their family (their own or a subthread's: STYLE 9), not an old
     name (`see:`), in the index's order."""
-    return [s for s, te in lst.threads().items() if not te.get("see") and family(lst, s)]
+    return list(store.kept(("threads with a page", id(lst)), lambda: [
+        s for s, te in lst.threads().items() if not te.get("see") and family(lst, s)], lst))
 
 
 def under(lst, slug):

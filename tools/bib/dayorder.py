@@ -348,6 +348,10 @@ _SEE = {}
 def _see_map(lst):
     """(id -> the ids `follows:` links it to, either way, in the calendar's order; id -> entry), kept for the list
     while its sections' entries stand."""
+    return store.kept(("see map", id(lst)), lambda: _see_made(lst), lst)
+
+
+def _see_made(lst):
     key = (id(lst), tuple((len(s.entries), id(s.entries)) for s in lst.walk()))
     if _SEE.get(id(lst), (None,))[0] == key:
         return _SEE[id(lst)][1:]

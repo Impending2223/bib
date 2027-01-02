@@ -472,6 +472,29 @@ class List:
         return bool(e and e.get("parent") and not e.get("c"))
 
 
+COMMON_TAGS = ("name:", "a:", "i:", "x:", "polity:", "vis:", "place:", "province:", "city:", "state:", "ok:",
+               "source:", "topic:")                    # the families that name no table
+
+MEMO = None        # in a build (build.run), what kept() holds to its end: the entries do not change under it
+
+
+def kept(key, make, *of):
+    """make(), once a build for the key; outside one, afresh each time. of: what the key's id()s are of, held with it."""
+    if MEMO is None:
+        return make()
+    if key not in MEMO:
+        MEMO[key] = (make(), of)
+    return MEMO[key][0]
+
+
+def for_tables(lst):
+    """Of a list's entries(), those with a tag outside the common families (COMMON_TAGS): every one that may carry a
+    table, a map or a race. A page's injectors ask for them, some twenty a page; in a build they are found once."""
+    return kept(("for tables", id(lst)), lambda: [
+        (s, e) for s, e in lst.entries()
+        if any(not str(t).startswith(COMMON_TAGS) for t in e.get("tags") or ())], lst)
+
+
 class Series:
     def __init__(self, root=ROOT):
         self.root = root

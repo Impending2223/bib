@@ -107,3 +107,25 @@ def test_a_section_files_entries_are_read_by_id():
     text = "entries:\n  - id: cal.1961-04-15.x\n    c: One.\n  - id: 'cal.1961-04-16.y'\n    c: Two.\n"
     assert P.blocks(text) == {"cal.1961-04-15.x": "  - id: cal.1961-04-15.x\n    c: One.",
                               "cal.1961-04-16.y": "  - id: 'cal.1961-04-16.y'\n    c: Two."}
+
+
+def test_the_parts_hold_every_patch_once_and_join(tmp_path):
+    """Three machines share the patches (Jan. 2, 2027): none left out, none twice; the joined index as one run's."""
+    import json
+    import pytest
+    from bib import patchpages as P
+    names = [f"{i:04d}.yaml" for i in range(100)]
+    parts = [P.part_of(names, f"{k}/3") for k in (1, 2, 3)]
+    assert sorted(sum(parts, [])) == names and all(parts)
+    with pytest.raises(ValueError):
+        P.part_of(names, "4/3")
+    d = tmp_path / "patches"
+    d.mkdir()
+    for k in (1, 2):
+        (d / f"index-{k}.json").write_text(json.dumps([{"n": n, "shown": 1} for n in parts[k - 1]]))
+    with pytest.raises(FileNotFoundError):                # a part that did not come: no index, not a short one
+        P.join(str(tmp_path), 3)
+    (d / "index-3.json").write_text(json.dumps([{"n": n, "shown": 1} for n in parts[2]]))
+    assert P.join(str(tmp_path), 3) == 100
+    assert [x["n"] for x in json.loads((d / "index.json").read_text())] == names
+    assert sorted(p.name for p in d.iterdir()) == ["index.json"]

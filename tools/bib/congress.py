@@ -524,7 +524,7 @@ def inject(page, series, linker, mode):
     for lst in series.lists.values():
         if lst.kind != "calendar":
             continue
-        for sec, e in lst.entries():
+        for sec, e in store.for_tables(lst):
             tags = [t for t in e.get("tags") or [] if t.startswith(("election:", "congress:", "committees:"))]
             if not tags or not contents.holds(page, e["id"]):
                 continue

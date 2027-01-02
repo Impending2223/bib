@@ -77,7 +77,7 @@ STYLE = """<style id="ptstyle">
 def tagged(series):
     """[(key, entry id)] for every calendar entry tagged for a table."""
     return [(m.group(1), e["id"]) for lst in series.lists.values() if lst.kind == "calendar"
-            for _, e in lst.entries() for m in (TAG.match(str(t)) for t in e.get("tags") or []) if m]
+            for _, e in store.for_tables(lst) for m in (TAG.match(str(t)) for t in e.get("tags") or []) if m]
 
 
 def inject(page, series):

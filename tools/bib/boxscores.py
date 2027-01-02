@@ -134,7 +134,7 @@ def tagged(series):
     out = {}
     for lst in series.lists.values():
         if lst.kind == "calendar":
-            for _, e in lst.entries():
+            for _, e in store.for_tables(lst):
                 for t in e.get("tags") or []:
                     if t.startswith("boxscore:"):
                         out[t[9:]] = e["id"]
