@@ -48,11 +48,12 @@ STYLE:
     1962" before we need to"): cut at the year marks of its Life (a paragraph or a day's block goes with the year of
     its first sentence), its years packed in order to the fill as a letter's persons are (pack), so as few pages as
     hold it, a year alone on a page only where the years beside it do not fit with it; a single year over budget is
-    reported, not cut finer. The head (the description, "In the series") on the first page, the lists after the Life
+    cut in halves, and a half over in quarters (the owner, Jan. 1, 2027; names-kennedyjohnf-1961H1, -1961Q3; "Kennedy, John
+    F., Jan.–June 1961"), by its months; a quarter over is reported, not cut finer. The head (the description, "In the series") on the first page, the lists after the Life
     (the record, Publications ... Secondary sources) on the last. Each page labelled by the person and its years
     ("Zhou Enlai, 1960–62"; the page names-zhouenlai-1960-62), in the letter's bar and in the sequence in place of
     his one page; its h1 "Names: Zhou Enlai, 1960–62", a later page's h2 his name and its years. The plan from the
-    sizes the Names build measured (.cache/pages-map.json `names-years`: an entry alone on a page, by year). Links:
+    sizes the Names build measured (.cache/pages-map.json `names-years`: an entry alone on a page, by year and month). Links:
     his key, his heading's and the forms joined in his entry on the first page (names_href); an entry's anchor
     ('<key>~cal.1965-…', its footnotes' 'fn-'/'fr-') on the page of its id's year, the build's exceptions (an entry
     shown in another year) in a map; each page of his years forwards an anchor it does not hold to the one that does
@@ -210,7 +211,7 @@ def names_sequence(letters):
 
 # ---------------------------------------------------------------- Names: one person's entry in ranges of years
 
-ENTRY_ANCHOR = re.compile(r"^(?:f[nr]-)?(.+?)~cal\.(\d{4})")
+ENTRY_ANCHOR = re.compile(r"^(?:f[nr]-)?(.+?)~cal\.(\d{4}(?:-\d\d)?)")
 
 
 def person_of(anchor):
@@ -220,28 +221,43 @@ def person_of(anchor):
     return m.group(1) if m else anchor
 
 
+def ym(when):
+    """A year or a month (1961, '1961', '1961-07') as (year, month), a year alone as its January."""
+    y, _, m = str(when).partition("-")
+    return int(y), int(m or 1)
+
+
+def ym_js(when):
+    """The same as a number for the forwarding scripts: 1961, and 1961.07 for a later month."""
+    y, m = ym(when)
+    return y if m == 1 else round(y + m / 100, 2)
+
+
 def year_index(years, year):
-    """The index of the part of a person's years [{page, from, ...}] that holds the year: the last whose `from` is at
-    or before it; a year before them all, the first."""
+    """The index of the part of a person's years [{page, from, ...}] that holds the year or the month ('1961-07'): the
+    last whose `from` is at or before it; one before them all, the first."""
     i = 0
     for j, p in enumerate(years[1:], 1):
-        if year is not None and int(p["from"]) <= int(year):
+        if year is not None and ym(p["from"]) <= ym(year):
             i = j
     return i
 
 
 def year_page(years, anchor, exact=None):
     """The page of a person's years that holds the anchor: an exception the build found (exact: an entry shown in
-    another year than its id's), else an entry's by the year in its id, else (his key, his heading, the forms joined
+    another year or month than its id's), else an entry's by the date in its id, else (his key, his heading, the forms joined
     in his entry) the first."""
     if exact and anchor in exact:
         return exact[anchor]
     m = ENTRY_ANCHOR.match(anchor)
-    return years[year_index(years, int(m.group(2)) if m else None)]["page"]
+    return years[year_index(years, m.group(2) if m else None)]["page"]
 
 
 def years_text(a, b, dash="–"):
-    """A range of years as the series writes it: '1966', '1960–64', '1898–1962'."""
+    """A range of years as the series writes it: '1966', '1960–64', '1898–1962'; part of one, 'Jan.–June 1961'."""
+    if "-" in str(a):
+        from .loose import MON
+        return f"{MON[ym(a)[1] - 1]}–{MON[ym(b)[1] - 1]} {ym(a)[0]}"
     a, b = int(a), int(b)
     if a == b:
         return str(a)
@@ -251,18 +267,50 @@ def years_text(a, b, dash="–"):
 CJK = re.compile(r"\s*[\u2e80-\u9fff\uf900-\ufaff\u3000-\u303f\uac00-\ud7af]+")
 
 
-def names_years(name, key, sizes, target, base=None):
+def span_code(a, b):
+    """A range of years in a page's name: '1960-64'; a half of one or a quarter, '1961H1', '1961Q3' (the owner's names)."""
+    if "-" not in str(a):
+        return years_text(a, b, "-")
+    (y, m), (_, n) = ym(a), ym(b)
+    return f"{y}H{m // 6 + 1}" if n - m == 5 else f"{y}Q{m // 3 + 1}"
+
+
+def year_spans(y, months, target, a=1, b=12):
+    """A year of a person's entry over the target, {month: bytes}, in halves, and a half still over in quarters (the
+    owner, Jan. 1, 2027: "Shouldn't we go to halves first? Then quarters?"): [('1961-01', '1961-06'), ...]. A half
+    given (a, b), its quarters."""
+    step = (b - a + 1) // 2
+    out = []
+    for m in (a, a + step):
+        z = m + step - 1
+        if step == 6 and sum(months.get(k, 0) for k in range(m, z + 1)) > target:
+            out += year_spans(y, months, target, m, z)
+        else:
+            out.append((f"{y}-{m:02d}", f"{y}-{z:02d}"))
+    return out
+
+
+def months_of(data, y):
+    """{month: bytes} of a year of a person's entry, as the Names build measured it (names_cache); {} where it did not."""
+    return {int(m): n for m, n in (data.get("months") or {}).get(str(y)) or []}
+
+
+def names_years(name, key, sizes, target, base=None, months=None):
     """[{page, from, to, label}]: a person's Names entry, its sizes by year [(year, bytes)] in order (the first year's
     with the entry's head, the last's with its lists), packed in order to the target and cut only at a year's mark:
     as few pages as hold it, a year alone on a page only where the years beside it do not fit with it (STYLE 6). Each
     page labelled by the person and its years ("Zhou Enlai, 1960–62"), named by his key and the years
-    (names-zhouenlai-1960-62). None where one page holds it."""
-    runs = pack([(int(y), n) for y, n in sizes], target)
+    (names-zhouenlai-1960-62). A year over the target alone is in halves, then quarters, by its months (months(year):
+    {month: bytes}; year_spans). None where one page holds it."""
+    size, runs = {int(y): n for y, n in sizes}, []
+    for r in pack([(int(y), n) for y, n in sizes], target):
+        mm = months(r[0]) if months and len(r) == 1 and size[r[0]] > target else None
+        runs += year_spans(r[0], mm, target) if mm else [(r[0], r[-1])]
     if len(runs) < 2:
         return None
     nm = CJK.sub("", name).strip() or name
     base = base or "names-" + re.sub(r"[^a-z]", "", key)
-    return [{"page": f"{base}-{years_text(r[0], r[-1], '-')}", "from": r[0], "to": r[-1],
+    return [{"page": f"{base}-{span_code(r[0], r[-1])}", "from": r[0], "to": r[-1],
              "label": f"{nm}, {years_text(r[0], r[-1])}"} for r in runs]
 
 
@@ -298,14 +346,14 @@ def retired_years_page(page):
 
 
 YEARS_JS = r"""function(D,h){
-    var p=D.x[h], m=/~cal\.(\d{4})/.exec(h);
-    if(!p){ p=D.p[0][1]; if(m) for(var i=1;i<D.p.length;i++) if(+m[1]>=D.p[i][0]) p=D.p[i][1]; }
+    var p=D.x[h], m=/~cal\.(\d{4})(?:-(\d\d))?/.exec(h);
+    if(!p){ p=D.p[0][1]; if(m) for(var i=1;i<D.p.length;i++) if(+(m[1]+'.'+(m[2]||0))>=D.p[i][0]) p=D.p[i][1]; }
     return p;
   }"""
 
 
 def _years_data(years, exact, me):
-    return json.dumps({"p": [[int(q["from"]), q["page"]] for q in years], "x": exact or {}, "me": me},
+    return json.dumps({"p": [[ym_js(q["from"]), q["page"]] for q in years], "x": exact or {}, "me": me},
                       ensure_ascii=False, sort_keys=True, separators=(",", ":")).replace("</", "<\\/")
 
 
@@ -850,7 +898,7 @@ def names_stub(letter, alias):
     """A letter's old page (names-m.html), now in ranges: sends an anchor to its range's page, an alias to its
     person's page; with none, to the letter's first range."""
     data = json.dumps({"f": [[str(p["from"]), p["page"]] + ([str(p["only"])] if p.get("only") else [])
-                             + ([[[int(q["from"]), q["page"]] for q in p["years"]]] if p.get("years") else [])
+                             + ([[[ym_js(q["from"]), q["page"]] for q in p["years"]]] if p.get("years") else [])
                              for p in names_parts(letter)], "a": alias},
                       ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     first = names_parts(letter)[0]["page"]
@@ -876,8 +924,8 @@ index</a>.</p></noscript>
     var q=h.indexOf('~')>0?h.replace(/^f[nr]-/,'').split('~')[0]:h;    /* an entry in a person's Life: his */
     var k=0; for(var i=0;i<D.f.length;i++) if(q>=D.f[i][0]) k=i;
     if(D.f[k][2]&&q!==D.f[k][2]&&k+1<D.f.length) k++;    /* a page of one person: his alone */
-    var p=D.f[k][1], Y=D.f[k][2]===q&&D.f[k][3], m=/~cal\\.(\\d{{4}})/.exec(h);
-    if(Y){{ p=Y[0][1]; if(m) for(var j=1;j<Y.length;j++) if(+m[1]>=Y[j][0]) p=Y[j][1]; }}   /* his entry in years */
+    var p=D.f[k][1], Y=D.f[k][2]===q&&D.f[k][3], m=/~cal\\.(\\d{{4}})(?:-(\\d\\d))?/.exec(h);
+    if(Y){{ p=Y[0][1]; if(m) for(var j=1;j<Y.length;j++) if(+(m[1]+'.'+(m[2]||0))>=Y[j][0]) p=Y[j][1]; }}   /* his entry in years */
     location.replace(p+'.html#'+h);
   }}
   go(); window.addEventListener('hashchange',go);
@@ -973,12 +1021,16 @@ def left_over(name, fam, live):
 
 
 def one_year(name):
-    """A page of one person's entry that holds one year of it: no split by years divides it (STYLE 6)."""
+    """A page of one person's entry that no split divides (STYLE 6): a quarter of a year of it, or a year or a half whose
+    months the build has not measured."""
     got = year_of_page(name[:-5] if name.endswith(".html") else name)
     if not got:
         return False
     q = got[1][got[2]]
-    return q.get("to") is not None and int(q["from"]) == int(q["to"])
+    if q.get("to") is None or ym(q["from"])[0] != ym(q["to"])[0]:
+        return False
+    return "-" in str(q["from"]) and ym(q["to"])[1] - ym(q["from"])[1] < 5 \
+        or not months_of(names_cache().get(str(got[0]["only"])) or {}, ym(q["from"])[0])
 
 
 def _sizes_of(text, rx_start, end_marks=("</main>",)):
@@ -1161,7 +1213,8 @@ def person_years(part, key, target, last=False):
     data = names_cache().get(key)
     if not data:
         return None
-    yrs = names_years(data["name"], key, data["years"], target - int(data.get("fixed") or 0))
+    yrs = names_years(data["name"], key, data["years"], target - int(data.get("fixed") or 0),
+                      months=lambda y: months_of(data, y))
     if not yrs:
         return None
     out = dict(part)
@@ -1184,13 +1237,22 @@ def recut_years(part, by, target):
         if not x or not x["over"] or x.get("alone"):
             new.append(dict(q))
             continue
-        hi = int(years[i + 1]["from"]) if i + 1 < len(years) else None
+        room = target - int(data.get("fixed") or 0)
+        if "-" in str(q["from"]):                       # half a year, in quarters
+            y, a = ym(q["from"])
+            nm = str(q["label"]).rsplit(", ", 1)[0]
+            new += [{"page": f"{q['page'].rsplit('-', 1)[0]}-{span_code(*s)}", "from": s[0], "to": s[1],
+                     "label": f"{nm}, {years_text(*s)}"} for s in year_spans(y, months_of(data, y), room, a, a + 5)]
+            changed = True
+            continue
+        hi = ym(years[i + 1]["from"])[0] if i + 1 < len(years) else None
         sizes = [(y, n) for y, n in data["years"] if (i == 0 or int(y) >= int(q["from"])) and (hi is None or int(y) < hi)]
-        sub = names_years(data["name"], str(part["only"]), sizes, target - int(data.get("fixed") or 0))
+        sub = names_years(data["name"], str(part["only"]), sizes, room,
+                          months=lambda y: months_of(data, y))
         if not sub:
             new.append(dict(q))
             continue
-        if i:
+        if i and "-" not in str(sub[0]["from"]):
             sub[0]["from"] = q["from"]
         new += sub
         changed = True
@@ -1588,14 +1650,14 @@ def report(rows, prop=None):
         if r["stub"]:
             continue
         mark = (("OVER, a third of a third of a month: the calendar's least part" if r["family"] == "cal" else
-                 "OVER, one year of one person: no split by years divides it") if r.get("alone") else "OVER") if r["over"] else (
+                 "OVER, the least part of one person's entry: no split divides it") if r.get("alone") else "OVER") if r["over"] else (
             "exempt" if r["exempt"] else "")
         out.append(f"{r['page']:<36} {mb(r['bytes']):>9} {r['units']:>8,} {r['unit']:<7}  {mb(r['budget']):>6} {mark}")
     stubs = [r["page"] for r in rows if r["stub"]]
     over = [r for r in rows if r["over"]]
     out.append(f"{len(rows) - len(stubs)} pages, {sum(r['bytes'] for r in rows if not r['stub']) / MB:.0f} MB; "
                f"{len(stubs)} forwarding stubs; {len(over)} over budget"
-               + (f" ({sum(1 for r in over if r.get('alone'))} a third of a third of a month of the calendar or a single year of one "
+               + (f" ({sum(1 for r in over if r.get('alone'))} a third of a third of a month of the calendar or a least part of one "
                   "person's Names entry, which no split divides)"
                   if any(r.get("alone") for r in over) else ""))
     for r in rows:

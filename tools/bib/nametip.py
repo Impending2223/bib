@@ -98,7 +98,7 @@ def beside(key, name):
 
 def key_of(url):
     """The person's key in a name entry's address ('...names-m.html#mao-zedong~cal.1966-...')."""
-    return re.sub(r"(~.*|-y\d{4})$", "", str(url or "").rsplit("#", 1)[-1])
+    return re.sub(r"(~.*|-y\d{4}(?:-\d\d)?)$", "", str(url or "").rsplit("#", 1)[-1])
 
 
 def persons(series, e):

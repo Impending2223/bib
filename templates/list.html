@@ -207,9 +207,9 @@ ol.e>li:last-child{border-bottom:0}
   // breadcrumb
   var crumb=document.getElementById('crumb');
   function zh(t){return t.replace(/[\u3400-\u9fff]+/g,'<span lang="zh">$&</span>');}
-  function weekday(id,c){            // a day's, in the Japanese form, after its number: "8 火曜"
-    var m=/^(?:.*-)?d(\d{4})-(\d\d)-(\d\d)$/.exec(id); if(!m||!/^\d+$/.test(c)) return '';
-    return ' <span class="wj" lang="ja">'+'日月火水木金土'.charAt(new Date(Date.UTC(+m[1],m[2]-1,+m[3])).getUTCDay())+'曜</span>';}
+  function weekday(id){              // a day's weekday after its number, "8 火" (the owner, Jan. 1, 2027)
+    var m=/^(?:.*-)?d(\d{4})-(\d\d)-(\d\d)$/.exec(id);
+    return m?' '+zh('日月火水木金土'.charAt(new Date(Date.UTC(+m[1],m[2]-1,+m[3])).getUTCDay())):'';}
   function updateCrumb(i){
     if(i<0){var tp=crumb.getAttribute('data-top'); crumb.innerHTML='<b>'+(tp?zh(tp):document.title)+'</b>';return;}
     var parts=[], need=7;
@@ -221,7 +221,7 @@ ol.e>li:last-child{border-bottom:0}
         // (data-ytop, data-up), the last to this heading (tools/bib/calsplit.py, STYLE 17)
         if(yt && c.indexOf(' / ')>0){ var us=c.split(' / '), up=[yt].concat((h.getAttribute('data-up')||'').split(' ').filter(Boolean));
           for(var u=us.length-1;u>=0;u--) parts.unshift({t:zh(us[u]),h:u<us.length-1&&up[u]||'#'+h.id}); }
-        else parts.unshift({t:c,d:weekday(h.id,c),h:(lvl(h)>2||h.hasAttribute('data-h'))?'#'+h.id:null});
+        else parts.unshift({t:c,d:weekday(h.id),h:(lvl(h)>2||h.hasAttribute('data-h'))?'#'+h.id:null});
         need=L; } if(L===2) break; }
     crumb.innerHTML=parts.map(function(p,j){var t=(j===parts.length-1?'<b>'+p.t+'</b>':p.t)+(p.d||'');
       return p.h?'<a href="'+p.h+'">'+t+'</a>':t;}).join(' / ');

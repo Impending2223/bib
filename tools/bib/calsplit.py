@@ -137,11 +137,10 @@ STYLE:
     "Continuing" line still points back to an entry of an earlier third.
     The names (loose.third_names, written into list.yaml by pages.py): the heading "1960, Mid-January 一月中旬", the
     Chinese in lang="zh" and never broken across lines (zh_marked); a third's third, "1960 November
-    7–10", no Chinese. The top bar (the owner, Jan. 1, 2027: "each available unit separate"): "1960 / Nov. / 上 / 下 / 8
-    火曜" (`bar:`, then the day as the page scrolls), 上中下 the third of what stands before it, each unit a link to the
+    7–10", no Chinese. The top bar (the owner, Jan. 1, 2027: "each available unit separate"): "1960 / Nov. / 上 / 下 / 8 火" (`bar:`, then the day as the page scrolls), 上中下 the third of what stands before it, each unit a link to the
     first page and heading of its own, on this page or another (build.headings: `data-ytop` the year's, `data-up` the
-    month's and the third's), the month in its brief form on every page, the weekday in the Japanese form so that a
-    Sunday does not read "the 6th".
+    month's and the third's), the month in its brief form on every page, the weekday
+    after the day.
     An anchor that names a day goes by the day (by_rule, years: a month's first part under its month, "1960-01", a later
     one under its first day, "1960-01-11"); one that names the month alone goes to the first third.
 """

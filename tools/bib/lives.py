@@ -2104,13 +2104,13 @@ def shown_day(e):
 
 
 def shown_year(e):
-    """The year of a Life a calendar entry is shown in, or None."""
-    m = re.match(r"\d{4}", shown_day(e)) if e.get("date") else None
-    return int(m.group()) if m else None
+    """The month of a Life a calendar entry is shown in ('1961-04'; '1961' where it has none), or None."""
+    m = re.match(r"\d{4}(?:-\d\d)?", shown_day(e)) if e.get("date") else None
+    return m.group() if m else None
 
 
 def life_years(series, linker=None):
-    """{key: (his years' parts, {entry id: the year his Life shows it in})} for each person whose name entry is split
+    """{key: (his years' parts, {entry id: the month his Life shows it in})} for each person whose name entry is split
     by years (pages.py, STYLE 6), found without rendering the Lives: the calendar's pages, built before the Names,
     link to an entry's place in them (namelinks.at_entry). Made once a plan (pages.reset)."""
     from . import pages as PG
@@ -2167,7 +2167,7 @@ def calendar_sentences(ptrs, cal, key=""):
         # footnotes' own anchors stay on this page
         li = re.sub(r'href="#(?!f[nr]-)([^"]+)"', lambda m: f'href="{esc(SITE + lst.key)}.html#{m.group(1)}"', li)
         if own:                          # not a name in its own entry (namelinks): his own in the Names: line plain
-            li = re.sub(r'<a class="nm" href="[^"#]*#(' + own + r')(?:~[^"]*|-y\d+)?">(.*?)</a>', r"\2", li)
+            li = re.sub(r'<a class="nm" href="[^"#]*#(' + own + r')(?:~[^"]*|-y[\d-]+)?">(.*?)</a>', r"\2", li)
         li = nametip.in_full(ptrs.series, li, seen)
         d = str(e.get("date") or "")
         if len(d) == 10 and daybook.end_of(e) == datetime.date.fromisoformat(d):
@@ -2395,8 +2395,8 @@ def life_html(sents):
 
 
 def life_chunks(sents):
-    """life_html's paragraphs and day blocks in order, each with the year of its first sentence: [(year, html)], the
-    marks a person's entry is cut at when it is over the pages' budget (pages.py, STYLE 6). A sentence with no year in
+    """life_html's paragraphs and day blocks in order, each with the month of its first sentence: [('1961-04', html)]
+    (pages.ym; a year alone, '1961'), the marks a person's entry is cut at when it is over the pages' budget (pages.py, STYLE 6). A sentence with no year in
     its key takes the year before it (the first, the first year after it)."""
     paras, cur, block, first = [], [], None, None
 
@@ -2436,12 +2436,13 @@ def life_chunks(sents):
         block = key
     close()
     close_day()
-    years = [int(k[:4]) if re.match(r"\d{4}", str(k or "")) else None for k, _ in paras]
+    got = [re.match(r"\d{4}(?:-\d\d)?", str(k or "")) for k, _ in paras]
+    years = [m.group() if m else None for m in got]
     known = [y for y in years if y is not None]
-    last = known[0] if known else 0
+    last = known[0][:4] if known else "0"
     out = []
     for y, (_, p) in zip(years, paras):
-        last = y if y is not None else last
+        last = y if y is not None and not last.startswith(y) else last       # "1961" after "1961-04": April's page
         out.append((last, p if p.startswith('<div class="day') else f'<p class="lvl">{p}</p>'))
     return out
 
@@ -3449,13 +3450,17 @@ def pages(series, linker, template):
         return in_years[k]
 
     def sizes_of(p, head, life, tail):
-        ys = {}
-        for y, h in life:
-            ys[y] = ys.get(y, 0) + len(h.encode("utf-8"))
-        ys = sorted(ys.items()) or [(0, 0)]
-        ys[0] = (ys[0][0], ys[0][1] + sum(len(h.encode("utf-8")) + 1 for h in head))
-        ys[-1] = (ys[-1][0], ys[-1][1] + sum(len(h.encode("utf-8")) + 1 for h in tail))
-        return {"letter": letter_of(p), "name": re.sub(r"<[^>]+>", "", p["name"]), "years": [list(y) for y in ys]}
+        ms = {}
+        for when, h in life:
+            ms[PG.ym(when)] = ms.get(PG.ym(when), 0) + len(h.encode("utf-8"))
+        ms = ms or {(0, 1): 0}
+        ms[min(ms)] += sum(len(h.encode("utf-8")) + 1 for h in head)
+        ms[max(ms)] += sum(len(h.encode("utf-8")) + 1 for h in tail)
+        months = {}
+        for (y, m), n in sorted(ms.items()):
+            months.setdefault(str(y), []).append([m, n])
+        return {"letter": letter_of(p), "name": re.sub(r"<[^>]+>", "", p["name"]), "months": months,
+                "years": [[int(y), sum(n for _, n in mm)] for y, mm in months.items()]}
     from . import build
     order = []                           # the persons as the pages come to them, their entries made over the
     for L in sorted(by_letter):          # processors (par.py), taken up a page at a time

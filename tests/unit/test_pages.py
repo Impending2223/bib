@@ -414,7 +414,7 @@ def test_stubs_in_years(monkeypatch):
     t = pages.names_stub("z", {})
     assert ('["zhou-enlai","names-zhouenlai","zhou-enlai",[[1960,"names-zhouenlai-1960-61"],'
             '[1962,"names-zhouenlai-1962"],[1963,"names-zhouenlai-1963-76"]]]') in t
-    assert "/~cal\\.(\\d{4})/" in t
+    assert "/~cal\\.(\\d{4})(?:-(\\d\\d))?/" in t
     y = pages.years_script(ZY, "names-zhouenlai-1962")
     assert '"me":"names-zhouenlai-1962"' in y and "document.getElementById(h)" in y
     pages.reset()
@@ -481,7 +481,32 @@ def test_replan_years_keeps_pages_within_budget(monkeypatch, tmp_path):
     assert got[:2] == ZY[:2]
     assert [(q["from"], q["to"]) for q in got[2:]] == [(1963, 1963), (1965, 1976)]
     text = pages.report(rows)
-    assert "one year of one person" in text
+    assert "the least part of one person's entry" in text
+    pages.reset()
+
+
+K = {"1961": [[1, 900], [2, 900], [5, 900], [8, 1000], [11, 1000]]}
+
+
+def test_a_year_over_in_halves_then_quarters(monkeypatch, tmp_path):
+    """A year over budget in halves; the half still over in quarters; a later plan cuts a half the same way."""
+    data = {"letter": "k", "name": "Kennedy, John F.", "fixed": 0, "years": [[1960, 500], [1961, 4700]], "months": K}
+    _years_cache(monkeypatch, tmp_path, {"kennedy-john-f": data})
+    part = {"page": "names-kennedyjohnf", "from": "kennedy-john-f", "only": "kennedy-john-f", "label": "Kennedy, John F."}
+    got = pages.person_years(part, "kennedy-john-f", 2500)["years"]
+    assert [(q["page"], q["from"], q["to"], q["label"]) for q in got] == [
+        ("names-kennedyjohnf-1960", 1960, 1960, "Kennedy, John F., 1960"),
+        ("names-kennedyjohnf-1961Q1", "1961-01", "1961-03", "Kennedy, John F., Jan.–Mar. 1961"),
+        ("names-kennedyjohnf-1961Q2", "1961-04", "1961-06", "Kennedy, John F., Apr.–June 1961"),
+        ("names-kennedyjohnf-1961H2", "1961-07", "1961-12", "Kennedy, John F., July–Dec. 1961")]
+    at = lambda a: pages.year_page(got, f"kennedy-john-f~cal.{a}.x")
+    assert [at(a)[-6:] for a in ("1961", "1961-03-31", "1961-04", "1961-06-30", "1961-07-01", "1961-12-31", "1965")] == [
+        "1961Q1", "1961Q1", "1961Q2", "1961Q2", "1961H2", "1961H2", "1961H2"]
+    assert pages._years_data(got, {}, "m").startswith('{"me":"m","p":[[1960,') and '[1961.07,' in pages._years_data(got, {}, "m")
+    conf_(monkeypatch, {"budget": 1500, "fill": 1.0, "names": {"k": [dict(part, years=got)]}})
+    again = pages.recut_years(dict(part, years=got), {"names-kennedyjohnf-1961H2.html": {"over": True}}, 1500)["years"]
+    assert again[:3] == got[:3] and [q["page"][-6:] for q in again[3:]] == ["1961Q3", "1961Q4"]
+    assert pages.one_year("names-kennedyjohnf-1961Q1.html") and not pages.one_year("names-kennedyjohnf-1961H2.html")
     pages.reset()
 
 
@@ -493,7 +518,7 @@ def test_life_chunks_years():
          lives.sent("1949", "Premier.", ["C"]), lives.sent("x", "Then.", ["D"])]
     c = dict(lives.sent("1961-04-17", "<li>e</li>", para=True, kind="cal"), head='<div class="day"><div class="dh">')
     got = lives.life_chunks(s + [c])
-    assert [y for y, _ in got] == [1898, 1898, 1949, 1949, 1961]
+    assert [y for y, _ in got] == ["1898", "1898-03", "1949", "1949", "1961-04"]
     assert lives.life_html(s + [c]) == "".join(h for _, h in got)
     assert got[-1][1].startswith('<div class="day')
 

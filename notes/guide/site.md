@@ -56,8 +56,8 @@ Decisions on the site's layout the owner approved, and the code that carries the
 
 ## The top bar
 
-- Each unit of the date stands apart, and is a link to the first entry of its span, on this page or another (the owner, Jan. 1, 2027): "1960 / Nov. / 8 火曜"; a month in thirds, "1960 / Nov. / 上 / 8 火曜"; a third in thirds, "1960 / Nov. / 上 / 下 / 8 火曜". 上 中 下 are the first, middle and last third of what stands before them.
-- The month is in its brief form on every page. The day's number is bold; its weekday follows in the Japanese form with 曜, muted, so that a Sunday (日曜) does not read "the 6th".
+- Each unit of the date stands apart, and is a link to the first entry of its span, on this page or another (the owner, Jan. 1, 2027): "1960 / Nov. / 8 火"; a month in thirds, "1960 / Nov. / 上 / 8 火"; a third in thirds, "1960 / Nov. / 上 / 下 / 8 火". 上 中 下 are the first, middle and last third of what stands before them.
+- The month is in its brief form on every page. The day's number is bold; its weekday follows, muted, in one character, without 曜, whose form differs between fonts (the owner, Jan. 1, 2027).
 - Nothing is dropped on a narrow screen without the owner's word. If room is short, the spaces about the strokes are made tighter first. The owner's phone: `calendar-contents.md`, "The test widths".
 - Code: `templates/list.html` (updateCrumb), `build.headings`, `calsplit.py` STYLE 17.
 
