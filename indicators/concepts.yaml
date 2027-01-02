@@ -90,10 +90,16 @@ series:
     reported have not been read yet.
 
   abroad-reserves: >-
-    The six countries' official reserves other than gold, $bn, at the month's end, not seasonally adjusted, and the change on
-    the month. Today: the IMF's series, from FRED ([United Kingdom]({F}TRESEGGBM052N), [West Germany]({F}TRESEGDEM052N),
-    [France]({F}TRESEGFRM052N), [Japan]({F}TRESEGJPM052N), [Italy]({F}TRESEGITM052N), [Canada]({F}TRESEGCAM052N)). The
-    figures as first reported have not been read yet.
+    The six countries' official reserves other than gold, $bn, at the month's end, not seasonally adjusted, the change on
+    the month, and the months of imports they would pay for. Today: the IMF's series, from FRED ([United Kingdom]({F}TRESEGGBM052N),
+    [West Germany]({F}TRESEGDEM052N), [France]({F}TRESEGFRM052N), [Japan]({F}TRESEGJPM052N), [Italy]({F}TRESEGITM052N),
+    [Canada]({F}TRESEGCAM052N)). The months of imports, worked out here: the reserves over the average month's imports of the
+    twelve months then ending, from the OECD's monthly figures ([United Kingdom]({F}XTIMVA01GBM667S),
+    [West Germany]({F}XTIMVA01DEM667S), [Japan]({F}XTIMVA01JPM667S), [Italy]({F}XTIMVA01ITM667S),
+    [Canada]({F}XTIMVA01CAM667S)); France's by estimate from [its yearly
+    imports](https://data.worldbank.org/indicator/TM.VAL.MRCH.CD.WT?locations=FR), from December 1960. Much of these reserves
+    was gold, so each December has a second line: [all reserves](https://data.worldbank.org/indicator/FI.RES.TOTL.CD) with
+    the gold, at the year's end. The figures as first reported have not been read yet.
 
   abroad-discount-rate: >-
     The central bank's rate for discounts and advances to commercial banks, at the month's end; one figure, as a rate is

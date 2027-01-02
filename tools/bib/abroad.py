@@ -28,6 +28,9 @@ STYLE (keep it):
     room for six columns.
  6. What a line's figure is ("registered", "survey (est.)", "1963 average") stands in grey after the country, as a unit
     does; a country with two lines is named once, and no rule parts them (the owner, Jan. 2, 2027).
+ 7. Reserves have in the third column the months of imports they would pay for, and each December a second line a
+    country, "with gold", its total and its months (the owner, Jan. 2, 2027). Gold is had for year-ends only, until the
+    *Bulletin*'s monthly table is read. The chart has a switch, Reserves | Months of imports.
 """
 import os
 
@@ -38,7 +41,8 @@ COUNTRY = {"uk": "United Kingdom", "frg": "West Germany", "france": "France", "j
            "canada": "Canada"}
 MEASURE = {"cpi": "Consumer prices", "industrial-production": "Industrial production", "unemployment": "Unemployment",
            "reserves": "Reserves other than gold", "discount-rate": "Central bank rate"}
-LINE = ("uk", "frg", "france", "france_survey", "japan", "italy", "canada")      # a table's lines, in order
+LINE = ("uk", "uk_gold", "frg", "frg_gold", "france", "france_survey", "france_gold", "japan", "japan_gold", "italy",
+        "italy_gold", "canada", "canada_gold")                       # a table's lines, in order
 SERIES = tuple(f"abroad-{m}" for m in MEASURE)
 RATE = "abroad-discount-rate"
 TITLE = "Economic indicators abroad"
@@ -58,7 +62,7 @@ def load():
             for r in d.get("rows") or []:
                 for p in [f"{r['p']}-{k:02d}" for k in range(1, 13)] if d.get("freq") == "A" else [str(r["p"])]:
                     rows.setdefault(p, {})[c] = r
-        monthly = {str(r["p"]) for d in of.values() if d.get("freq") != "A" for r in d.get("rows") or []}
+        monthly = {str(r["p"]) for d in of.values() if d.get("freq") == "M" for r in d.get("rows") or []}
         rows = {p: x for p, x in rows.items() if p in monthly}          # a yearly figure makes no month of its own
         if rows:
             out[f"abroad-{m}"] = {"id": f"abroad-{m}", "name": f"{name} abroad", "freq": "M", "kind": "abroad", "of": of,
@@ -69,9 +73,9 @@ def load():
 def label(d, c):
     """A line's name: the country, and what its figure is where the month has two of them or the figure is a year's."""
     how = d.get("how")
-    if c.startswith("france") and how:
+    if c.startswith("france") and how in ("registered", "survey"):
         return "France, " + ("registered" if how == "registered" else "survey (est.)")
-    return COUNTRY[c]
+    return COUNTRY[_country(c)] + (", with gold" if how == "gold" else "")
 
 
 def line_name(d, c, x, again=False):
@@ -112,8 +116,15 @@ def figure(d, r, col):
         return (f"{num(v, nd)}%" + (f", {signed(round(c, nd), nd)} pt" if c is not None else "")
                 + (f" ({signed(round(y, nd), nd)} pt {grey('y/y')})" if y is not None else ""))
     if unit == "millions of dollars":
-        return f"${num(v / 1000, 2)}bn" + (f", {signed(round(c / 1000, 2), 2)}bn" if c is not None else "")
+        return (f"${num(v / 1000, 2)}bn" + (f", {signed(round(c / 1000, 2), 2)}bn" if c is not None else "")
+                + (f" ({cover(r)})" if cover(r) and col == "now" else ""))
     return num(v) + (f", {signed(c)}%" if c is not None else "") + yoy_text(y)
+
+
+def cover(r):
+    """The months of imports the reserves would pay for (STYLE 7)."""
+    from .indicators import grey, num
+    return f"{num(r['cover'])} {grey('mo.' + (' est.' if r.get('cover_est') else ''))}" if r.get("cover") is not None else ""
 
 
 def parts(d, r, col):
@@ -132,7 +143,7 @@ def parts(d, r, col):
         return [f"{num(v, nd)}%", f"{signed(round(c, nd), nd)} pt" if c is not None else "",
                 f"{signed(round(y, nd), nd)} pt {grey('y/y')}" if y is not None else ""]
     if unit == "millions of dollars":
-        return [f"${num(v / 1000, 2)}bn", f"{signed(round(c / 1000, 2), 2)}bn" if c is not None else "", ""]
+        return [f"${num(v / 1000, 2)}bn", f"{signed(round(c / 1000, 2), 2)}bn" if c is not None else "", cover(r)]
     return [num(v), f"{signed(c)}%" if c is not None else "", f"{signed(y)}% {grey('y/y')}" if y is not None else ""]
 
 
@@ -192,7 +203,7 @@ def table(rows, year, href, aid="", cap=""):
     def head(sid, s, r, span):
         b = base(s, r)
         return (f'<tr class="g"><th colspan="{span}"><a href="{esc(href(sid))}">{esc(MEASURE[sid[7:]])}</a>'
-                f'{grey(f" {period_label(r["p"])}" + (f" ({b})" if b else ""))}</th></tr>')
+                f'{grey(f" {period_label(r["p"])}" + (f" ({b})" if b else " (and in months of imports)" if sid == "abroad-reserves" else ""))}</th></tr>')
     out = f'<div class="ind ind-sep ind-ab"{aid}>{cap}'
     if main:
         first = any(x.get("first") is not None for _, s, r in main for _, _, x in _lines(s, r))

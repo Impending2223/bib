@@ -65,7 +65,7 @@ HOT = {"cpi": 1, "wpi": 1, "deflator": 1, "unemployment": -1, "payrolls": 1, "in
        "spread": 1}
 LEVEL = {"taylor-gap", "rstar-gap"}
 YOY = {"cpi", "wpi", "deflator"}          # the price indexes: tinted by the change from a year earlier (STYLE 1)
-SIGNED = {"balance", "primary", "merchandise", "goods_services", "net", "free-reserves"}     # may cross zero (STYLE 6)
+SIGNED = {"balance", "primary", "merchandise", "goods_services", "net", "free-reserves", "cover"}     # may cross zero (STYLE 6)
 SPAN = ("1960-01-01", "1968-12-31")              # the tint's usual move (STYLE 1)
 CHART_SPAN = ("1960-01-01", "1970-12-31")
 
@@ -140,7 +140,7 @@ def tint(sid, s, r, which):
 
 def _view(s, key, rows, unit, **kw):
     """One figure of a row as a series of its own: rows [{p, first, now}]."""
-    return {"id": key, "name": s.get("name", ""), "freq": s.get("freq"), "rows": rows, "now": {"unit": unit}, **kw}
+    return {"id": key, "freq": s.get("freq"), "rows": rows, "now": {"unit": unit}, **{"name": s.get("name", ""), **kw}}
 
 
 def _scaled(v, unit):
@@ -204,6 +204,12 @@ def lines(sid, s):
             rows = [{**r["by"][c], "first": r["by"][c].get("first", r["by"][c].get("printed"))} for r in s["rows"] if c in r["by"]]
             if d.get("freq") == "A":                     # one figure a year, whatever month's line it stands in
                 rows = list({r["p"]: r for r in rows}.values())
+            if any(_num(r.get("cover")) for r in rows):           # reserves: the figure, and the months of imports it pays for
+                name = f'{s["name"]}: {abroad.label(d, c)}'
+                out.append((f"{sid}.{c}", [
+                    ("Reserves", _view(d, sid[7:], [{"p": r["p"], "now": _scaled(r.get("now"), "millions")} for r in rows], "$bn", name=name)),
+                    ("Months of imports", _view(d, "cover", [{"p": r["p"], "now": r.get("cover")} for r in rows], "months", name=name))], 0))
+                continue
             out.append((f"{sid}.{c}", [("", {**d, "id": sid[7:], "name": f'{s["name"]}: {abroad.label(d, c)}', "rows": rows})], 0))
         return out
     if kind == "poll":

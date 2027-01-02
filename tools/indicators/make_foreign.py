@@ -24,9 +24,16 @@ STYLE (keep it):
     yearly rate from the surveys (unemployed over labor force), spread over the months by the registered rate: the ratio
     of the two moves as little as it can from month to month while each year's months average to the year's rate (the
     proportional Denton method); a month with no registered figure has none. `yearly`: Italy, which has no monthly series.
+ 9. Months of imports (the owner, Jan. 2, 2027): `cover`, the month's reserves over the average month's imports of the twelve
+    months it ends (the OECD's monthly series, FRED). France has no monthly series before 1970: its yearly imports, the World
+    Bank's, stand in, a span across two years taking each by its share (`cover_est`, but not in December, when the span is the
+    year); so none before Dec. 1960. `<country>_gold-reserves`: each December, all reserves, gold at the official $35 an
+    ounce (the World Bank's series), and their months of imports.
 """
+import json
 import os
 import sys
+import urllib.request
 
 import yaml
 
@@ -52,6 +59,8 @@ for _c in COUNTRY:
                                              'OECD, production in industry except construction, seasonally adjusted')
     SERIES[f'{_c}-reserves'] = (f'TRESEG{ISO2[_c]}M052N', 'millions of dollars', 'diff',
                                 'IMF, reserves excluding gold, not seasonally adjusted')
+SERIES.update({f'{_c}_gold-reserves': (f'WB:FI.RES.TOTL.CD:{ISO[_c]}', 'millions of dollars', 'diff',
+                                       'IMF, by way of the World Bank: total reserves with the gold, at the year\'s end') for _c in COUNTRY})
 SERIES.update({
     'uk-unemployment': ('AURUKM', 'percent', 'pts', 'Bank of England, Three Centuries of Macroeconomic Data, unemployment rate, seasonally adjusted'),
     'frg-unemployment': ('LMUNRLTTDEM647S', 'percent', 'pts', 'OECD, registered unemployed, seasonally adjusted, as a share of the labor force'),
@@ -228,6 +237,41 @@ def unemployment(sid, get):
     return spread(registered(get(reg), lf), year), None, [SERIES[sid][0], FORCE[c], reg]
 
 
+IMPORTS = {c: f'XTIMVA01{ISO2[c]}M667S' for c in COUNTRY if c != 'france'}
+IMPORTS['france'] = 'WB:TM.VAL.MRCH.CD.WT:FRA'
+
+
+def mean_imports(c, get):
+    """{month: (the average month's imports of the twelve months it ends, $, whether an estimate)} (STYLE 9)."""
+    m, out = get(IMPORTS[c]), {}
+    for p in months(FIRST, LAST):
+        if c == 'france':                      # the span has k months of this year, 12-k of the last
+            k, a, b = int(p[5:7]), m.get(p[:4] + '-01'), m.get(f'{int(p[:4]) - 1}-01')
+            if a and (b or k == 12):
+                out[p] = ((a * k + (b or 0) * (12 - k)) / 144, k != 12)
+        else:
+            span = [m.get(before(p, n)) for n in range(12)]
+            if None not in span:
+                out[p] = (sum(span) / 12, False)
+    return out
+
+
+def add_cover(rows, imports):
+    """The months of imports the row's reserves ($m) would pay for."""
+    for r in rows:
+        if r['p'] in imports:
+            m, est = imports[r['p']]
+            r['cover'] = round(r['now'] * 1e6 / m, 2)
+            if est:
+                r['cover_est'] = True
+    return rows
+
+
+def rows_gold(total):
+    """All reserves with the gold, $m, each December."""
+    return [{'p': f'{y}-12', 'now': round(total[f'{y}-01'] / 1e6, 1)} for y in range(int(FIRST[:4]), int(LAST[:4]))]
+
+
 def rows_yearly(cur):
     """A row a year, 1960-70: the rate, and its change on the year before."""
     out = []
@@ -238,6 +282,12 @@ def rows_yearly(cur):
 
 
 def fetch(fred):
+    """A series by its month. WB:<indicator>:<country>: the World Bank's yearly one, each year at its January."""
+    if fred.startswith('WB:'):
+        _, ind, iso = fred.split(':')
+        u = f'https://api.worldbank.org/v2/country/{iso}/indicator/{ind}?format=json&date=1959:1971&per_page=100'
+        with urllib.request.urlopen(u, timeout=60) as f:
+            return {r['date'] + '-01': r['value'] for r in json.load(f)[1] if r['value'] is not None}
     _, rows = csv_get(f'{FRED_CSV}id={fred}&cosd=1956-01-01&coed=1971-12-01')
     return {r[0][:7]: num(r[1]) for r in rows}
 
@@ -256,6 +306,10 @@ def make(sid, get=fetch):
             r['count'] = int(count[r['p']])
         now = {'label': label, 'unit': unit, 'source': 'FRED ' + ', '.join(used),
                'url': f'https://fred.stlouisfed.org/series/{fred}'}
+    elif country.endswith('_gold'):
+        rows = add_cover(rows_gold(get(fred)), mean_imports(country[:-5], get))
+        now = {'label': label, 'unit': unit, 'source': 'World Bank FI.RES.TOTL.CD',
+               'url': f'https://data.worldbank.org/indicator/FI.RES.TOTL.CD?locations={ISO2[country[:-5]]}'}
     elif fred:
         cur = get(fred)
         if measure in BASE:
@@ -263,11 +317,15 @@ def make(sid, get=fetch):
         if measure == 'discount-rate' and disagree(country, cur):
             raise SystemExit(f'{sid}: {fred} differs from the page read: {disagree(country, cur)}')
         rows = rows_now(sid, cur, unit, kind)
+        if measure == 'reserves':
+            add_cover(rows, mean_imports(country, get))
         now = {'label': label, 'unit': unit, 'source': f'FRED {fred}',
                'url': f'https://fred.stlouisfed.org/series/{fred}'}
     d = {'id': sid, 'name': f'{MEASURE[measure]}, {COUNTRY[country.split("_")[0]]}', 'freq': 'A' if HOW.get(sid) == 'yearly' else 'M', 'change': kind, 'then': None, 'now': now}
     if sid in HOW:
         d['how'] = HOW[sid]
+    if country.endswith('_gold'):
+        d.update(freq='Y', how='gold')
     if measure == 'discount-rate':
         rows = add_read(country, rows)
         d['kind'] = 'rate'

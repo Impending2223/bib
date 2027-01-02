@@ -55,6 +55,28 @@ def test_the_survey_rate_is_spread_so_each_year_averages_to_its_own():
     assert r['1967-12'] > r['1967-11'] * 1.2                                     # the registered rate's own movement kept
 
 
+def test_reserves_in_months_of_imports():
+    def get(sid):
+        if sid.startswith('WB:TM'):
+            return {'1960-01': 12e9, '1961-01': 24e9, **{f'{y}-01': 24e9 for y in range(1962, 1972)}}
+        if sid.startswith('WB:FI'):
+            return {f'{y}-01': 6e9 for y in range(1960, 1971)}
+        return full(1e9) if sid.startswith('XTIM') else full(3000.0)
+    uk = {x['p']: x for x in mf.make('uk-reserves', get)['rows']}
+    assert uk['1960-01']['cover'] == 3.0 and 'cover_est' not in uk['1960-01']
+    fr = {x['p']: x for x in mf.make('france-reserves', get)['rows']}
+    assert 'cover' not in fr['1960-11'] and fr['1960-12']['cover'] == 3.0                     # no yearly figure for 1959
+    assert fr['1961-06']['cover'] == 2.0 and fr['1961-06']['cover_est'] and 'cover_est' not in fr['1961-12']
+    gold = mf.make('france_gold-reserves', get)
+    assert len(gold['rows']) == 10 and gold['rows'][1] == {'p': '1961-12', 'now': 6000.0, 'cover': 3.0}
+
+
+def test_december_has_a_line_with_the_gold():
+    june, dec = (_month(p).split('>Reserves')[1].split('>Rate<')[0] for p in ('1963-06', '1963-12'))
+    assert 'with gold' not in june and '3.2 <span class="u">mo.</span>' in june and '2.8 <span class="u">mo. est.</span>' in june
+    assert dec.count('with gold') == 6 == dec.count('<tr class="on">') and dec.count('France') == 1
+
+
 def test_italy_has_a_rate_a_year():
     d = mf.make('italy-unemployment', fred())
     assert d['freq'] == 'A' and len(d['rows']) == 11 and d['rows'][7] == {'p': '1967', 'now': 1.8, 'yoy_now': 0.3}
@@ -134,7 +156,7 @@ def test_a_first_figure_needs_its_issue():
 
 def test_the_files_kept_are_whole():
     data = mf.load()
-    assert len(data) == 31
+    assert len(data) == 37
     for sid, d in data.items():
         ps = [r['p'] for r in d['rows']]
         assert d['id'] == sid and ps == sorted(set(ps)) and mf.FIRST[:len(ps[0])] <= ps[0] and ps[-1] <= mf.LAST
