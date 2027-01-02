@@ -110,7 +110,8 @@ def sort_title(lst, slug):
 
 
 def sort_title_html(lst, slug, head=False):
-    """It, in light grey brackets: beside the name on the lists of the threads; head: a line of its own under the title
+    """It, in light grey brackets: beside the name on the lists of the threads, each calendar
+    page's own among them; head: a line of its own under the title
     of a thread's page (the owner, Jan. 1, 2027); nowhere else."""
     got = sort_title(lst, slug)
     if got and head:
@@ -483,6 +484,8 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
     if subj:
         parts.append(f'<span class="s">{text_html(subj, "s")}</span>')
     is_thread = lst.kind == "calendar" and e["id"].startswith(f"{lst.key}.thread.")
+    if is_thread and subj and calsplit.CUR["mode"] != "series":     # the title it is filed by, in grey
+        parts[-1] = parts[-1][:-len("</span>")] + sort_title_html(lst, e["id"].split(".", 2)[2]) + "</span>"
     if is_thread and e.get("see"):
         return redirect_thread_html(lst, e)  # an old name: a muted line linked to the thread's own (calsplit.py, STYLE 10)
     if is_thread and lst.is_ghost(e["id"].split(".", 2)[2]):
@@ -665,6 +668,8 @@ def ghost_thread_html(lst, e):
         return ""
     anchor = calsplit.thread_anchor(lst, slug, half)
     name = f'<a class="thgl" href="{calsplit.href(lst, half or 1, mine[0]["id"])}">{esc(thread_name(lst, slug))}</a>'
+    if calsplit.CUR["mode"] != "series":
+        name += sort_title_html(lst, slug)
     dates = calsplit.thread_dates_html(lst, slug, members, esc)
     return (f'<li id="{attr(anchor)}" class="thg" data-thread="{attr(slug)}"><span class="s">{name}</span>'
             f'<span class="n">{dates}</span></li>')
