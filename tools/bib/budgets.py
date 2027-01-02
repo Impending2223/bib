@@ -28,6 +28,10 @@ STYLE
     (U+2212). "*" is the source's "less than $50 million"; "—" no such line in this column.
  4. Totals: the printed total of each column, whatever the lines add to (`check` holds the lines to it within
     rounding: half a unit a line); a total the source labels otherwise says so on hover.
+    Under the two totals, each table's last line, "Surplus or deficit (−)": receipts less expenditures, each column from
+    its own two totals; under OMB's, also as a percent of the fiscal year's GDP (Table 1.2). A column with a total
+    printed rounded, or not the budget's (fiscal 1967's expenditures, interfund transactions not deducted), takes the balance kept beside it
+    (`balance`), its source on hover (the owner's request, Jan. 1, 2027).
  5. Under each table its notes, then its sources: for the first, each column's document, table, printed page, linked
     to the page of FRASER's scan; for the second, OMB's tables, linked, and the edition.
  6. The debt-limit table: one row an act, in order: the day approved (linked to its calendar entry), the Statutes cite
@@ -178,6 +182,32 @@ def now_table(fy):
     return out
 
 
+BALANCE = "Surplus or deficit (−)"
+
+
+def balance_cell(c):
+    """A column's receipts less its expenditures, in $bn, from the printed totals; the balance kept by hand where given."""
+    r, e, kept = c.get("receipts") or {}, c.get("expenditures") or {}, c.get("balance")
+    if kept:
+        return f'<td title="{esc(kept["source"])}">{minus(f"{bn(kept["m"], "m"):,.1f}")}</td>'
+    a, b = bn(r.get("total"), r.get("unit")), bn(e.get("total"), e.get("unit"))
+    if a is None or b is None or e.get("total_label") or r.get("total_label") or r.get("basis") != e.get("basis"):
+        return NA
+    return f'<td title="receipts less expenditures, from the totals above">{minus(f"{a - b:,.1f}")}</td>'
+
+
+def now_balance(fy):
+    """OMB's balance today: [(line, cell)], in $bn and as a percent of the fiscal year's GDP."""
+    t = today().get(fy) or {}
+    r, o, g = (t.get("receipts") or {}).get("total"), (t.get("outlays") or {}).get("total"), t.get("gdp")
+    if r is None or o is None:
+        return []
+    out = [(BALANCE, cell(r - o, "m"))]
+    if g:
+        out.append(("As a share of GDP", f'<td title="of ${g / 1000:,.1f} billion">{minus(f"{100 * (r - o) / g:.1f}")}%</td>'))
+    return out
+
+
 def colhead(blk, label):
     d = docs().get((blk or {}).get("doc")) or {}
     when = f"<br>{date(d['sent'])}" if d.get("sent") else ""
@@ -210,7 +240,8 @@ def now_sources():
     if not src:
         return ""
     return (f'<a href="{esc(src["receipts"]["url"])}">{ital(src["receipts"]["title"])}</a>; '
-            f'<a href="{esc(src["outlays"]["url"])}">{ital(src["outlays"]["title"])}</a> ({esc(src.get("edition", ""))}).')
+            f'<a href="{esc(src["outlays"]["url"])}">{ital(src["outlays"]["title"])}</a>; '
+            f'<a href="{esc(src["gdp"]["url"])}">{ital(src["gdp"]["title"])}</a> ({esc(src.get("edition", ""))}).')
 
 
 def edition():
@@ -219,7 +250,7 @@ def edition():
     return f"FY{m.group(1)} ed." if m else "OMB"
 
 
-def table(head, secs):
+def table(head, secs, balance=()):
     n = head.count("<th")
     body = []
     for title, rows, tot in secs:
@@ -227,6 +258,7 @@ def table(head, secs):
         for k, cells in rows:
             body.append(f"<tr><td>{esc(k)}</td>{''.join(cells)}</tr>")
         body.append(f'<tr class="bgt"><td>Total</td>{"".join(tot)}</tr>')
+    body += [f'<tr class="bgt"><td>{esc(k)}</td>{"".join(cells)}</tr>' for k, cells in balance]
     return f'<div class="bgw"><table class="bgb"><thead>{head}</thead><tbody>{"".join(body)}</tbody></table></div>'
 
 
@@ -244,14 +276,15 @@ def block(fy):
     notes = [c.get("note") for _, c in cols if c.get("note")]
     if B.get("note"):
         notes.append(B["note"])
-    out = (f'<div class="bg" id="bg{fy}"><p class="bgh">{esc(title)}</p>{table(head, secs)}'
+    out = (f'<div class="bg" id="bg{fy}"><p class="bgh">{esc(title)}</p>{table(head, secs, [(BALANCE, [balance_cell(c) for _, c in cols])])}'
            + "".join(f'<p class="bgn">{esc(n)}</p>' for n in notes)
            + f'<p class="bgsrc">{sources(fy)}</p>')
     now = now_table(fy)
     if any(rows for _, rows, _ in now):
         out += (f'<p class="bgh bgh2">Fiscal {fy} on today\'s unified basis (OMB, <i>Historical Tables</i> 2.1, 3.1)</p>'
                 + table(f"<tr><th>$bn</th><th>{esc(edition())}</th></tr>", [(t, [(k, [c]) for k, c in rows], [tot])
-                                                                         for t, rows, tot in now])
+                                                                         for t, rows, tot in now],
+                        [(k, [c]) for k, c in now_balance(fy)])
                 + '<p class="bgn">OMB\'s figures, revised, on the unified basis and today\'s functions: not comparable '
                   'line by line with the budget above.</p>'
                 + f'<p class="bgsrc">{now_sources()}</p>')
@@ -358,6 +391,12 @@ def problems(series=None):
                 if col == "proposed":
                     out.append(("budgets/budgets.yaml", f"fiscal {fy}: no proposal"))
                 continue
+            r, e, kept = c.get("receipts") or {}, c.get("expenditures") or {}, c.get("balance")
+            if kept is None and ((e.get("unit") == "bn" and r.get("total", 0) % 100) or e.get("total_label")):
+                out.append(("budgets/budgets.yaml", f"fiscal {fy} {col}: a rounded or partial total, and no balance kept"))
+            if kept and not e.get("total_label") and abs(bn(r["total"], r["unit"]) - bn(e["total"], e["unit"])
+                                                         - kept["m"] / 1000) > 0.12:
+                out.append(("budgets/budgets.yaml", f"fiscal {fy} {col}: the balance kept is not the totals' difference"))
             for part in ("receipts", "expenditures"):
                 blk = c.get(part)
                 if not blk:
