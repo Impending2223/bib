@@ -31,7 +31,7 @@ STYLE:
  1. A page's size is its file's bytes. Its units, where its structure gives them: a calendar part's entries, a Names
     page's persons, Works' works, the Executive's offices, the Congresses' seats; else its anchors.
  2. A split follows the page's own structure: the calendar by quarter, then month (calsplit's names: cal1967Q1,
-    cal1967-04), then the month's thirds and a third's halves (STYLE 7); Names by surname range within a letter (names-ma-mc.html, labelled "Ma–Mc"); Works by letter;
+    cal1967-04), then the month's thirds and a third's thirds (STYLE 7); Names by surname range within a letter (names-ma-mc.html, labelled "Ma–Mc"); Works by letter;
     the Executive by term, Congress by Congress (their h2 sections, packed in order to the fill; a term too large at
     its h3s, the departments and the agencies; the departments too large between departments); a thread's page by
     date (a year, a quarter, a month, a third of one: threads-china-leadership-1960Q1).
@@ -59,11 +59,12 @@ STYLE:
     (years_script), and his old page, and a retired page of his years, forward by the same rule (person_stub). A
     later plan keeps a page of his years within budget as it is and cuts again only one over (recut_years).
  7. A month of the calendar over its budget (the owner, Dec. 23, 2026: "Yes, queue the split by thirds"): into its thirds
-    (loose.thirds: the 1st, 11th, 21st; February's its own), cal1960-01-early, -mid, -late; a third over, into two equal
-    spans of days (loose.halves), cal1960-01-mid-1, -2; half a third over is reported, not cut finer. A new part's size
+    (loose.thirds: the 1st, 11th, 21st; February's its own), cal1960-01-early, -mid, -late; a third over, into its
+    own thirds (loose.ninths: the owner, Jan. 1, 2027), cal1960-01-mid-1, -2, -3; one of those over is reported, not cut
+    finer. A new part's size
     is estimated from its days' blocks on the built page (day_sizes): what stands before the first day (the
     indicators, the month's undated block) with the first, an intercalary day with the day it stands before. The names
-    of each: loose.third_names; `bar`, the top bar's ("Jan. 中, 1960"; calsplit.py, STYLE 17).
+    of each: loose.third_names; `bar`, the top bar's ("1960 / Jan. / 中"; calsplit.py, STYLE 17).
  8. A plan also cuts a page nearly at its budget (ROOM), the calendar's aside: in December 2026 three rounds of four
     stopped at `./bib pages` after a whole build, each time for a page that the last plan had left just under. So
     `./bib pages --plan` run on the last round's build, before the next round's `./bib prcheck`, cuts beforehand what the
@@ -926,7 +927,7 @@ ANCHOR = re.compile(r'\sid="')
 LV = re.compile(r'<section class="lv" id="([^"]+)">')
 LVNAME = re.compile(r'<section class="lv" id="([^"]+)"><h2 [^>]*>(.*?)</h2>', re.S)
 MONTH = re.compile(r"^(\d{4})(\d\d)b?(?:-\d\d)?$")      # a month's section, a later third's too (196001-11)
-LEAST = re.compile(r"^cal\d{4}-\d\d-(?:early|mid|late)-[12](?:\.html)?$")      # half a third: the calendar's least page
+LEAST = re.compile(r"^cal\d{4}-\d\d-(?:early|mid|late)-[123](?:\.html)?$")     # a third's third: the calendar's least page
 
 
 def built(out):
@@ -960,7 +961,7 @@ def measure(out, room=0):
         rows.append({"page": name, "bytes": n, "units": units, "unit": unit, "budget": b,
                      "over": over, "exempt": exempt(name), "stub": stubbed(text), "family": fam,
                      "alone": over and (fam == "names" and units == 1 and one_year(name)     # no split divides it
-                                        or bool(LEAST.match(name)))})             # nor half a third of a month
+                                        or bool(LEAST.match(name)))})             # nor a third of a third of a month
     return sorted(rows, key=lambda r: -r["bytes"])
 
 
@@ -1297,7 +1298,7 @@ def _calendar():
 def calendar_proposal(out, rows):
     """[{page, into: [(kind, months)]}]: each calendar part over its budget, divided by calsplit's rule (the owner's
     names, Nov. 12, 2026: a half H1, H2, a quarter Q1-Q4, then a month, cal1964-01): into quarters, a quarter still
-    over its budget into months, a month over into thirds, a third over into halves (STYLE 7; for these the unit is its
+    over its budget into months, a month over into thirds, a third over into its thirds (STYLE 7; for these the unit is its
     first and last days). A new part's size is estimated as its months' (or days') share of the page and the rest of the
     page (the threads' index, the contents: in every part) whole."""
     from . import calsplit
@@ -1326,7 +1327,7 @@ def calendar_proposal(out, rows):
         into = []
         size = lambda u: fixed + (sum(months[k] for k in u[1]) if u[0] in "QM" else
                                   sum(n for d, n in days.items() if u[1][0] <= d <= u[1][1]))
-        if len(months) == 1:                 # a month into thirds, a third into halves; half a third stays (STYLE 7)
+        if len(months) == 1:                 # a month into thirds, a third into its thirds; those stay (STYLE 7)
             into = within_month(*calsplit.part_range(lst, i), lambda u: size(u) > b)
             if len(into) > 1:
                 res.append({"page": p["page"], "into": into, "est": [size(u) for u in into]})
@@ -1361,24 +1362,24 @@ def day_sizes(section):
 
 def within_month(a, b, over):
     """The units a part of one month, from day a to day b, is divided into (STYLE 7): the month's thirds, each over its
-    budget (over(unit)) halved; a third's halves; [] for half a third."""
+    budget (over(unit)) in its own; a third's thirds; [] for a third's third."""
     from . import loose
     got = loose.third_of(a, b)
     iso = lambda k, span: (k, [d.isoformat() for d in span])
     if got:
-        return [iso("H", s) for s in loose.halves(a, b)] if got[1] else []
+        return [iso("N", s) for s in loose.ninths(a, b)] if got[1] else []
     out = []
     for x, z in loose.third_spans(a.year, a.month):
         if z < a or x > b:                       # a month the calendar holds in part (Jan. 1-20, 1969)
             continue
         u = iso("T", (x, z))
-        out += [iso("H", s) for s in loose.halves(x, z)] if over(u) else [u]
+        out += [iso("N", s) for s in loose.ninths(x, z)] if over(u) else [u]
     return out
 
 
 def _part_fields(base, kind, mk, first_day=None):
     """A new calendar part's fields, in the forms of its siblings (list.yaml `split:`)."""
-    if kind in "TH":
+    if kind in "TN":
         return _third_fields(base, mk, first_day)
     y = int(mk[0][:4])
     m0, m1 = int(mk[0][5:]), int(mk[-1][5:])
@@ -1407,14 +1408,14 @@ def _part_fields(base, kind, mk, first_day=None):
 
 
 def _third_fields(base, mk, first_day=None):
-    """The fields of a page of a third of a month, or of half a third, from its first and last days (STYLE 7)."""
+    """The fields of a page of a third of a month, or of a third's third, from its first and last days (STYLE 7)."""
     import datetime
     from . import loose
     a, b = (datetime.date.fromisoformat(d) for d in mk)
     n, (k, whole) = loose.third_names(a, b), loose.third_of(a, b)
     page = f"cal{a.year}-{a.month:02d}-{loose.THIRDS[k]}"
     if not whole:
-        page += "-1" if a == loose.thirds(a.year, a.month)[k] else "-2"
+        page += f"-{loose.ninth_of(a, b) + 1}"
     title = str(base.get("title") or "")
     rest = title.split(": ", 1)[1] if ": " in title else ""
     out = {"from": first_day or mk[0], "page": page, "abbr": f"Cal. {n['short']}", "called": f"the calendar of {n['words']}",
@@ -1586,7 +1587,7 @@ def report(rows, prop=None):
     for r in rows:
         if r["stub"]:
             continue
-        mark = (("OVER, half a third of a month: the calendar's least part" if r["family"] == "cal" else
+        mark = (("OVER, a third of a third of a month: the calendar's least part" if r["family"] == "cal" else
                  "OVER, one year of one person: no split by years divides it") if r.get("alone") else "OVER") if r["over"] else (
             "exempt" if r["exempt"] else "")
         out.append(f"{r['page']:<36} {mb(r['bytes']):>9} {r['units']:>8,} {r['unit']:<7}  {mb(r['budget']):>6} {mark}")
@@ -1594,7 +1595,7 @@ def report(rows, prop=None):
     over = [r for r in rows if r["over"]]
     out.append(f"{len(rows) - len(stubs)} pages, {sum(r['bytes'] for r in rows if not r['stub']) / MB:.0f} MB; "
                f"{len(stubs)} forwarding stubs; {len(over)} over budget"
-               + (f" ({sum(1 for r in over if r.get('alone'))} half a third of a month of the calendar or a single year of one "
+               + (f" ({sum(1 for r in over if r.get('alone'))} a third of a third of a month of the calendar or a single year of one "
                   "person's Names entry, which no split divides)"
                   if any(r.get("alone") for r in over) else ""))
     for r in rows:

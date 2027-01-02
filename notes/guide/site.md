@@ -54,6 +54,13 @@ Decisions on the site's layout the owner approved, and the code that carries the
 
 - Where more than six entries follow one, its note folds their links under "59 entries that follow", dotted underlined; a click opens the list in place (Jan. 1, 2027). Departure (S18): `details.seel`, since no rule folded part of a line. Code: `dayorder.py`, `footnotes.py`.
 
+## The top bar
+
+- Each unit of the date stands apart, and is a link to the first entry of its span, on this page or another (the owner, Jan. 1, 2027): "1960 / Nov. / 8 火曜"; a month in thirds, "1960 / Nov. / 上 / 8 火曜"; a third in thirds, "1960 / Nov. / 上 / 下 / 8 火曜". 上 中 下 are the first, middle and last third of what stands before them.
+- The month is in its brief form on every page. The day's number is bold; its weekday follows in the Japanese form with 曜, muted, so that a Sunday (日曜) does not read "the 6th".
+- Nothing is dropped on a narrow screen without the owner's word. If room is short, the spaces about the strokes are made tighter first. The owner's phone: `calendar-contents.md`, "The test widths".
+- Code: `templates/list.html` (updateCrumb), `build.headings`, `calsplit.py` STYLE 17.
+
 ## Datelines
 
 - A dateline drops a leading "the" from its place ("LBJ Ranch", "Plain of Jars"). The gazetteer keeps the article, so running text, the "Places:" line and the place pages keep it. Code: `tools/bib/dateline.py` STYLE 3, `_bare`.

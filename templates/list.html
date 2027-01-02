@@ -207,20 +207,23 @@ ol.e>li:last-child{border-bottom:0}
   // breadcrumb
   var crumb=document.getElementById('crumb');
   function zh(t){return t.replace(/[\u3400-\u9fff]+/g,'<span lang="zh">$&</span>');}
+  function weekday(id,c){            // a day's, in the Japanese form, after its number: "8 火曜"
+    var m=/^(?:.*-)?d(\d{4})-(\d\d)-(\d\d)$/.exec(id); if(!m||!/^\d+$/.test(c)) return '';
+    return ' <span class="wj" lang="ja">'+'日月火水木金土'.charAt(new Date(Date.UTC(+m[1],m[2]-1,+m[3])).getUTCDay())+'曜</span>';}
   function updateCrumb(i){
     if(i<0){var tp=crumb.getAttribute('data-top'); crumb.innerHTML='<b>'+(tp?zh(tp):document.title)+'</b>';return;}
     var parts=[], need=7;
     for(var k=i;k>=0;k--){ if(heads[k].hasAttribute('data-nocrumb')) continue;   // the calendar's week: not in the top bar
       var L=lvl(heads[k]); if(L<need){
         var h=heads[k], yt=h.getAttribute('data-ytop'), c=crumbLabel(h);
-        // a calendar's month heading gives the year and the month, each a link to the start of its span: the year to
-        // its first month (its page where the year is split), the month and the day to their headings (Nov. 18, 2026)
-        if(yt && c.indexOf(' / ')>0){ var yy=c.split(' / '); parts.unshift({t:yy[1],h:'#'+h.id}); parts.unshift({t:yy[0],h:yt}); }
-        // a third of a month, "Jan. 中, 1960": the same two links, the year last (tools/bib/calsplit.py, STYLE 17)
-        else if(yt && /, \d{4}$/.test(c)) parts.unshift({t:'<a href="#'+h.id+'">'+zh(c.slice(0,-6))+'</a>, <a href="'+yt+'">'+c.slice(-4)+'</a>',h:null});
-        else parts.unshift({t:c,h:(lvl(h)>2||h.hasAttribute('data-h'))?'#'+h.id:null});
+        // a calendar's month heading gives the bar's units from the year down, "1960 / Nov. / 上 / 下", each a link to the
+        // start of its span: the year and, of a divided month, the month and the third to the pages that open them
+        // (data-ytop, data-up), the last to this heading (tools/bib/calsplit.py, STYLE 17)
+        if(yt && c.indexOf(' / ')>0){ var us=c.split(' / '), up=[yt].concat((h.getAttribute('data-up')||'').split(' ').filter(Boolean));
+          for(var u=us.length-1;u>=0;u--) parts.unshift({t:zh(us[u]),h:u<us.length-1&&up[u]||'#'+h.id}); }
+        else parts.unshift({t:c,d:weekday(h.id,c),h:(lvl(h)>2||h.hasAttribute('data-h'))?'#'+h.id:null});
         need=L; } if(L===2) break; }
-    crumb.innerHTML=parts.map(function(p,j){var t=j===parts.length-1?'<b>'+p.t+'</b>':p.t;
+    crumb.innerHTML=parts.map(function(p,j){var t=(j===parts.length-1?'<b>'+p.t+'</b>':p.t)+(p.d||'');
       return p.h?'<a href="'+p.h+'">'+t+'</a>':t;}).join(' / ');
   }
 

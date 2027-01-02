@@ -129,15 +129,19 @@ STYLE:
     same-day entries may come back with labels of their own (a time, a place) after the time-label pass.
 17. A month over the budget is a page a third (the owner, Dec. 23, 2026: "Yes, queue the split by thirds"): cal1960-01-early,
     -mid, -late, from the days loose.py's thirds begin (its STYLE 3: the 1st, 11th, 21st; February's its own). A third
-    still over is two equal spans of days (loose.halves), cal1960-01-mid-1 and -2. The month stays one section and one
+    still over is three, its own thirds (loose.ninths; the owner, Jan. 1, 2027), cal1960-01-mid-1, -2, -3. The month stays one section and one
     file; `pieces` cuts it at the parts' first days, each piece a section of its own to the pages: the first keeps the
     month's id (196001), a later one adds its first day (196001-11). An entry goes with the day it is shown on
     (loose.place_iso), so each third opens with its intercalary days ("Mid-January" before Jan. 11), and the month's
     undated block, its indicators and the year's heading are on the first. A page lists the entries of its days only; a
     "Continuing" line still points back to an entry of an earlier third.
     The names (loose.third_names, written into list.yaml by pages.py): the heading "1960, Mid-January 一月中旬", the
-    Chinese in lang="zh" and never broken across lines (zh_marked); the top bar "Jan. 中, 1960" (`bar:`; the first day's
-    number after it as the page scrolls), the year last, so that a narrow screen clips it, and a link to the year.
+    Chinese in lang="zh" and never broken across lines (zh_marked); a third's third, "1960 November
+    7–10", no Chinese. The top bar (the owner, Jan. 1, 2027: "each available unit separate"): "1960 / Nov. / 上 / 下 / 8
+    火曜" (`bar:`, then the day as the page scrolls), 上中下 the third of what stands before it, each unit a link to the
+    first page and heading of its own, on this page or another (build.headings: `data-ytop` the year's, `data-up` the
+    month's and the third's), the month in its brief form on every page, the weekday in the Japanese form so that a
+    Sunday does not read "the 6th".
     An anchor that names a day goes by the day (by_rule, years: a month's first part under its month, "1960-01", a later
     one under its first day, "1960-01-11"); one that names the month alone goes to the first third.
 """
@@ -729,7 +733,7 @@ def zh_marked(t):
 
 
 def top_bar(lst, half, page):
-    """The top bar of a page of a third, "Jan. 中, 1960", before the page is scrolled (`bar:`; templates/list.html)."""
+    """The top bar of a page of a third, "1960 / Jan. / 中", before the page is scrolled (`bar:`; templates/list.html)."""
     bar = parts(lst)[half - 1].get("bar") if half and cfg(lst) else None
     if not bar:
         return page

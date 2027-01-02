@@ -7,6 +7,7 @@
 Nothing in build/ is edited by hand; it is regenerated from lists/.
 """
 import contextlib
+import datetime
 import functools
 import glob
 import html
@@ -718,14 +719,21 @@ def headings(lst, sec, idfmt):
     old = sec.extra.get("old_id")        # a renamed section's old anchor still lands here (jan60 → 196001)
     alias = f'<span id="{sid[:-len(attr(sec.id))]}{attr(old)}"></span>' if old and sid.endswith(attr(sec.id)) else ""
     crumb = ""
-    if cal:                               # the top bar's form for a month: "1963 / October" (the owner, Nov. 12, 2026)
-        bar = getattr(sec, "bar", None)   # a third of a month: "Jan. 中, 1960" (calsplit.py, STYLE 17)
-        m = re.fullmatch(r"(.+), (\d{4})", bar) if bar else re.fullmatch(r"([A-Z][a-z]+) (\d{4})", plain(sec.title))
+    if cal:                               # the top bar's units for a month: "1963 / Oct." (the owner, Nov. 12, 2026)
+        bar = getattr(sec, "bar", None)   # a third of a month: "1960 / Jan. / 中" (calsplit.py, STYLE 17)
+        m = re.fullmatch(r"([A-Z][a-z]+) (\d{4})", plain((getattr(sec, "cut_of", None) or sec).title))
         if m:
-            crumb = f' data-crumb="{attr(bar)}"' if bar else f' data-crumb="{m.group(2)} / {m.group(1)}"'
+            from . import contents
+            ym = contents._month(sec)
+            crumb = f' data-crumb="{attr(bar or f"{m.group(2)} / {calsplit.MON[ym[1] - 1]}")}"'
+            if bar:                       # the month's and the third's first pages, where they are not this one's
+                sibs = [p for p in calsplit.pieces(lst) if getattr(p, "cut_of", None) is sec.cut_of]
+                day = lambda p: datetime.date.fromisoformat(str(p.extra["from"]))
+                third = lambda p: loose.third_of(day(p), day(p))[0]
+                ups = [sibs[0]] + [next(p for p in sibs if third(p) == third(sec))] * (bar.count(" / ") > 2)
+                crumb += f' data-up="{attr(" ".join(contents._sec_href(lst, p, bool(calsplit.cfg(lst))) for p in ups))}"'
             # the year in the top bar goes to its year's first month (on its own page where the year is split; the
             # owner, Nov. 18, 2026: "clicking '1960' would navigate to the first calendar entry in 1960")
-            from . import contents
             firsts = [x for x in lst.sections if contents._month(x) and contents._month(x)[0] == int(m.group(2))]
             if firsts:                    # the year's own heading, over its first month (daybook.py, STYLE 17)
                 whole = bool(calsplit.cfg(lst))
