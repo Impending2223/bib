@@ -474,7 +474,7 @@ def _days(series, lst, rows_by_place, text_html, thread_name, mark=None):
     """The entries place by place, under the year's and the month's headings (STYLE 4). mark: an entry's words at the
     head of its rubric, before its threads, or None (a place's page: placepages.py, STYLE 2)."""
     import calendar as C
-    from . import build, daybook
+    from . import build, daybook, loose
     out, cur_y, cur_m, seen_ix = [], None, None, {}
 
     def li(e, sub):
@@ -500,7 +500,7 @@ def _days(series, lst, rows_by_place, text_html, thread_name, mark=None):
         if slot not in (-2, -1.5) and d.month != cur_m:
             name = f"{C.month_name[d.month]} {d.year}"
             out.append(f'<h3 id="{PREFIX}m{d.year}-{d.month:02d}" data-short="{esc(name)}" '
-                       f'data-crumb="{C.month_name[d.month]}">{esc(name)}</h3>')   # the year is the h2's crumb (Nov. 22)
+                       f'data-crumb="{loose.MON[d.month - 1]}">{esc(name)}</h3>')   # the year is the h2's crumb (Nov. 22)
             cur_m = d.month
         if slot == 1:
             out.append(daybook.day_open(d, 4, False, f"{PREFIX}d{d.isoformat()}") + "</div>" + ol)

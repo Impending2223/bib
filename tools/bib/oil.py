@@ -199,7 +199,7 @@ def table(rows, year, name, cells, aid="", cap=None):
         has_first, has_now = r.get("first") is not None, r.get("now") is not None
         first, rel, now = cells(sid, s, r, year)
         if has_first and has_now:
-            both.append(f'<tr><td class="iname">{name(sid, s, r)}</td><td>{first}</td><td class="rel">{rel}</td>'
+            both.append(f'<tr>{name(sid, s, r)}<td>{first}</td><td class="rel">{rel}</td>'
                         f'<td>{now}</td></tr>')
         elif has_first:
             when = date_label(r["released"], year) if r.get("released") else ""
@@ -217,7 +217,7 @@ def table(rows, year, name, cells, aid="", cap=None):
             lab = when or "—"
         else:
             lab = f"As first reported, {when}" if when else "As first reported"
-        trs.append(f'<tr><td class="iname">{nm}</td><td>{fig}</td>'
+        trs.append(f'<tr>{nm}<td>{fig}</td>'
                    f'<td class="rel"><span title="{esc(src)}">{esc(lab)}</span></td></tr>')
     out = f'<div class="ind ind-sep ind-oil"{aid}>' + (cap or '<p class="ind-cap ind-div">Oil</p>')
     if both:

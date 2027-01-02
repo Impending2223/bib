@@ -13,6 +13,8 @@
 #             the source's own label where it differs (a renamed line, shown on hover). '*' is the source's "less
 #             than $50 million". A row the source prints as a deduction is negative.
 #     total   the printed total; total_label where it is not the budget's total
+#     balance the surplus or deficit in millions, with its source, where the two totals cannot give it exactly (one
+#             printed rounded to $0.1 billion, or not the budget's total)
 #     note    a remark on the column, shown under the table
 #
 # Rows share a key only where the line means the same thing in both columns. Where the classification changed
@@ -84,6 +86,7 @@ docs:
        total: 80865}
     note: Eisenhower's budget; Kennedy's revisions of March 1961 are not in it.
   actual:
+    balance: {m: -6378, source: 'Economic Report of the President, Jan. 1963, Table C-56, p. 238'}
     receipts:
       {doc: b1964, table: 'Receipts from the public', page: 51, pdf: 51, unit: m, basis: administrative,
        rows: [[Individual income taxes, 45571], [Corporation income taxes, 20523], [Excise taxes, 9585],
@@ -117,6 +120,7 @@ docs:
               [Allowances, 350, Allowances for pay adjustments and contingencies], [Interfund transactions, -693]],
        total: 92537}
   actual:
+    balance: {m: -6266, source: 'Economic Report of the President, Jan. 1964, Table C-56, p. 274'}
     receipts:
       {doc: b1965, table: 'Receipts from the public', page: 57, pdf: 55, unit: m, basis: administrative,
        rows: [[Individual income taxes, 47588], [Corporation income taxes, 21579], [Excise taxes, 9915],
@@ -150,6 +154,7 @@ docs:
               [Interfund transactions, -0.7]],
        total: 98.8}
   actual:
+    balance: {m: -8226, source: 'Economic Report of the President, Jan. 1965, Table B-59, p. 260'}
     receipts:
       {doc: b1966, table: 'Receipts from the public', page: 51, pdf: 49, unit: m, basis: administrative,
        rows: [[Individual income taxes, 48697], [Corporation income taxes, 23493], [Excise taxes, 10211],
@@ -169,6 +174,7 @@ docs:
 
 1965:
   proposed:
+    balance: {m: -4900, source: 'Economic Report of the President, Jan. 1964, Table C-56, p. 274'}
     receipts:
       {doc: b1965, table: 'Receipts from the public', page: 57, pdf: 55, unit: m, basis: administrative,
        rows: [[Individual income taxes, 48500], [Corporation income taxes, 25800], [Excise taxes, 10987],
@@ -204,6 +210,7 @@ docs:
 
 1966:
   proposed:
+    balance: {m: -5287, source: 'Economic Report of the President, Jan. 1965, Table B-59, p. 260'}
     receipts:
       {doc: b1966, table: 'Receipts from the public', page: 51, pdf: 49, unit: m, basis: administrative,
        rows: [[Individual income taxes, 48200], [Corporation income taxes, 27600], [Excise taxes, 9770],
@@ -256,6 +263,7 @@ docs:
               [Interfund transactions, -712]],
        total: 112847}
   actual:
+    balance: {m: -9869, source: 'Economic Report of the President, Feb. 1968, Table B-63, p. 284'}
     receipts:
       {doc: b1969, table: 'Table A-3, The "administrative budget"', page: 470, pdf: 470, unit: m, basis: administrative,
        rows: [[Individual income taxes, 61526], [Corporation income taxes, 33971], [Excise taxes, 9278],

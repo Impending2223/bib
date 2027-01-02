@@ -74,3 +74,14 @@ def test_the_united_states_comes_first(lst):
     assert n > 150 and all(t.startswith("U.S.: ") for t in us[:n])
     assert us[n].startswith("Afghanistan") is False and store.fold(check.thread_key(lst, "welfare")) < store.fold(
         check.thread_key(lst, "africa"))
+
+
+def test_a_subthread_that_stands_alone_is_filed_under_its_parent():
+    """`whole:` in th.yaml: "NSA at home" (the owner, Jan. 1, 2027); the calendar pages' lists: tests/golden."""
+    import types
+    from bib import build
+    rows = {"di": {"id": "cal.thread.di", "s": "U.S.: Domestic intelligence", "c": "x"},
+            "di-nsa": {"id": "cal.thread.di-nsa", "s": "NSA", "whole": "NSA at home", "parent": "di", "c": "x"}}
+    lst = types.SimpleNamespace(threads=lambda: rows)
+    assert build.thread_name(lst, "di-nsa") == "NSA at home"
+    assert build.sort_title_html(lst, "di-nsa") == ' <span class="srt">[U.S.: Domestic intelligence: NSA]</span>'

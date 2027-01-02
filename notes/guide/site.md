@@ -25,8 +25,9 @@ Decisions on the site's layout the owner approved, and the code that carries the
 
 ## Thread pages
 
-- The order of the threads, in their lists and in a day's entries: the United States' threads, then the world's, a nation under its region (the owner, Jan. 1, 2027). The title a thread is filed by ("Africa: Ghana", "U.S.: Defense") stands in light grey brackets beside its name on the lists of threads, and on a line under the title of its own page. It is not shown in the navigator or in an entry. Code: `build.sort_title`, `check.thread_key`; the regions: `tools/threads/regions.py`.
+- The order of the threads, in their lists and in a day's entries: the United States' threads, then the world's, a nation under its region (the owner, Jan. 1, 2027). The title a thread is filed by ("Africa: Ghana", "U.S.: Defense") stands in light grey brackets beside its name on the lists of threads (`threads.html`, `cal.html` and the list on each calendar page), and on a line under the title of its own page. It is not shown in the navigator or in an entry. Code: `build.sort_title`, `check.thread_key`; the regions: `tools/threads/regions.py`.
 - The filed title's style (approved by the owner, Jan. 1, 2027): the name's own weight, so that it reads as a title, in a grey lighter than `--muted` (`opacity:.7`), to set off the weight; under a page's title, the titles' typeface at 1rem. Departures from the site's rules (S18), and why: the lighter grey, since `--muted` in bold stood out as much as the name; `p.srt`, since no rule set a line directly under a title. Code: `calsplit.SRT`.
+- A subthread whose name stands by itself is shown without its parent's: "NSA at home", "Counterintelligence programs" (`whole:` in `th.yaml`). One that would be unclear keeps it: "Domestic intelligence: Informants" (the owner, Jan. 1, 2027).
 - A parent thread's page lists only its own entries. Code: `tools/bib/threads.py` STYLE 1 and 9.
 - At its head the parent's page names every thread under it that has a page. Each is linked, with its count and the span of its dates. A subthread is named after the page's thread ("Split with Moscow: Polemic" on the page of "China: Foreign affairs").
 - Where the two numbers differ, a count gives both: the thread's own entries, and the entries of the thread and every thread under it, each entry counted once.
@@ -53,6 +54,13 @@ Decisions on the site's layout the owner approved, and the code that carries the
 ## Long "See" lists
 
 - Where more than six entries follow one, its note folds their links under "59 entries that follow", dotted underlined; a click opens the list in place (Jan. 1, 2027). Departure (S18): `details.seel`, since no rule folded part of a line. Code: `dayorder.py`, `footnotes.py`.
+
+## The top bar
+
+- Each unit of the date stands apart, and is a link to the first entry of its span, on this page or another (the owner, Jan. 1, 2027): "1960 / Nov. / 8 火"; a month in thirds, "1960 / Nov. / 上 / 8 火"; a third in thirds, "1960 / Nov. / 上 / 下 / 8 火". 上 中 下 are the first, middle and last third of what stands before them.
+- The month is in its brief form on every page. The day's number is bold; its weekday follows, muted, in one character, without 曜, whose form differs between fonts (the owner, Jan. 1, 2027).
+- Nothing is dropped on a narrow screen without the owner's word. If room is short, the spaces about the strokes are made tighter first. The owner's phone: `calendar-contents.md`, "The test widths".
+- Code: `templates/list.html` (updateCrumb), `build.headings`, `calsplit.py` STYLE 17.
 
 ## Datelines
 

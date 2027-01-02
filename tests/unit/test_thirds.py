@@ -150,8 +150,8 @@ def test_seams_and_top_bar(built):
     mid = built["cal1960-01-mid"]
     assert '<a href="cal1960-01-early.html#d1960-01-10">‹ Jan. 10, 1960, in Cal. Early Jan. 1960</a>' in mid
     assert '<a href="cal1960-01-late.html#196001-21">Jan. 21, 1960, in Cal. Late Jan. 1960 ›</a>' in mid
-    assert 'data-crumb="Jan. 中, 1960" data-ytop="cal1960-01-early.html#y1960"' in mid
-    assert 'data-crumb="1960 / February"' in built["cal1960-02"]
+    assert 'data-crumb="1960 / Jan. / 中" data-up="cal1960-01-early.html#196001" data-ytop="cal1960-01-early.html#y1960"' in mid
+    assert 'data-crumb="1960 / Feb."' in built["cal1960-02"]
 
 
 def test_heading_and_top_bar_marked(lst):
@@ -160,7 +160,7 @@ def test_heading_and_top_bar_marked(lst):
     assert ".zh1{white-space:nowrap}" in calsplit.STYLE
     head = '<div id="crumb"><b>Calendar, Mid-January 1960</b></div>'
     assert calsplit.top_bar(lst, 2, head) == (
-        '<div id="crumb" data-top="Jan. 中, 1960"><b>Jan. <span class="zh1" lang="zh">中</span>, 1960</b></div>')
+        '<div id="crumb" data-top="1960 / Jan. / 中"><b>1960 / Jan. / <span class="zh1" lang="zh">中</span></b></div>')
     assert calsplit.top_bar(lst, 4, head) == head             # a whole month's page: as it was
 
 
@@ -182,7 +182,7 @@ def test_by_rule(lst, anchor, third):
     assert calsplit.by_rule(lst, anchor) == f"cal1960-01-{third}"
 
 
-def test_by_rule_half_a_third(lst):
+def test_by_rule_a_thirds_third(lst):
     monthly = {"cal1960-01-mid-1", "cal1960-01-mid-2"}, {}
     assert calsplit.by_rule(lst, "cal1960-01-mid-2.thread.cuba", monthly) == "cal1960-01-mid-2"
 
@@ -226,19 +226,40 @@ def test_the_contents(lst, monkeypatch):
     assert [re.findall(r">([上中下])</a>", grid)] == [["上", "中", "下"]]
 
 
+def test_a_thirds_thirds_bar_and_contents(monkeypatch):
+    """Each unit of the bar goes to the first page of its own; the contents' 中 to the first of its three."""
+    clear()
+    units = [THIRDS[0]] + [("N", [f"1960-01-{x}", f"1960-01-{z}"]) for x, z in ((11, 13), (14, 16), (17, 20))] + [THIRDS[2]]
+    lst = a_list(units)
+    monkeypatch.setitem(calsplit.CUR, "mode", "list")
+    monkeypatch.setitem(calsplit.CUR, "half", 3)
+    sec = calsplit.pieces(lst)[2]
+    head = build.headings(lst, sec, lambda s: s.id)
+    assert sec.id == "196001-14" and 'data-crumb="1960 / Jan. / 中 / 中"' in head
+    assert 'data-up="cal1960-01-early.html#196001 cal1960-01-mid-1.html#196001-11"' in head
+    monkeypatch.setitem(calsplit.CUR, "half", 0)
+    grid = contents.nav(lst, [], 0)
+    assert re.findall(r'href="(cal1960-01[^"]*)"[^>]*>([上中下])</a>', grid) == [
+        ("cal1960-01-early.html#196001", "上"), ("cal1960-01-mid-1.html#196001-11", "中"), ("cal1960-01-late.html#196001-21", "下")]
+    clear()
+
+
 # ---------------------------------------------------------------- the names
 
 def test_names():
     n = loose.third_names(D(1961, 5, 21), D(1961, 5, 31))
-    assert (n["h1"], n["bar"], n["words"]) == ("1961, Late May 五月下旬", "May 下, 1961", "late May 1961")
-    n = loose.third_names(D(1960, 1, 11), D(1960, 1, 15))
-    assert (n["h1"], n["bar"], n["name"]) == ("1960, Mid-January 一月中旬, 11–15", "Jan. 中 11–15, 1960", "January 11–15, 1960")
+    assert (n["h1"], n["bar"], n["words"]) == ("1961, Late May 五月下旬", "1961 / May / 下", "late May 1961")
+    n = loose.third_names(D(1960, 11, 7), D(1960, 11, 10))
+    assert (n["h1"], n["bar"], n["name"]) == ("1960 November 7–10", "1960 / Nov. / 上 / 下", "November 7–10, 1960")
 
 
 def test_spans():
     assert [(a.day, b.day) for a, b in loose.third_spans(1961, 2)] == [(1, 9), (10, 18), (19, 28)]
     assert [(a.day, b.day) for a, b in loose.third_spans(1960, 2)] == [(1, 9), (10, 19), (20, 29)]
-    assert [(a.day, b.day) for a, b in loose.halves(D(1960, 1, 21), D(1960, 1, 31))] == [(21, 25), (26, 31)]
+    nine = lambda y, m: [[(a.day, b.day) for a, b in loose.ninths(*t)] for t in loose.third_spans(y, m)]
+    assert nine(1960, 11) == [[(1, 3), (4, 6), (7, 10)], [(11, 13), (14, 16), (17, 20)], [(21, 23), (24, 26), (27, 30)]]
+    assert nine(1960, 1)[2] == [(21, 23), (24, 27), (28, 31)]
+    assert nine(1961, 2)[:2] == [[(1, 3), (4, 6), (7, 9)], [(10, 12), (13, 15), (16, 18)]]
     assert loose.third_of(D(1969, 1, 1), D(1969, 1, 20)) is None
 
 
@@ -248,17 +269,18 @@ def test_within_month():
     never = lambda u: False
     assert pages.within_month(D(1960, 1, 1), D(1960, 1, 31), never) == THIRDS
     got = pages.within_month(D(1960, 1, 1), D(1960, 1, 31), lambda u: u[1][0] == "1960-01-11")
-    assert got == [THIRDS[0], ("H", ["1960-01-11", "1960-01-15"]), ("H", ["1960-01-16", "1960-01-20"]), THIRDS[2]]
+    assert got == [THIRDS[0], ("N", ["1960-01-11", "1960-01-13"]), ("N", ["1960-01-14", "1960-01-16"]),
+                   ("N", ["1960-01-17", "1960-01-20"]), THIRDS[2]]
     assert pages.within_month(D(1960, 1, 1), D(1960, 1, 10), never) == [
-        ("H", ["1960-01-01", "1960-01-05"]), ("H", ["1960-01-06", "1960-01-10"])]
-    assert pages.within_month(D(1960, 1, 1), D(1960, 1, 5), never) == []
+        ("N", ["1960-01-01", "1960-01-03"]), ("N", ["1960-01-04", "1960-01-06"]), ("N", ["1960-01-07", "1960-01-10"])]
+    assert pages.within_month(D(1960, 1, 1), D(1960, 1, 3), never) == []
     assert [u[1][0] for u in pages.within_month(D(1969, 1, 1), D(1969, 1, 20), never)] == ["1969-01-01", "1969-01-11"]
 
 
-def test_half_fields():
-    f, _ = pages._part_fields({}, "H", ["1960-01-16", "1960-01-20"])
-    assert (f["page"], f["span"]) == ("cal1960-01-mid-2", "Jan. 16–20, 1960")
-    assert pages.LEAST.match("cal1960-01-mid-2.html") and not pages.LEAST.match("cal1960-01-mid.html")
+def test_ninth_fields():
+    f, _ = pages._part_fields({}, "N", ["1960-01-17", "1960-01-20"])
+    assert (f["page"], f["span"]) == ("cal1960-01-mid-3", "Jan. 17–20, 1960")
+    assert pages.LEAST.match("cal1960-01-mid-3.html") and not pages.LEAST.match("cal1960-01-mid.html")
 
 
 def page_of(days):
@@ -303,11 +325,11 @@ def test_the_planner_writes_the_plan(lst, monkeypatch, tmp_path):
         "from": "1960-01-11", "page": "cal1960-01-mid", "abbr": "Cal. Mid-Jan. 1960",
         "called": "the calendar of mid-January 1960", "title": "Calendar, Mid-January 1960: the session",
         "span": "Jan. 11–20, 1960", "page_title": "Calendar, Mid-January 1960", "h1": "1960, Mid-January 一月中旬",
-        "bar": "Jan. 中, 1960", "lede": "Executive, legislative, judicial, and state events of mid-January 1960."}
+        "bar": "1960 / Jan. / 中", "lede": "Executive, legislative, judicial, and state events of mid-January 1960."}
     pages.reset()
 
 
-def test_a_third_over_is_halved_and_half_a_third_reported(lst, monkeypatch, tmp_path):
+def test_a_third_over_is_cut_in_its_thirds_and_one_of_those_reported(lst, monkeypatch, tmp_path):
     monkeypatch.setattr(pages, "_calendar", lambda: lst)
     pages.reset()
     monkeypatch.setitem(pages._CONF, "c", {"budgets": {"cal": 3000}})
@@ -318,7 +340,8 @@ def test_a_third_over_is_halved_and_half_a_third_reported(lst, monkeypatch, tmp_
     assert {r["page"]: r["alone"] for r in rows} == {"cal1960-01-mid.html": False, "cal1960-01-late-1.html": True}
     prop = pages.propose(str(tmp_path), rows)["cal"]
     assert [(x["page"], x["into"]) for x in prop] == [
-        ("cal1960-01-mid", [("H", ["1960-01-11", "1960-01-15"]), ("H", ["1960-01-16", "1960-01-20"])])]
+        ("cal1960-01-mid", [("N", ["1960-01-11", "1960-01-13"]), ("N", ["1960-01-14", "1960-01-16"]),
+                            ("N", ["1960-01-17", "1960-01-20"])])]
     pages.reset()
 
 

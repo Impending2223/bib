@@ -95,7 +95,7 @@ def test_unread_count_links_to_the_first_unread_entry(tmp_path):
 UNREAD=new Set(['b','c']);
 var nm=A({'data-rg':'nm:kennedy-jf','href':'names-k.html#kennedy-jf'}), th=A({'data-rg':'th:cuba','href':'th-cuba.html'});
 console.log(JSON.stringify([
-  target(H(['a','b','c'],{lis:[['b',{id:'kennedy-jf~b'}]]})),
+  target(H(['a','b','c'],{lis:[['b',{id:'kennedy-jf~b',classList:{contains:()=>false}}]]})),
   target(H(['a','b'],{rg:'nm:kennedy-jf',el:nm})),
   target(H(['a','c'],{rg:'th:cuba',el:th})),
   target(H(['a','b'],{via:[['b',nm]]})),

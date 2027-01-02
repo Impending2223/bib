@@ -85,7 +85,7 @@ STYLE (the owner's rules, Oct. 21, 2026):
     contents' links are changed once every part is built and routed (to_top, in build.write_calendar). The link keeps
     its data-id, so the read marks' counts and the Outline drawer's current month are as before.
 10. A month in thirds (calsplit.py, STYLE 17): in the grid, its name links to its first page, and under it, muted, 上 中 下
-    link to each of the three. On the page of a third, the day table (8) shows the whole month: the page's own days in
+    link to each of the three (to the first of its own three pages, where a third is itself in thirds). On the page of a third, the day table (8) shows the whole month: the page's own days in
     the text's color, the other thirds' days muted, as other pages' months are (7), each linked to its page.
 """
 import calendar
@@ -386,12 +386,15 @@ def _thirds(lst, ps, y, mo):
     if not ps:
         return ""
     out = []
+    seen = set()
     for p in ps:
         a, b = (datetime.date.fromisoformat(str(p.extra[k])) for k in ("from", "to"))
-        if not loose.third_of(a, b):
+        got = loose.third_of(a, b)
+        if not got or got[0] in seen:             # a third in its own thirds: one mark, to the first of them
             continue
+        seen.add(got[0])
         out.append(f'<a href="{esc(_sec_href(lst, p, True))}" data-id="{esc(_sec_id(lst, p))}" '
-                   f'title="{esc(_title(p, y, mo))}">{loose.third_names(a, b)["xun"]}</a>')
+                   f'title="{esc(_title(p, y, mo))}">{loose.XUN[got[0]]}</a>')
     return f'<span class="txn" lang="zh">{" ".join(out)}</span>' if out else ""
 
 

@@ -62,31 +62,44 @@ general: >-
 
 series:
   abroad-cpi: >-
-    The United Kingdom, West Germany, France, Japan, Italy and Canada: consumer prices, all items, 2015=100, not
-    seasonally adjusted; change on the month and on the year. Today: the OECD's index, from FRED
+    The United Kingdom, West Germany, France, Japan, Italy and Canada: consumer prices, all items, not seasonally adjusted,
+    rebased here to 1957–59=100, the American base of the day; change on the month and on the year. Today: the OECD's index, from FRED
     ([United Kingdom]({F}GBRCPIALLMINMEI), [West Germany]({F}DEUCPIALLMINMEI), [France]({F}FRACPIALLMINMEI),
     [Japan]({F}JPNCPIALLMINMEI), [Italy]({F}ITACPIALLMINMEI), [Canada]({F}CANCPIALLMINMEI)). The figures as first
     reported have not been read yet.
 
   abroad-industrial-production: >-
-    The same six countries: production in industry except construction, 2015=100, seasonally adjusted; change on the month
+    The same six countries: production in industry except construction, seasonally adjusted, rebased here to
+    1963=100 (West Germany's series begins in 1958, Canada's in 1961); change on the month
     and on the year. Today: the OECD's index, from FRED ([United Kingdom]({F}GBRPROINDMISMEI),
     [West Germany]({F}DEUPROINDMISMEI), [France]({F}FRAPROINDMISMEI), [Japan]({F}JPNPROINDMISMEI),
     [Italy]({F}ITAPROINDMISMEI), [Canada]({F}CANPROINDMISMEI){{1960| from January 1961}}). The figures as first reported
     have not been read yet.
 
   abroad-unemployment: >-
-    The countries do not count alike. A rate, seasonally adjusted: the United Kingdom's, from the Bank of England's long
-    series ([FRED]({F}AURUKM)); Japan's ([FRED]({F}LRUNTTTTJPM156S)) and Canada's ([FRED]({F}LRUNTTTTCAM156S)), of those
-    15 and over, from the OECD. Persons registered as out of work, seasonally adjusted, from the OECD: West Germany's
-    ([FRED]({F}LMUNRLTTDEM647S)) and France's ([FRED]({F}LMUNRLTTFRM647S){{1968-05|; no figure for May 1968}}). Italy: no
-    monthly series found for these years. The figures as first reported have not been read yet.
+    The countries do not count alike; changes in points, on the month and on the year. The United Kingdom's rate, from the
+    Bank of England's long series ([FRED]({F}AURUKM)); Japan's ([FRED]({F}LRUNTTTTJPM156S)) and Canada's
+    ([FRED]({F}LRUNTTTTCAM156S)), of those 15 and over, from the OECD; all seasonally adjusted. West Germany's and
+    France's registered rates, worked out here: the month's registered unemployed, seasonally adjusted
+    ([West Germany]({F}LMUNRLTTDEM647S), [France]({F}LMUNRLTTFRM647S){{1968-05|; no figure for May 1968}}), as a share
+    of the labor force, the OECD's yearly averages ([West Germany]({F}LFACTTTTDEA647N), [France]({F}LFACTTTTFRA647N))
+    joined by straight lines. The rate West Germany itself gave, on employees alone, ran higher ([0.8% for 1963, against 0.7%
+    here](https://www.destatis.de/DE/Themen/Wirtschaft/Konjunkturindikatoren/Lange-Reihen/Arbeitsmarkt/lrarb003ga.html)). In France about half of those out of work, or fewer, were registered: its second line is an
+    estimate, the yearly survey rate ([FRED]({F}LFUNTTTTFRA647N)) spread over the months by the registered rate. Italy:
+    the year's average ([FRED]({F}LFUNTTTTITA647N)), as no monthly series was found for these years. The figures as first
+    reported have not been read yet.
 
   abroad-reserves: >-
-    The six countries' official reserves other than gold, $bn, at the month's end, not seasonally adjusted, and the change on
-    the month. Today: the IMF's series, from FRED ([United Kingdom]({F}TRESEGGBM052N), [West Germany]({F}TRESEGDEM052N),
-    [France]({F}TRESEGFRM052N), [Japan]({F}TRESEGJPM052N), [Italy]({F}TRESEGITM052N), [Canada]({F}TRESEGCAM052N)). The
-    figures as first reported have not been read yet.
+    The six countries' official reserves other than gold, $bn, at the month's end, not seasonally adjusted, the change on
+    the month, and the months of imports they would pay for. Today: the IMF's series, from FRED ([United Kingdom]({F}TRESEGGBM052N),
+    [West Germany]({F}TRESEGDEM052N), [France]({F}TRESEGFRM052N), [Japan]({F}TRESEGJPM052N), [Italy]({F}TRESEGITM052N),
+    [Canada]({F}TRESEGCAM052N)). The months of imports, worked out here: the reserves over the average month's imports of the
+    twelve months then ending, from the OECD's monthly figures ([United Kingdom]({F}XTIMVA01GBM667S),
+    [West Germany]({F}XTIMVA01DEM667S), [Japan]({F}XTIMVA01JPM667S), [Italy]({F}XTIMVA01ITM667S),
+    [Canada]({F}XTIMVA01CAM667S)); France's by estimate from [its yearly
+    imports](https://data.worldbank.org/indicator/TM.VAL.MRCH.CD.WT?locations=FR), from December 1960. Much of these reserves
+    was gold, so each December has a second line: [all reserves](https://data.worldbank.org/indicator/FI.RES.TOTL.CD) with
+    the gold, at the year's end. The figures as first reported have not been read yet.
 
   abroad-discount-rate: >-
     The central bank's rate for discounts and advances to commercial banks, at the month's end; one figure, as a rate is

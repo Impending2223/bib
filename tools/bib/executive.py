@@ -490,7 +490,7 @@ def calendar_years(ptr, name, cal):
         years[str(e["date"])[:4]].append(e)
     out = []
     for y, es in sorted(years.items()):
-        first = next((e for e in es if e["id"] in shown and str(lives.shown_year(e)) == y), None)
+        first = next((e for e in es if e["id"] in shown and str(lives.shown_year(e))[:4] == y), None)
         to = namelinks.at_entry(ptr.series, u, first or es[0], ptr.linker)
         if to == u and first and pages.ENTRY_ANCHOR.match(f"x~{first['id']}"):   # his entry on one page
             to = f"{u}~{first['id']}"

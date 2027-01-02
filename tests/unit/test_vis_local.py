@@ -91,6 +91,16 @@ def test_without_the_prefix_the_tabloid_counts_everywhere():
     assert p["prc"]["A"] == ["1967-01-08", "1967-06-28"]
 
 
+def test_no_claim_is_left_without_a_tag():
+    """An entry whose threads, tags and place give no nation, its source published later: the placeholder, which a toggle
+    shows. With no tag at all the page hid it under every toggle (the owner, Jan. 1, 2027: an unread count's link to
+    such an entry went nowhere)."""
+    e = entry("Made public: *Xin Beida*, June 28, 1977 (a book).", tags=())
+    e.pop("place", None)
+    e["thread"] = "no-such-thread"
+    assert [(c["tags"], c["computed"]) for c in vis.compute(None, None, e)] == [(["US:all"], False)]
+
+
 # A registered witness marked `local: prc` (sources/witnesses/, inbox/witnesses/: a Red Guard tabloid, poster, leaflet
 # or faction's compilation; R27): public from its date in that polity only, like a "Made public: in China" item.
 WROWS = {"x.1967-12-21.yejin-fenglei-no-3": {"id": "x.1967-12-21.yejin-fenglei-no-3", "what": "Yejin fenglei, no. 3",

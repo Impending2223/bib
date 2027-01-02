@@ -118,10 +118,18 @@ def third_spans(y, m):
     return list(zip(a, ends))
 
 
-def halves(a, b):
-    """A span of days in two equal spans, the odd day in the second: Jan. 21-31 is 21-25 and 26-31."""
-    c = a + datetime.timedelta(days=((b - a).days + 1) // 2)
-    return [(a, c - datetime.timedelta(days=1)), (c, b)]
+def ninths(a, b):
+    """A third of a month in its own thirds, by the month's rule (STYLE 3: part k begins floor(kL/3) days in, so the days
+    over go to the later parts): the 1st-3rd, 4th-6th, 7th-10th; of Jan. 21-31, 21-23, 24-27, 28-31."""
+    n = (b - a).days + 1
+    at = [a + datetime.timedelta(days=k * n // 3) for k in range(3)] + [b + datetime.timedelta(days=1)]
+    return [(at[k], at[k + 1] - datetime.timedelta(days=1)) for k in range(3)]
+
+
+def ninth_of(a, b):
+    """Which third (0, 1, 2) of its third of a month a span of days lies in, by its first day."""
+    k, _ = third_of(a, b)
+    return next(j for j, (x, z) in enumerate(ninths(*third_spans(a.year, a.month)[k])) if x <= a <= z)
 
 
 def third_of(a, b):
@@ -134,17 +142,19 @@ def third_of(a, b):
 
 
 def third_names(a, b):
-    """The names of a page of a third, or of half a third (STYLE 6): {words, name, short, h1, bar, xun}."""
+    """The names of a page of a third, or of a third's third (STYLE 6): {words, name, short, h1, bar, xun}. `bar`, the
+    top bar's units: "1960 / Nov. / 上", "1960 / Nov. / 上 / 下"."""
     k, whole = third_of(a, b)
     y, full, ab = a.year, calendar.month_name[a.month], MON[a.month - 1]
-    part = ["Early ", "Mid-", "Late "][k]
-    days = f"{a.day}–{b.day}"
-    zh = f"{ZH_MONTHS[a.month - 1]}{XUN[k]}旬"
+    bar = f"{y} / {ab} / {XUN[k]}"
     if whole:
+        part = ["Early ", "Mid-", "Late "][k]
         return {"words": f"{part[0].lower()}{part[1:]}{full} {y}", "name": f"{part}{full} {y}", "short": f"{part}{ab} {y}",
-                "h1": f"{y}, {part}{full} {zh}", "bar": f"{ab} {XUN[k]}, {y}", "xun": XUN[k]}
+                "h1": f"{y}, {part}{full} {ZH_MONTHS[a.month - 1]}{XUN[k]}旬", "bar": bar, "xun": XUN[k]}
+    days = f"{a.day}–{b.day}"
+    sub = XUN[ninth_of(a, b)]
     return {"words": f"{full} {days}, {y}", "name": f"{full} {days}, {y}", "short": f"{ab} {days}, {y}",
-            "h1": f"{y}, {part}{full} {zh}, {days}", "bar": f"{ab} {XUN[k]} {days}, {y}", "xun": f"{XUN[k]} {days}"}
+            "h1": f"{y} {full} {days}", "bar": f"{bar} / {sub}", "xun": sub}
 
 
 _TERMS = [(485, 324.96, 1934.136), (203, 337.23, 32964.467), (199, 342.08, 20.186), (182, 27.85, 445112.039),

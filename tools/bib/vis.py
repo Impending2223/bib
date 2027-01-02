@@ -996,7 +996,11 @@ def compute(series, lst, e):
                 rec["A"] = [d0 if not xp or xp > d0 else None,
                             a_pub or ("?" if unknown_public or X in unknown_local else None)]
             pol[X] = rec
-        res2 = dict(res, polities=pol, tags=tags_at(pol, ref, date), computed=True)
+        tags = tags_at(pol, ref, date)
+        if not tags:                             # no one of the entry's known: with no tag the page would hide it under
+            out.append(dict(res, polities={}, tags=["US:all"], computed=False))     # every toggle (Jan. 1, 2027)
+            continue
+        res2 = dict(res, polities=pol, tags=tags, computed=True)
         fp = frame_ruling(e)
         if fp and not out and cl["unit"] in ("A", "all"):
             ft = frame_text(cl["text"])

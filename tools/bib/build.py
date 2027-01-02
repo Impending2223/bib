@@ -7,6 +7,7 @@
 Nothing in build/ is edited by hand; it is regenerated from lists/.
 """
 import contextlib
+import datetime
 import functools
 import glob
 import html
@@ -109,7 +110,8 @@ def sort_title(lst, slug):
 
 
 def sort_title_html(lst, slug, head=False):
-    """It, in light grey brackets: beside the name on the lists of the threads; head: a line of its own under the title
+    """It, in light grey brackets: beside the name on the lists of the threads, each calendar
+    page's own among them; head: a line of its own under the title
     of a thread's page (the owner, Jan. 1, 2027); nowhere else."""
     got = sort_title(lst, slug)
     if got and head:
@@ -482,6 +484,8 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
     if subj:
         parts.append(f'<span class="s">{text_html(subj, "s")}</span>')
     is_thread = lst.kind == "calendar" and e["id"].startswith(f"{lst.key}.thread.")
+    if is_thread and subj and calsplit.CUR["mode"] != "series":     # the title it is filed by, in grey
+        parts[-1] = parts[-1][:-len("</span>")] + sort_title_html(lst, e["id"].split(".", 2)[2]) + "</span>"
     if is_thread and e.get("see"):
         return redirect_thread_html(lst, e)  # an old name: a muted line linked to the thread's own (calsplit.py, STYLE 10)
     if is_thread and lst.is_ghost(e["id"].split(".", 2)[2]):
@@ -664,6 +668,8 @@ def ghost_thread_html(lst, e):
         return ""
     anchor = calsplit.thread_anchor(lst, slug, half)
     name = f'<a class="thgl" href="{calsplit.href(lst, half or 1, mine[0]["id"])}">{esc(thread_name(lst, slug))}</a>'
+    if calsplit.CUR["mode"] != "series":
+        name += sort_title_html(lst, slug)
     dates = calsplit.thread_dates_html(lst, slug, members, esc)
     return (f'<li id="{attr(anchor)}" class="thg" data-thread="{attr(slug)}"><span class="s">{name}</span>'
             f'<span class="n">{dates}</span></li>')
@@ -718,14 +724,21 @@ def headings(lst, sec, idfmt):
     old = sec.extra.get("old_id")        # a renamed section's old anchor still lands here (jan60 → 196001)
     alias = f'<span id="{sid[:-len(attr(sec.id))]}{attr(old)}"></span>' if old and sid.endswith(attr(sec.id)) else ""
     crumb = ""
-    if cal:                               # the top bar's form for a month: "1963 / October" (the owner, Nov. 12, 2026)
-        bar = getattr(sec, "bar", None)   # a third of a month: "Jan. 中, 1960" (calsplit.py, STYLE 17)
-        m = re.fullmatch(r"(.+), (\d{4})", bar) if bar else re.fullmatch(r"([A-Z][a-z]+) (\d{4})", plain(sec.title))
+    if cal:                               # the top bar's units for a month: "1963 / Oct." (the owner, Nov. 12, 2026)
+        bar = getattr(sec, "bar", None)   # a third of a month: "1960 / Jan. / 中" (calsplit.py, STYLE 17)
+        m = re.fullmatch(r"([A-Z][a-z]+) (\d{4})", plain((getattr(sec, "cut_of", None) or sec).title))
         if m:
-            crumb = f' data-crumb="{attr(bar)}"' if bar else f' data-crumb="{m.group(2)} / {m.group(1)}"'
+            from . import contents
+            ym = contents._month(sec)
+            crumb = f' data-crumb="{attr(bar or f"{m.group(2)} / {calsplit.MON[ym[1] - 1]}")}"'
+            if bar:                       # the month's and the third's first pages, where they are not this one's
+                sibs = [p for p in calsplit.pieces(lst) if getattr(p, "cut_of", None) is sec.cut_of]
+                day = lambda p: datetime.date.fromisoformat(str(p.extra["from"]))
+                third = lambda p: loose.third_of(day(p), day(p))[0]
+                ups = [sibs[0]] + [next(p for p in sibs if third(p) == third(sec))] * (bar.count(" / ") > 2)
+                crumb += f' data-up="{attr(" ".join(contents._sec_href(lst, p, bool(calsplit.cfg(lst))) for p in ups))}"'
             # the year in the top bar goes to its year's first month (on its own page where the year is split; the
             # owner, Nov. 18, 2026: "clicking '1960' would navigate to the first calendar entry in 1960")
-            from . import contents
             firsts = [x for x in lst.sections if contents._month(x) and contents._month(x)[0] == int(m.group(2))]
             if firsts:                    # the year's own heading, over its first month (daybook.py, STYLE 17)
                 whole = bool(calsplit.cfg(lst))
