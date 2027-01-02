@@ -26,6 +26,8 @@ STYLE (keep it):
     rule between them, the same widths in every part and in the rates' block (the owner, Jan. 1, 2027: "The lack of
     alignment bothers me"). Where figures as first reported stand beside today's (2), each keeps one cell: a phone has no
     room for six columns.
+ 6. What a line's figure is ("registered", "survey (est.)", "1963 average") stands in grey after the country, as a unit
+    does; a country with two lines is named once, and no rule parts them (the owner, Jan. 2, 2027).
 """
 import os
 
@@ -72,8 +74,24 @@ def label(d, c):
     return COUNTRY[c]
 
 
-def line_name(d, c, x):
-    return f"{label(d, c)}, {x['p']} average" if d.get("freq") == "A" else label(d, c)
+def line_name(d, c, x, again=False):
+    """A line's name cell (STYLE 6): what the figure is stands in grey after the country; again: the country's second line."""
+    from .indicators import esc, grey
+    what = f"{x['p']} average" if d.get("freq") == "A" else label(d, c).removeprefix(COUNTRY[_country(c)]).lstrip(", ")
+    return (grey(what) if again else esc(COUNTRY[_country(c)]) + (" " + grey(what) if what else ""))
+
+
+def _country(c):
+    return c.split("_")[0]
+
+
+def _row(sid, d, c, x, cs):
+    """A line's opening and name cell; cs: the countries of the lines, in order. A country's first line of two has no rule under it."""
+    i = cs.index(c)
+    again = i > 0 and _country(cs[i - 1]) == _country(c)
+    two = i + 1 < len(cs) and _country(cs[i + 1]) == _country(c)
+    return (f'<tr{" class=\"on\"" if two else ""}><td class="{indchart.CELL}">{indchart.button(f"{sid}.{c}", x["p"])}'
+            f"{line_name(d, c, x, again)}</td>")
 
 
 # ---------------------------------------------------------------- cells
@@ -184,7 +202,7 @@ def table(rows, year, href, aid="", cap=""):
             out += head(sid, s, r, 4)
             for c, d, x in _lines(s, r):
                 rel = esc(date_label(x["released"], year)) if x.get("released") else "—"
-                out += (f'<tr><td class="{indchart.CELL}">{indchart.button(f"{sid}.{c}", x["p"])}{esc(line_name(d, c, x))}</td>'
+                out += (_row(sid, d, c, x, [k[0] for k in _lines(s, r)])
                         + (f'<td>{_cell(d, x, "first")}</td><td class="rel">{rel}</td>' if first else "")
                         + (f'<td>{_cell(d, x, "now")}</td>' if first else _cells(d, x, "now")) + "</tr>")
         out += "</tbody></table>"
@@ -193,8 +211,8 @@ def table(rows, year, href, aid="", cap=""):
         for sid, s, r in rate:
             out += head(sid, s, r, 4)
             for c, d, x in _lines(s, r):
-                out += (f'<tr><td class="{indchart.CELL}">{indchart.button(f"{sid}.{c}", x["p"])}{esc(line_name(d, c, x))}</td>'
-                        f'{_cells(d, x, rate_col(x))}</tr>')
+                out += (_row(sid, d, c, x, [k[0] for k in _lines(s, r)])
+                        + f'{_cells(d, x, rate_col(x))}</tr>')
         out += "</tbody></table>"
     return out + "</div>"
 

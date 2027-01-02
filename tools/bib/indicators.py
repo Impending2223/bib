@@ -699,6 +699,7 @@ div.ind.ind-rt td.iname{width:42%}
 div.ind.ind-rt table + table{margin-top:.6rem}
 div.ind.ind-ab table + table{margin-top:.6rem}
 div.ind.ind-ab td.iname{width:34%}
+div.ind.ind-ab tr.on td{border-bottom:0}
 div.ind.ind-ab td.abn{width:22%;text-align:right;white-space:nowrap}
 div.ind.ind-ab thead th:has(~ th[aria-label]):not(:first-child){text-align:right}
 div.ind.ind-ab tr.g a{color:inherit;text-decoration-color:var(--rule)}

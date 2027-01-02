@@ -108,7 +108,9 @@ def test_the_table_leaves_out_what_there_is_no_figure_for():
     assert h.count('>Italy<') == 4 and h.count('>Canada<') == 5
     assert 'Aug. 1961 (1957–59=100)' in h and 'Aug. 1961 (1963=100)' in h and '>3.00%<' in h     # the Bulletin's rate, no change
     u = h.split('>Unemployment<')[1].split('>Reserves')[0]
-    assert [x in u for x in ('>France, registered<', '>France, survey (est.)<', '>Italy, 1961 average<')] == [True] * 3
+    assert [x in u for x in ('France <span class="u">registered</span>', '</button><span class="u">survey (est.)</span>',
+                             'Italy <span class="u">1961 average</span>')] == [True] * 3
+    assert u.count('France') == 1 and u.count('<tr class="on">') == 1             # named once, no rule between its lines
     assert '185,000 registered">0.69%</span></td><td class="abn">+0.01 pt</td>' in u and 'persons' not in h
     assert 'data-p="1961"' in u                                               # Italy's chart marks the year
     assert '>Canada<' not in _month('1960-08').split('Industrial production')[1].split('Unemployment')[0]
