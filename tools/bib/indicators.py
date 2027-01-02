@@ -698,7 +698,9 @@ div.ind.ind-sep::before{content:"";display:block;width:75%;margin:0 auto .7rem;b
 div.ind.ind-rt td.iname{width:42%}
 div.ind.ind-rt table + table{margin-top:.6rem}
 div.ind.ind-ab table + table{margin-top:.6rem}
-div.ind.ind-ab td.iname{width:42%}
+div.ind.ind-ab td.iname{width:34%}
+div.ind.ind-ab td.abn{width:22%;text-align:right;white-space:nowrap}
+div.ind.ind-ab thead th:has(~ th[aria-label]):not(:first-child){text-align:right}
 div.ind.ind-ab tr.g a{color:inherit;text-decoration-color:var(--rule)}
 div.ind.ind-op td.rel,div.ind.ind-op .per{white-space:nowrap}
 div.ind-defs{font-family:var(--sans);font-size:.85rem;line-height:1.45;margin:1rem 0 1.5rem}

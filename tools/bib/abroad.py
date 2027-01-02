@@ -19,8 +19,12 @@ STYLE (keep it):
     revised, so one figure: as first printed where that has been read, else as a later issue prints it (`printed`), else today's.
  4. Cells: an index to one decimal with its change on the month and the year; unemployment as each country's series counts
     it, a rate ("2.1%", points) or persons out of work ("185,000", persons), never put side by side as if alike: the
-    statement says which; reserves in $bn, two decimals; a bank rate to two decimals, its change only in a month it
+    statement says which ("persons" beside the count); reserves in $bn, two decimals; a bank rate to two decimals, its change only in a month it
     changed. The source on hover.
+ 5. The figure, its change on the month and its change on the year stand each in a column of its own, right-aligned, no
+    rule between them, the same widths in every part and in the rates' block (the owner, Jan. 1, 2027: "The lack of
+    alignment bothers me"). Where figures as first reported stand beside today's (2), each keeps one cell: a phone has no
+    room for six columns.
 """
 import os
 
@@ -77,6 +81,38 @@ def figure(d, r, col):
     return num(v) + (f", {signed(c)}%" if c is not None else "") + yoy_text(y)
 
 
+def parts(d, r, col):
+    """One country's figure as its columns (STYLE 5): [figure, change on the month, change on the year]."""
+    from .indicators import grey, num, signed
+    v = r.get(col)
+    if v is None:
+        return ["—", "", ""]
+    c, y = {"first": (r.get("chg"), r.get("yoy")), "printed": (r.get("chg_printed"), None)}.get(
+        col, (r.get("chg_now"), r.get("yoy_now")))
+    unit = (d.get("now") or {}).get("unit") if col == "now" else r.get("unit")
+    if d.get("kind") == "rate":
+        return [f"{num(v, 2)}%", f"{signed(c, 2)} pt" if c else "", ""]
+    if unit == "percent":
+        return [f"{num(v)}%", f"{signed(round(c, 1))} pt" if c is not None else "", ""]
+    if unit == "persons":
+        return [num(v, 0), signed(c, 0) if c is not None else "", grey("persons")]
+    if unit == "millions of dollars":
+        return [f"${num(v / 1000, 2)}bn", f"{signed(round(c / 1000, 2), 2)}bn" if c is not None else "", ""]
+    return [num(v), f"{signed(c)}%" if c is not None else "", f"{signed(y)}% {grey('y/y')}" if y is not None else ""]
+
+
+def heads(name):
+    """The three columns' heads (STYLE 5)."""
+    return f'<th>{name}</th><th>Change</th><th aria-label="On the year"></th>'
+
+
+def _cells(d, r, col):
+    """The three columns' cells, the source on hover of the figure."""
+    from .indicators import esc
+    f, c, y = parts(d, r, col)
+    return f'<td class="abn"><span title="{esc(_tip(d, r, col))}">{f}</span></td><td class="abn">{c}</td><td class="abn">{y}</td>'
+
+
 def _tip(d, r, col):
     from .indicators import exact
     now = d.get("now") or {}
@@ -125,22 +161,22 @@ def table(rows, year, href, aid="", cap=""):
     if main:
         first = any(x.get("first") is not None for _, s, r in main for _, _, x in _lines(s, r))
         out += ('<table><thead><tr><th>Country</th>' + ("<th>As first reported</th><th>Released</th>" if first else "")
-                + "<th>Revised, today</th></tr></thead><tbody>")
+                + ("<th>Revised, today</th>" if first else heads("Revised, today")) + "</tr></thead><tbody>")
         for sid, s, r in main:
-            out += head(sid, s, r, 4 if first else 2)
+            out += head(sid, s, r, 4)
             for c, d, x in _lines(s, r):
                 rel = esc(date_label(x["released"], year)) if x.get("released") else "—"
                 out += (f'<tr><td class="{indchart.CELL}">{indchart.button(f"{sid}.{c}", r["p"])}{esc(COUNTRY[c])}</td>'
                         + (f'<td>{_cell(d, x, "first")}</td><td class="rel">{rel}</td>' if first else "")
-                        + f'<td>{_cell(d, x, "now")}</td></tr>')
+                        + (f'<td>{_cell(d, x, "now")}</td>' if first else _cells(d, x, "now")) + "</tr>")
         out += "</tbody></table>"
     if rate:
-        out += "<table><thead><tr><th>Rate</th><th>Percent</th></tr></thead><tbody>"
+        out += '<table><thead><tr><th>Rate</th>' + heads("Percent") + "</tr></thead><tbody>"
         for sid, s, r in rate:
-            out += head(sid, s, r, 2)
+            out += head(sid, s, r, 4)
             for c, d, x in _lines(s, r):
                 out += (f'<tr><td class="{indchart.CELL}">{indchart.button(f"{sid}.{c}", r["p"])}{esc(COUNTRY[c])}</td>'
-                        f'<td>{_cell(d, x, rate_col(x))}</td></tr>')
+                        f'{_cells(d, x, rate_col(x))}</tr>')
         out += "</tbody></table>"
     return out + "</div>"
 

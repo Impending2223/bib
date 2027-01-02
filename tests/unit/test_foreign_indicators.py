@@ -79,7 +79,7 @@ def test_the_table_leaves_out_what_there_is_no_figure_for():
     h = _month('1961-08')
     assert 'As first reported' not in h and 'Released' not in h                 # no vacant columns
     assert h.count('>Italy<') == 4 and h.count('>Canada<') == 5                 # Italy has no unemployment series
-    assert 'Aug. 1961 (2015=100)' in h and '185,000 <span class="u">persons</span>, +4,000' in h and '>3.00%<' in h    # the Bulletin's rate, no change
+    assert 'Aug. 1961 (2015=100)' in h and '185,000</span></td><td class="abn">+4,000</td><td class="abn"><span class="u">persons</span></td>' in h and '>3.00%<' in h    # the Bulletin's rate, no change
     assert '>Canada<' not in _month('1960-08').split('Industrial production')[1].split('Unemployment')[0]
 
 
