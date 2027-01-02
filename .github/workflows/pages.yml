@@ -35,6 +35,33 @@ jobs:
           path: ${{ runner.temp }}/patches
           retention-days: 1
           if-no-files-found: error
+  # the tests and the check beside the build, each on a machine of its own (the owner, Jan. 2, 2027: a faster publish);
+  # the deploy waits for all three, and an error in any stops it
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # the whole history, as the build's
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      # the tests (tests/README.md): the fast suite, on the fixture; two to six minutes
+      - run: pip install -r requirements-dev.txt
+      - run: python -m pytest -q -m "not slow"
+        timeout-minutes: 10
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # the whole history, as the build's
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: ./bib check
   build:
     runs-on: ubuntu-latest
     steps:
@@ -45,12 +72,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
-      # the tests (tests/README.md): the fast suite, on the fixture; two to four minutes
-      - run: pip install -r requirements-dev.txt
-      - run: python -m pytest -q -m "not slow"
-        timeout-minutes: 10
-      - run: ./bib check
-      # check has passed (the step above stops the job on an error): the build need not run it again
+      # the check is a job of its own, and nothing is published unless it passes: the build need not run it again
       - run: ./bib build --force
       # the patch pages from the job above, most often done long before; if they fail there or do not come within 40
       # minutes, they are made here, the build being over; if that fails too, the site goes up without them
@@ -77,7 +99,7 @@ jobs:
         with:
           path: build
   deploy:
-    needs: build
+    needs: [tests, check, build]
     runs-on: ubuntu-latest
     environment:
       name: github-pages

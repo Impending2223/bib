@@ -163,6 +163,10 @@ def registry():
     work's country) is read as the register's own (aliases; ruling 67)."""
     if _cache.get("frozen") and "prov" in _cache:
         return _cache["prov"]
+    return store.kept("provenance", _registry)            # in a build the file is looked at once
+
+
+def _registry():
     k = ("prov", _mtime(PROV), _mtime(POL))
     if _cache.get("prov_key") != k:
         d = (store.load_yaml(PROV) if os.path.exists(PROV) else None) or {}
@@ -191,6 +195,10 @@ def polities():
     a polity by one (a person's, a place's, a thread's polities; `folded`, `then`) is read as the polity's id."""
     if _cache.get("frozen") and "pol" in _cache:
         return _cache["pol"]
+    return store.kept("polities", _polities)
+
+
+def _polities():
     k = ("pol", _mtime(POL))
     if _cache.get("pol_key") != k:
         d = (store.load_yaml(POL) if os.path.exists(POL) else None) or {}

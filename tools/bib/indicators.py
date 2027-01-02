@@ -726,8 +726,9 @@ def inject(page, series, mode):
         dated = [s for s in lst.sections if s.extra.get("from") and s.extra.get("to")]
         nb = lambda i: (str(dated[i - 1].extra["to"]) if i else None,
                         str(dated[i + 1].extra["from"]) if i + 1 < len(dated) else None)
-        seq = [sec for i, sec in enumerate(dated)          # the months with a set, in order (STYLE 18)
-               if has_set(data, str(sec.extra["from"]), str(sec.extra["to"]), *nb(i))]
+        seq = store.kept(("months with a set", id(lst)), lambda: [      # in order (STYLE 18)
+            sec for i, sec in enumerate(dated)
+            if has_set(data, str(sec.extra["from"]), str(sec.extra["to"]), *nb(i))], lst)
         for i, sec in enumerate(dated):
             if here and plan.part_of(sec) not in (None, here):
                 continue                           # another part's page

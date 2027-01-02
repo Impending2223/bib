@@ -146,6 +146,10 @@ _MEMBERS = {}
 def thread_members(lst):
     """thread slug -> entries in the calendar's order (primary thread or 'also'; chron.py). Kept for the list while
     its sections' entry counts stand (it is asked for under every thread entry and every `to:` line)."""
+    return store.kept(("thread_members", id(lst)), lambda: _thread_members(lst), lst)
+
+
+def _thread_members(lst):
     key = (id(lst), tuple(len(s.entries) for s in lst.walk()))
     if _MEMBERS.get(id(lst), (None,))[0] == key:
         return _MEMBERS[id(lst)][1]
@@ -170,6 +174,10 @@ def index_members(lst):
     subthread's line (a ghost's too), not its parent's, unless `also:` lists it in the parent (the owner's memo, Nov.
     4, 2026: volume.md, section 2; calsplit.py, STYLE 15). The thread-nav line, the highlight and the statements keep
     the family (thread_members)."""
+    return store.kept(("index_members", id(lst)), lambda: _index_members(lst), lst)
+
+
+def _index_members(lst):
     key = (id(lst), tuple(len(s.entries) for s in lst.walk()))
     if _OWN.get(id(lst), (None,))[0] == key:
         return _OWN[id(lst)][1]
@@ -195,13 +203,14 @@ def thread_nav(series, lst, e, year, text_html):
     pages' arrow keys take the same order from the page's data (calsplit.nav_data, STYLE 7)."""
     key = id(lst)
     if key not in _NAV:
-        _NAV[key] = {t: [m["id"] for m in ms] for t, ms in thread_members(lst).items()}
+        _NAV[key] = {t: ([m["id"] for m in ms], {m["id"]: i for i, m in enumerate(ms)})
+                     for t, ms in thread_members(lst).items()}
     out = []
     for t in entry_threads(lst, e):
-        ids = _NAV[key].get(t, [])
-        if e["id"] not in ids or len(ids) < 2:
+        ids, at = _NAV[key].get(t, ((), {}))
+        if e["id"] not in at or len(ids) < 2:
             continue
-        i = ids.index(e["id"])
+        i = at[e["id"]]
         prev = f"[[{ids[i - 1]}|⟨⟨]] " if i > 0 else ""
         nxt = f" [[{ids[i + 1]}|⟩⟩]]" if i + 1 < len(ids) else ""
         h = text_html(f"{prev}{thread_name(lst, t)}{nxt}", "tn")
@@ -380,6 +389,8 @@ def ready(series, linker):
     """What every page of entries reads of the whole calendar, made once before the workers start (par.py): each
     entry's characters and keys (firsts.py), its places, its claims. The calendar, or None."""
     from . import firsts, placepages
+    if linker is not None and getattr(series, "_cjk_linker", None) is None:
+        series._cjk_linker = linker              # one Linker a run: the names read once (cjk._linker)
     firsts.warm(series)
     pages.settle()
     lst = next((x for x in series.lists.values() if x.kind == "calendar"), None)
@@ -392,6 +403,15 @@ def ready(series, linker):
         if first:
             with uncounted():
                 entry_html(series, lst, *first, list_text_html(series, lst.key, linker), rubric="")
+        from . import concepts, congress, indicators, maps     # what a worker's first page would make, for each worker
+        congress.Pointers(series, linker)
+        maps.days(series)
+        if indicators.load():
+            concepts.plan(series, indicators.load())
+        store.for_tables(lst)                 # kept for every page (store.kept)
+        for of in (thread_members(lst), index_members(lst)):
+            for ms in of.values():
+                calsplit.halves(lst, ms)
     return lst
 
 
@@ -496,7 +516,7 @@ def _entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", 
         slug = e["id"].split(".", 2)[2]
         members = thread_members(lst).get(slug, [])
         half = calsplit.CUR["half"]
-        first = min((calsplit.half_of_date(lst, loose.place_iso(m)) for m in members), default=1)
+        first = min(calsplit.halves(lst, members), default=1)
         statement = calsplit.statement(lst, e, half, first, members)   # written once, chosen by the part's range
         if half and calsplit.cfg(lst):
             anchor = calsplit.thread_anchor(lst, slug, half)
@@ -806,9 +826,8 @@ def half_sections(lst, half):
         if calsplit.half_of_section(lst, s) is None:
             c = copy.copy(s)
             c.entries = [e for e in s.entries if not e["id"].startswith(f"{lst.key}.thread.")
-                         or any(calsplit.half_of_date(lst, loose.place_iso(m)) == half
-                                for t in store.as_list(e.get("see") or e["id"].split(".", 2)[2])
-                                for m in members.get(t, []))]
+                         or any(half in calsplit.halves(lst, members[t])
+                                for t in store.as_list(e.get("see") or e["id"].split(".", 2)[2]) if t in members)]
             if calsplit.index_page(lst):     # each year's under its page's name (th-cal1961), the index's th
                 c.id = f"{s.id}-{calsplit.page_key(lst, half)}"
             elif half > 1:
@@ -1910,12 +1929,12 @@ def run(series, which=None, state=None):
     global ONCE
     from . import markup
     held = markup.WORKS, markup.WORKS_FULL
-    ONCE = {}
+    ONCE, store.MEMO = {}, {}
     markup.WORKS, markup.WORKS_FULL = [f and functools.lru_cache(None)(f) for f in held]
     try:
         return _run(series, which, state)
     finally:
-        ONCE = None
+        ONCE = store.MEMO = None
         markup.WORKS, markup.WORKS_FULL = held
 
 

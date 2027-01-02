@@ -13,7 +13,7 @@ statements), the Names (lives), the rosters' pointers (congress), the bibliograp
 """
 import weakref
 
-from . import dayorder, loose, subentries
+from . import dayorder, loose, store, subentries
 
 _CACHE = weakref.WeakKeyDictionary()     # the list -> (its entry counts, {id: (rank, place, is_sub)})
 
@@ -38,6 +38,10 @@ def _ranked(lst, entries):
 
 
 def _index(lst):
+    return store.kept(("the order", id(lst)), lambda: _index_made(lst), lst)
+
+
+def _index_made(lst):
     sig = tuple(len(s.entries) for s in lst.walk())
     got = _CACHE.get(lst)
     if got is None or got[0] != sig:
