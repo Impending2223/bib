@@ -337,6 +337,28 @@ def roster_line(c, ch, bio, here=False):
 
 # ---------------------------------------------------------------- Names (STYLE 4)
 
+def rows_of(index, keys):
+    """The index's rows under any of the keys, each once, in the rosters' order (each row: its number, then the rest)."""
+    got = {r[0]: r[1:] for k in keys for r in index.get(k, ())}
+    return [got[n] for n in sorted(got)]
+
+
+def _places_held():
+    """{("bio", his id) or, for a row without one, ("name", its name): [(n, c, ch, code, row)]}: every place on a standing
+    committee, kept for a build: the Names ask it once a person."""
+    def make():
+        out, n = defaultdict(list), 0
+        for c in sorted((load().get("congress") or {})):
+            for ch in ("h", "s"):
+                for code, ms in (of(c, ch).get("committees") or {}).items():
+                    for m in ms:
+                        n += 1
+                        for k in [("bio", m.get("bio"))] + ([] if m.get("bio") else [("name", m["name"])]):
+                            out[k].append((n, c, ch, code, m))
+        return out
+    return store.kept("places on standing committees", make)
+
+
 def person_items(rp, names_=(), site=""):
     """The person's committees across the Congresses, from his roster rows (rp: lives.roster_pointers) and any row
     whose name is one of his names. Returns (items, foot)."""
@@ -347,12 +369,8 @@ def person_items(rp, names_=(), site=""):
         bios.update(b for b, s in _seats(c, ch).items() if s == (st, seat))
     nm = names()
     runs = defaultdict(list)       # (ch, code) -> [(c, label)]
-    for c in sorted((load().get("congress") or {})):
-        for ch in ("h", "s"):
-            for code, ms in (of(c, ch).get("committees") or {}).items():
-                for m in ms:
-                    if m.get("bio") in bios or (not m.get("bio") and m["name"] in names_):
-                        runs[(ch, code)].append((c, label(m)))
+    for c, ch, code, m in rows_of(_places_held(), [("bio", b) for b in bios] + [("name", n) for n in names_]):
+        runs[(ch, code)].append((c, label(m)))
     items = []
     order = sorted(runs, key=lambda k: (min(c for c, _ in runs[k]), k[0] != "h", nm[k[1]]))
     for ch, code in order:

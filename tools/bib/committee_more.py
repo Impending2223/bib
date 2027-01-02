@@ -290,20 +290,36 @@ def roster_items(c, ch, bio, here=False):
 
 # ---------------------------------------------------------------- Names (STYLE 4)
 
+def _held(rows):
+    """{a member's id: [(n, *row)]}, n its place in the rosters' order (committee_rosters.rows_of)."""
+    out = defaultdict(list)
+    for n, row in enumerate(rows):
+        out[row[-1].get("bio")].append((n, *row))
+    return out
+
+
+def _places_held():
+    return store.kept("places on other committees", lambda: _held(
+        (c, cch, code, r, m) for c in sorted((cdir().get("congress") or {})) for cch in ("s", "h", "j")
+        for code, r in of(c, cch).items() for m in r["members"]))
+
+
+def _subs_held():
+    return store.kept("places on subcommittees", lambda: _held(
+        (c, ch, code, i, s, m) for c in sorted((subs().get("congress") or {})) for ch in ("s", "h", "j")
+        for code, xs in subs_of(c, ch).items() for i, s in enumerate(xs, 1) for m in s["members"]))
+
+
 def person_items(bios, site=""):
     """(items, foot): his select, special and joint committees across the Congresses, then his subcommittees, a
     Congress an item (STYLE 4)."""
-    from .committee_rosters import rid
+    from .committee_rosters import rid, rows_of
     from .congress import ordinal as cord
     runs = defaultdict(list)
     names_ = {}
-    for c in sorted((cdir().get("congress") or {})):
-        for cch in ("s", "h", "j"):
-            for code, r in of(c, cch).items():
-                for m in r["members"]:
-                    if m.get("bio") in bios:
-                        runs[(cch, code)].append((c, rank_label(m)))
-                        names_[(cch, code)] = r["name"]
+    for c, cch, code, r, m in rows_of(_places_held(), bios):
+        runs[(cch, code)].append((c, rank_label(m)))
+        names_[(cch, code)] = r["name"]
     items = []
     for k in sorted(runs, key=lambda k: (min(c for c, _ in runs[k]), names_[k])):
         seq = sorted(set(runs[k]))
@@ -321,20 +337,19 @@ def person_items(bios, site=""):
         items.append(f'{esc(pre + names_[k])}: {"; ".join(parts)}')
     nm = all_names()
     sub_items = []
-    for c in sorted((subs().get("congress") or {})):
+    by_c = {}
+    for row in rows_of(_subs_held(), bios):
+        by_c.setdefault(row[0], []).append(row)
+    for c, rows in by_c.items():
         per = defaultdict(list)
-        for ch in ("s", "h", "j"):
-            for code, xs in subs_of(c, ch).items():
-                for i, s in enumerate(xs, 1):
-                    for m in s["members"]:
-                        if m.get("bio") in bios:
-                            short = re.sub(r"^(?:Special |Select |Permanent |General |Ad Hoc )*Subcommittee (?:on |to )?",
-                                           "", s["name"]) or s["name"]
-                            lab = (f'<a class="lvp" href="{site}congress.html#{sub_rid(c, ch, code, i)}">'
-                                   f'{esc(short)}</a>' + (" (chairman)" if m.get("role") == "chair" else ""))
-                            pre = "" if ch == "j" or str(nm.get(code, "")).startswith(("Select", "Special")) \
-                                else f"{CHL[ch]} "
-                            per[pre + str(nm.get(code, code))].append(lab)
+        for _, ch, code, i, s, m in rows:
+            short = re.sub(r"^(?:Special |Select |Permanent |General |Ad Hoc )*Subcommittee (?:on |to )?",
+                           "", s["name"]) or s["name"]
+            lab = (f'<a class="lvp" href="{site}congress.html#{sub_rid(c, ch, code, i)}">'
+                   f'{esc(short)}</a>' + (" (chairman)" if m.get("role") == "chair" else ""))
+            pre = "" if ch == "j" or str(nm.get(code, "")).startswith(("Select", "Special")) \
+                else f"{CHL[ch]} "
+            per[pre + str(nm.get(code, code))].append(lab)
         if per:
             sub_items.append(f"Subcommittees, {cord(c)} Cong.: " +
                              "; ".join(f"{esc(k)}: {', '.join(v)}" for k, v in per.items()))
