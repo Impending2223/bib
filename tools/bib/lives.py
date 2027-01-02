@@ -3477,8 +3477,9 @@ def pages(series, linker, template):
             ex.at = traceback.format_exc().splitlines()[-3]
             return ex
     if order:
-        cached_first = make(order[0])    # what they all read, made before the workers start
-        del cached_first
+        warmed = build.apart(make)       # what they all read, made before the workers start: by 200 persons of the whole
+        for p in order[::max(1, len(order) // 200)]:      # alphabet, since no one person asks for every table (a member
+            warmed(p)                    # of Congress alone took a worker ten seconds); their entries are made again below
     ready, coming = {}, zip(order, build.joined(par.each(build.apart(make), order, 25)))
 
     def pieces(p):
