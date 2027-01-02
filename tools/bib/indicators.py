@@ -502,7 +502,7 @@ def rate_row(sid, s, r, year, href=None, label=None, chart=False):
         now = s.get("now") or {}
         tip = now.get("source", "") + (": " + exact(r["now"], now.get("unit")) if r.get("now") is not None else "")
     t = indchart.tint(sid, s, r, "first" if "first" in r else "now") if chart else ("", "")
-    btn = indchart.button(sid) if chart and indchart.chartable(sid, s) else ""
+    btn = indchart.button(sid) if chart and indchart.chartable_id(sid, s) else ""
     nc = indchart.CELL if btn else "iname"
     return f'<tr><td class="{nc}">{btn}{name}</td><td{_tattr(t)}><span title="{esc(tip)}">{val}</span></td></tr>'
 
@@ -553,7 +553,7 @@ def econ_row(sid, s, r, year, href):
     and Money and credit's second block (STYLE 19)."""
     name = name_cell(sid, s, r, href)
     first, rel, nowv = cells(sid, s, r, year)
-    btn = indchart.button(sid) if indchart.chartable(sid, s) else ""
+    btn = indchart.button(sid) if indchart.chartable_id(sid, s) else ""
     ta, tb = indchart.tint(sid, s, r, "first"), indchart.tint(sid, s, r, "now")
     rel_t = ta if rel != "—" else ("", "")          # Released shares its figure's tint (indchart STYLE 1)
     return (f'<tr><td class="{indchart.CELL if btn else "iname"}">{btn}{name}</td><td{_tattr(ta)}>{first}</td>'
@@ -618,7 +618,7 @@ def block(data, sec_from, sec_to, prev_to, year, next_from=None, href=None, sec_
             continue
         if kind == "approval":
             pname, per, first, rel, now = poll_row(sid, s, r, year)
-            polls.append(f'<tr><td class="iname"><a href="{esc(href(sid))}">{esc(pname)}</a> '
+            polls.append(f'<tr><td class="{indchart.CELL}">{indchart.button(sid, r["from"])}<a href="{esc(href(sid))}">{esc(pname)}</a> '
                          f'<span class="per">{esc(per)}</span></td><td>{first}</td><td class="rel">{rel}</td><td>{now}</td></tr>')
             continue
         if kind == "rates" and s.get("kind") == "rate":
@@ -648,10 +648,10 @@ def block(data, sec_from, sec_to, prev_to, year, next_from=None, href=None, sec_
         out += "</div>"
     if fxs:                              # exchange rates and gold: not revised, one figure (STYLE 17)
         c = cap("fx")
-        out += finance.fx_table(fxs, year, lambda sid, s, r: name_cell(sid, s, r, href), cells, aid("fx"), c)
+        out += finance.fx_table(fxs, year, lambda sid, s, r: indchart.name_td(sid, s, name_cell(sid, s, r, href)), cells, aid("fx"), c)
     if oils:                             # Oil apart: no vacant columns (STYLE 15; tools/bib/oil.py)
         c = cap("oil")
-        out += oil.table(oils, year, lambda sid, s, r: name_cell(sid, s, r, href), cells, aid("oil"), c)
+        out += oil.table(oils, year, lambda sid, s, r: indchart.name_td(sid, s, name_cell(sid, s, r, href)), cells, aid("oil"), c)
     if abr:                              # the six countries (tools/bib/abroad.py)
         c = cap("abroad")
         out += abroad.table(abr, year, href, aid("abroad"), c)

@@ -155,7 +155,7 @@ def fx_table(rows, year, name, cells, aid="", cap=None):
     trs = []
     for sid, s, r in rows:
         first, rel, _ = cells(sid, s, r, year)
-        trs.append(f'<tr><td class="iname">{name(sid, s, r)}</td><td>{first}</td><td class="rel">{rel}</td></tr>')
+        trs.append(f'<tr>{name(sid, s, r)}<td>{first}</td><td class="rel">{rel}</td></tr>')
     if not trs:
         return ""
     return (f'<div class="ind ind-sep ind-fx"{aid}>' + (cap or '<p class="ind-cap ind-div">Exchange rates and gold</p>')

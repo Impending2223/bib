@@ -24,7 +24,7 @@ STYLE (keep it):
 """
 import os
 
-from . import store
+from . import indchart, store
 
 DIR = os.path.join(store.ROOT, "sources", "foreign-indicators")
 COUNTRY = {"uk": "United Kingdom", "frg": "West Germany", "france": "France", "japan": "Japan", "italy": "Italy",
@@ -130,7 +130,7 @@ def table(rows, year, href, aid="", cap=""):
             out += head(sid, s, r, 4 if first else 2)
             for c, d, x in _lines(s, r):
                 rel = esc(date_label(x["released"], year)) if x.get("released") else "—"
-                out += (f'<tr><td class="iname">{esc(COUNTRY[c])}</td>'
+                out += (f'<tr><td class="{indchart.CELL}">{indchart.button(f"{sid}.{c}", r["p"])}{esc(COUNTRY[c])}</td>'
                         + (f'<td>{_cell(d, x, "first")}</td><td class="rel">{rel}</td>' if first else "")
                         + f'<td>{_cell(d, x, "now")}</td></tr>')
         out += "</tbody></table>"
@@ -139,7 +139,7 @@ def table(rows, year, href, aid="", cap=""):
         for sid, s, r in rate:
             out += head(sid, s, r, 2)
             for c, d, x in _lines(s, r):
-                out += (f'<tr><td class="iname">{esc(COUNTRY[c])}</td>'
+                out += (f'<tr><td class="{indchart.CELL}">{indchart.button(f"{sid}.{c}", r["p"])}{esc(COUNTRY[c])}</td>'
                         f'<td>{_cell(d, x, rate_col(x))}</td></tr>')
         out += "</tbody></table>"
     return out + "</div>"

@@ -8,7 +8,7 @@ Everything called "found" below was opened on Jan. 2, 2027, and its years counte
 
 - Most of what you asked for exists, free, for all six countries, 1960–70. Much of it is yearly only.
 - France and West Germany do have unemployment rates. The site shows counts of persons because those were the monthly series the script took.
-- Charts need no new design: the American table's pop-out charts can be extended to these rows.
+- Charts: done Jan. 1. Every row of the month's tables, each country's among them, now opens one.
 - I would add a yearly table for each country, and a few monthly lines. No reading is needed for either.
 
 ## 1. The questions, one by one
@@ -75,7 +75,7 @@ The month's tables are now far from the eye, since each day has so much under it
 
 | Step | What | Reading | Cost, a guess |
 |---|---|---|---|
-| 1 | Pop-out charts on the table of indicators abroad | none | $5–10 |
+| 1 | Pop-out charts on the table of indicators abroad | none | done |
 | 2 | Rates of unemployment for France and West Germany; government borrowing rates, market rates, share prices, trade, by month | none | $10 |
 | 3 | The yearly page: both databases, the seven countries, charts | none | $20–30 |
 | 4 | Trade between countries, on the same page | none | $10–15 |
@@ -91,6 +91,6 @@ Steps 1 to 4 add no entries and can be done without reopening reading. Each need
 
 ## To decide
 
-1. Steps 1 to 4, in that order?
+1. Steps 2 to 4, in that order?
 2. The yearly page, with the link in the top bar?
 3. Which countries after the seven? The budget data reaches India, South Korea and Israel. I would begin with those.
