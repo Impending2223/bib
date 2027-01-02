@@ -395,6 +395,29 @@ def cmd_build(series, a):
 PRSTEPS = ("tidy", "readme", "check", "build", "tests", "pages", "links")
 
 
+def ci_python():
+    """A Python with the packages of GitHub's build and no others (requirements*.txt, .github/workflows/pages.yml), kept in
+    ~/.cache: a test that needs a package only this machine has fails here, not after the merge (Jan. 2, 2027: numpy). This
+    machine's own where uv or Python 3.12 is missing, and said so."""
+    import hashlib
+    import shutil
+    import subprocess
+    from . import store
+    files = [os.path.join(store.ROOT, f) for f in ("requirements.txt", "requirements-dev.txt")]
+    key = hashlib.sha256(b"".join(open(f, "rb").read() for f in files)).hexdigest()[:12]
+    home = os.path.join(os.path.expanduser("~"), ".cache", f"bib-ci-{key}")
+    py, done = os.path.join(home, "bin", "python"), os.path.join(home, "whole")
+    if not os.path.exists(done):
+        uv = shutil.which("uv")
+        if not uv or not shutil.which("python3.12") or subprocess.run(
+                [uv, "venv", "-q", "--clear", "--python", "3.12", home]).returncode or subprocess.run(
+                [uv, "pip", "install", "-q", "--python", py, *(x for f in files for x in ("-r", f))]).returncode:
+            say("prcheck: tests: no Python like GitHub's could be made (uv, Python 3.12); run on this machine's, whose packages may be more")
+            return sys.executable
+        open(done, "w").close()
+    return py
+
+
 class Tests:
     """The whole test suite (tests/README.md), the slow tests too, in a process of its own beside prcheck's other steps:
     the tests write only in temporary directories, so neither they nor the check and the build can change what the other
@@ -411,7 +434,7 @@ class Tests:
         os.makedirs(runstate.folder(), exist_ok=True)
         t0 = time.time()
         with open(self.log, "w", encoding="utf-8") as f:
-            self.p = subprocess.Popen([sys.executable, "-m", "pytest", "-q", "--timeout=900"], cwd=runstate.CODE, stdout=f,
+            self.p = subprocess.Popen([ci_python(), "-m", "pytest", "-q", "--timeout=900"], cwd=runstate.CODE, stdout=f,
                                       stderr=subprocess.STDOUT, start_new_session=True, preexec_fn=_with_parent)
 
         def wait():

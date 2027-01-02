@@ -12,7 +12,7 @@ python -m pytest -q -m slow           # the slow ones, over the whole of the rea
 python -m pytest -q tests/unit        # one group
 ```
 
-`./bib prcheck` runs them all, the slow ones too, beside the check and the build.
+`./bib prcheck` runs them all, the slow ones too, beside the check and the build, with the packages of GitHub's build and no others (`ci_python` in `tools/bib/cli.py`).
 
 ## What each kind guards
 
