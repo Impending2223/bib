@@ -200,26 +200,42 @@ def registered(count, lf):
     return out
 
 
+def solve(a, b):
+    """x in a x = b, by elimination with the largest pivot (the build's machine has no numpy)."""
+    m = [row + [v] for row, v in zip(a, b)]
+    n = len(m)
+    for c in range(n):
+        p = max(range(c, n), key=lambda r: abs(m[r][c]))
+        m[c], m[p] = m[p], m[c]
+        for r in range(c + 1, n):
+            f = m[r][c] / m[c][c]
+            if f:
+                m[r] = [x - f * y for x, y in zip(m[r], m[c])]
+    x = [0.0] * n
+    for c in range(n - 1, -1, -1):
+        x[c] = (m[c][n] - sum(m[c][k] * x[k] for k in range(c + 1, n))) / m[c][c]
+    return x
+
+
 def spread(monthly, yearly):
     """{month: rate}: the yearly rates spread by the monthly series, proportional Denton (STYLE 8). Over the years that
     have both; the unknowns are the ratios r, least (r[i]-r[i-1])^2 in sum, each year's mean of monthly*r the year's rate."""
-    import numpy as np
     ps = sorted(p for p, v in monthly.items() if v is not None and yearly.get(p[:4] + '-01') is not None)
     ys = sorted({p[:4] for p in ps})
     n, k = len(ps), len(ys)
-    a, b = np.zeros((n + k, n + k)), np.zeros(n + k)
+    a, b = [[0.0] * (n + k) for _ in range(n + k)], [0.0] * (n + k)
     for i in range(1, n):
-        a[i, i] += 2
-        a[i - 1, i - 1] += 2
-        a[i, i - 1] -= 2
-        a[i - 1, i] -= 2
+        a[i][i] += 2
+        a[i - 1][i - 1] += 2
+        a[i][i - 1] -= 2
+        a[i - 1][i] -= 2
     for j, y in enumerate(ys):
         of = [i for i, p in enumerate(ps) if p[:4] == y]
         for i in of:
-            a[n + j, i] = a[i, n + j] = monthly[ps[i]] / len(of)
+            a[n + j][i] = a[i][n + j] = monthly[ps[i]] / len(of)
         b[n + j] = yearly[y + '-01']
-    r = np.linalg.solve(a, b)
-    return {p: float(monthly[p] * r[i]) for i, p in enumerate(ps)}
+    r = solve(a, b)
+    return {p: monthly[p] * r[i] for i, p in enumerate(ps)}
 
 
 def unemployment(sid, get):
