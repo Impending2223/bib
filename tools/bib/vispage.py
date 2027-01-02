@@ -41,7 +41,7 @@ STYLE
     only its P, "by address" only its A; `US:all` is the US's public and nonpublic both, under any switch. At a pin
     before a claim's date the claim is greyed and marked not yet known, whatever the toggles (§5), the placeholder's
     too. An entry takes its claims' fullest state; greyed, its note and its lines go grey with it; hidden, it is
-    hidden; a day all of whose entries are hidden has its date dimmed.
+    hidden, but shown where a link goes to it (li:target); a day all of whose entries are hidden has its date dimmed.
  6. Memory (§6): the choices in localStorage (`bib-vis-v1`), one state for every page and every panel; a state of a
     polity a page does not list is kept for the pages that do. Every read and write is in try/catch: with storage
     blocked the page starts from the defaults and works the same. 390 px: two columns of cells, the bar wraps.

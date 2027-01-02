@@ -52,7 +52,7 @@
    underline read as a link (the owner, Nov. 12, 2026). */
 .cl.vg{opacity:.36}
 .cl.vh{display:none}
-li.vh{display:none !important}
+li.vh:not(:target){display:none !important}   /* a link to a hidden entry shows it */
 li.vg>.n,li.vg>.tn,li.vg>.r,li.vg>.gl,li.vg .rub{opacity:.36}
 li.vny::before{content:"not yet known at " attr(data-pin);display:block;font-family:var(--sans);font-size:.7rem;font-weight:600;letter-spacing:.03em;color:var(--muted);text-transform:uppercase}
 .day.vq>.dh{opacity:.45}

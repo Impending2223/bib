@@ -101,10 +101,14 @@
   }
 
   // ---------------------------------------------------------------- where a count goes (STYLE 4)
-  function first(h){                   // the first unread entry the count counts, in its order
-    var it=h.ids.values(), r;
-    while(!(r=it.next()).done) if(unread(r.value)) return r.value;
-    return null;
+  function first(h){                   // the first unread entry the count counts, in its order; one the visibility
+    var it=h.ids.values(), r, hid=null, li;                    // panel hides only where no other is left
+    while(!(r=it.next()).done) if(unread(r.value)){
+      li=h.lis.get(r.value);
+      if(!li||!li.classList.contains('vh')) return r.value;
+      hid=hid||r.value;
+    }
+    return hid;
   }
   function target(h){                  // its place: on this page; else on the page its link goes to (a person's, a
     var id=first(h); if(!id) return '';                        // thread's, a place's); else its permalink (e.html)
