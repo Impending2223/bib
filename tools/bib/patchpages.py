@@ -1,6 +1,7 @@
 """The calendar patches, each shown with what it changed (the owner, Dec. 22, 2026): the files patches.html reads.
 
-    PYTHONPATH=tools python3 -m bib.patchpages OUT [--jobs N] [--only PATCH.yaml ...]
+    PYTHONPATH=tools python3 -m bib.patchpages OUT [--jobs N] [--only PATCH.yaml ...] [--part K/N]
+    PYTHONPATH=tools python3 -m bib.patchpages OUT --join N
 
 writes OUT/patches.html (tools/patchview.html with the calendar page's styles), OUT/patches/index.json (the patches that
 name calendar entries) and OUT/patches/p/PATCH.yaml.json.gz (each patch's entries, ready to show). Needs a clone with its
@@ -713,12 +714,42 @@ def one(name):
     return name, {"n": name, "shown": len(rows)}, bad
 
 
+CHUNK = 16            # patches handed out together: neighbours share versions and files
+
+
+def part_of(names, part):
+    """The names the K-th of N machines makes ("2/3"): every N-th run of CHUNK, so that each has old patches and new."""
+    k, n = (int(x) for x in part.split("/"))
+    if not 1 <= k <= n:
+        raise ValueError(f"--part {part}: K/N, K from 1 to N")
+    return [x for i, x in enumerate(names) if i // CHUNK % n == k - 1]
+
+
+def join(out, n):
+    """The N parts' indexes (index-K.json, their files all put in OUT) made one, index.json."""
+    parts = [os.path.join(out, "patches", f"index-{k}.json") for k in range(1, n + 1)]
+    rows = []
+    for p in parts:                                  # one not there: an error, so that no patch is left out unsaid
+        with open(p, encoding="utf-8") as f:
+            rows += json.load(f)
+    with open(os.path.join(out, "patches", "index.json"), "w", encoding="utf-8") as f:
+        json.dump(sorted(rows, key=lambda x: x["n"]), f, separators=(",", ":"))
+    for p in parts:
+        os.remove(p)
+    return len(rows)
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="patchpages", description=__doc__.split("\n")[0])
     ap.add_argument("out")
     ap.add_argument("--jobs", type=int, default=min(4, os.cpu_count() or 1))
     ap.add_argument("--only", nargs="+", metavar="PATCH", help="these patches alone")
+    ap.add_argument("--part", metavar="K/N", help="the K-th of N shares, for N machines at once; its index is index-K.json")
+    ap.add_argument("--join", type=int, metavar="N", help="make one index of the N shares' in OUT; nothing else")
     a = ap.parse_args(argv)
+    if a.join:
+        print(f"{join(a.out, a.join)} patches, from {a.join} parts")
+        return
     t0 = time.time()
 
     def say(what):
@@ -729,15 +760,18 @@ def main(argv=None):
     adding, commits = git.history()
     names = a.only or sorted(n for n in os.listdir(os.path.join(store.ROOT, "inbox", "merged"))
                              if n.endswith(".yaml") and n in adding)
+    if a.part:
+        names = part_of(names, a.part)
     os.makedirs(os.path.join(a.out, "patches", "p"), exist_ok=True)
     WORK.update(git=git, adding=adding, commits=commits, out=a.out, versions=Versions(Today(say)))
     if a.jobs > 1 and len(names) > 1 and "fork" in multiprocessing.get_all_start_methods():
         with multiprocessing.get_context("fork").Pool(a.jobs) as pool:
-            done = pool.map(one, names, chunksize=16)      # neighbours share versions and files
+            done = pool.map(one, names, chunksize=CHUNK)
     else:
         done = [one(n) for n in names]
     index = sorted((line for _, line, _ in done if line), key=lambda x: x["n"])
-    with open(os.path.join(a.out, "patches", "index.json"), "w", encoding="utf-8") as f:
+    own = f"index-{a.part.split('/')[0]}.json" if a.part else "index.json"
+    with open(os.path.join(a.out, "patches", own), "w", encoding="utf-8") as f:
         json.dump(index, f, separators=(",", ":"))
     page = open(os.path.join(store.ROOT, "tools", "patchview.html"), encoding="utf-8").read()
     with open(os.path.join(a.out, "patches.html"), "w", encoding="utf-8") as f:
