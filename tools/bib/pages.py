@@ -322,7 +322,9 @@ def names_years(name, key, sizes, target, base=None, months=None, most=None):
 
 def person_pages(c=None):
     """{page: (the person's part, his years)}: each person in years, by his old page and each of his years' pages."""
-    c = conf() if c is None else c
+    if c is None:
+        c = conf()
+        return store.kept(("persons in years", id(c)), lambda: person_pages(c), c)      # asked for every link to a name
     out = {}
     for ps in (c.get("names") or {}).values():
         for p in ps or []:
