@@ -290,22 +290,28 @@ def year_spans(y, months, target, a=1, b=12):
     return out
 
 
+def whole(target, fixed=0):
+    """What a page cut no further may hold: the budget less ROOM (STYLE 8), not the fill the pages packed together are
+    planned to (target, already less `fixed`), so that a half that fits stays a half."""
+    return int((target + fixed) / fill() * (1 - ROOM)) - fixed
+
+
 def months_of(data, y):
     """{month: bytes} of a year of a person's entry, as the Names build measured it (names_cache); {} where it did not."""
     return {int(m): n for m, n in (data.get("months") or {}).get(str(y)) or []}
 
 
-def names_years(name, key, sizes, target, base=None, months=None):
+def names_years(name, key, sizes, target, base=None, months=None, most=None):
     """[{page, from, to, label}]: a person's Names entry, its sizes by year [(year, bytes)] in order (the first year's
     with the entry's head, the last's with its lists), packed in order to the target and cut only at a year's mark:
     as few pages as hold it, a year alone on a page only where the years beside it do not fit with it (STYLE 6). Each
     page labelled by the person and its years ("Zhou Enlai, 1960–62"), named by his key and the years
     (names-zhouenlai-1960-62). A year over the target alone is in halves, then quarters, by its months (months(year):
-    {month: bytes}; year_spans). None where one page holds it."""
+    {month: bytes}; year_spans; most: what a page not cut further may hold, `whole`). None where one page holds it."""
     size, runs = {int(y): n for y, n in sizes}, []
     for r in pack([(int(y), n) for y, n in sizes], target):
-        mm = months(r[0]) if months and len(r) == 1 and size[r[0]] > target else None
-        runs += year_spans(r[0], mm, target) if mm else [(r[0], r[-1])]
+        mm = months(r[0]) if months and len(r) == 1 and size[r[0]] > (most or target) else None
+        runs += year_spans(r[0], mm, most or target) if mm else [(r[0], r[-1])]
     if len(runs) < 2:
         return None
     nm = CJK.sub("", name).strip() or name
@@ -1214,7 +1220,8 @@ def person_years(part, key, target, last=False):
     if not data:
         return None
     yrs = names_years(data["name"], key, data["years"], target - int(data.get("fixed") or 0),
-                      months=lambda y: months_of(data, y))
+                      months=lambda y: months_of(data, y),
+                      most=whole(target - int(data.get("fixed") or 0), int(data.get("fixed") or 0)))
     if not yrs:
         return None
     out = dict(part)
@@ -1237,18 +1244,20 @@ def recut_years(part, by, target):
         if not x or not x["over"] or x.get("alone"):
             new.append(dict(q))
             continue
-        room = target - int(data.get("fixed") or 0)
+        fixed = int(data.get("fixed") or 0)
+        room = target - fixed
+        most = whole(room, fixed)
         if "-" in str(q["from"]):                       # half a year, in quarters
             y, a = ym(q["from"])
             nm = str(q["label"]).rsplit(", ", 1)[0]
             new += [{"page": f"{q['page'].rsplit('-', 1)[0]}-{span_code(*s)}", "from": s[0], "to": s[1],
-                     "label": f"{nm}, {years_text(*s)}"} for s in year_spans(y, months_of(data, y), room, a, a + 5)]
+                     "label": f"{nm}, {years_text(*s)}"} for s in year_spans(y, months_of(data, y), most, a, a + 5)]
             changed = True
             continue
         hi = ym(years[i + 1]["from"])[0] if i + 1 < len(years) else None
         sizes = [(y, n) for y, n in data["years"] if (i == 0 or int(y) >= int(q["from"])) and (hi is None or int(y) < hi)]
         sub = names_years(data["name"], str(part["only"]), sizes, room,
-                          months=lambda y: months_of(data, y))
+                          months=lambda y: months_of(data, y), most=most)
         if not sub:
             new.append(dict(q))
             continue

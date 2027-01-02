@@ -493,6 +493,7 @@ def test_a_year_over_in_halves_then_quarters(monkeypatch, tmp_path):
     data = {"letter": "k", "name": "Kennedy, John F.", "fixed": 0, "years": [[1960, 500], [1961, 4700]], "months": K}
     _years_cache(monkeypatch, tmp_path, {"kennedy-john-f": data})
     part = {"page": "names-kennedyjohnf", "from": "kennedy-john-f", "only": "kennedy-john-f", "label": "Kennedy, John F."}
+    conf_(monkeypatch, {"budget": 2500, "fill": 1.0, "names": {"k": [dict(part)]}})
     got = pages.person_years(part, "kennedy-john-f", 2500)["years"]
     assert [(q["page"], q["from"], q["to"], q["label"]) for q in got] == [
         ("names-kennedyjohnf-1960", 1960, 1960, "Kennedy, John F., 1960"),
@@ -507,6 +508,15 @@ def test_a_year_over_in_halves_then_quarters(monkeypatch, tmp_path):
     again = pages.recut_years(dict(part, years=got), {"names-kennedyjohnf-1961H2.html": {"over": True}}, 1500)["years"]
     assert again[:3] == got[:3] and [q["page"][-6:] for q in again[3:]] == ["1961Q3", "1961Q4"]
     assert pages.one_year("names-kennedyjohnf-1961Q1.html") and not pages.one_year("names-kennedyjohnf-1961H2.html")
+    pages.reset()
+
+
+def test_a_half_that_fits_stays_a_half(monkeypatch):
+    """A half is held to the budget less ROOM, not to the fill that pages packed together are planned to."""
+    conf_(monkeypatch, {"budget": 1000, "fill": 0.7, "names": {}})
+    assert pages.whole(700) == 930 and pages.whole(600, 100) == 830
+    got = pages.names_years("X", "x", [(1964, 1100)], 700, months=lambda y: {2: 900, 8: 200}, most=930)
+    assert [q["page"] for q in got] == ["names-x-1964H1", "names-x-1964H2"]
     pages.reset()
 
 
